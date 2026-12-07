@@ -28,6 +28,17 @@ scope, not presented as complete solutions.
 
 ## Formal pull requests
 
-Repository and upstream PR links will be recorded here once submitted and
-validated against their respective target revisions. Until then, this document
-does not claim a merged upstream change.
+- [newMath PR #1](https://github.com/asymmachine/newMath/pull/1): repository
+  source organization, reproducible validation and separate unfinished archive.
+- [TauCeti PR #55337](https://github.com/TauCetiProject/TauCeti/pull/55337):
+  Woomou's complete roadmap §2.4 Gaussian softmax moment bound, actual attainment
+  and dimension-zero case. It reuses upstream `softWeight`/`expPartition` rather
+  than creating a duplicate softmax API. Submitted head:
+  `bbef8fb848704db604f26f5ad3b28188715ca3d9`.
+
+The TauCeti change passed the current project's `--iofail` build, local axiom
+checks for 36 compiled declarations (zero violations), and official `lake lint`
+with Bash 5. Full `lake test` was attempted but its repository-wide module scan
+could not run without the remaining upstream build cache; this limitation is
+disclosed in the PR. Upstream CI/review determines acceptance. This document
+does not claim the change has been merged.

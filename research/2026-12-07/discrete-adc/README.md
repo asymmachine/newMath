@@ -20,7 +20,7 @@ Requirements: Python3.9+, git, elan/lake, a checkout and matching Mathlib cache 
 python3 verify.py --mathlib /path/to/pinned/mathlib
 ```
 
-The checker verifies the exact pin/toolchain, resolves bundled local dependencies, copies sources to a temporary package, and writes all olean/log/report outputs into a temporary directory. It does not write into the export or the Mathlib checkout. Its output manifest lists only modules that actually passed; prior work is marked `prior: true`. A nonzero exit means an expected module failed. `manifest.json` is the captured successful local run; `inventory.json` is the expected source/dependency catalog, not a success claim.
+The checker verifies the exact pin/toolchain, resolves bundled local dependencies, copies sources to a temporary package, and writes all olean/log/report outputs into a temporary directory. It does not write into the export or the Mathlib checkout. Its output manifest lists only modules that actually passed; prior work is marked `prior: true`. A nonzero exit means an expected module failed. `manifest.json` records the fresh successful parent-worktree run (45/45;44 contribution-source units plus1 explicitly marked prior dependency); machine-specific log paths are excluded. It is the captured successful run; `inventory.json` is the expected source/dependency catalog, not a success claim.
 
 ## Public provenance
 
@@ -31,3 +31,5 @@ The checker verifies the exact pin/toolchain, resolves bundled local dependencie
 - https://gist.github.com/Woomou/9ac3f755f2dc4f819a6561dbbd66c933
 
 Public owner and source bytes/hashes were checked during publication. These are source publications, not claims that an external solution PR was accepted. See `PR-READINESS.md`.
+
+Current archive/integration PR: https://github.com/asymmachine/newMath/pull/1 (parent-created). This is separate from any external theorem-solution PR. `SHA256SUMS` and `manifest.json` list only the45 modules that passed the fresh run, not unfinished candidates or support documents.

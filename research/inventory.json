@@ -1,6 +1,6 @@
 {
   "owner": "Woomou",
-  "note": "Integrity catalog, not a claim of proof completion or novelty. See per-collection validation.",
+  "note": "Integrity catalog, not proof completion or novelty. See per-collection validation.",
   "files": [
     {
       "path": "2026-12-07/FUTURE_CANDIDATES.json",
@@ -12,7 +12,7 @@
     },
     {
       "path": "2026-12-07/UPSTREAM.md",
-      "sha256": "38f07bb22675bb7c7bcbcb6f18aa9d8548b7b306b569fc78bbbf726c20fde78e"
+      "sha256": "9346dad82b5d9f8fad238a234e185fa4fe642a8aa8fdf963e30132b3d779b1b9"
     },
     {
       "path": "2026-12-07/control-rg/NOTICE.md",
@@ -24,7 +24,7 @@
     },
     {
       "path": "2026-12-07/control-rg/SHA256SUMS",
-      "sha256": "2da5ef0329c94e19665224022841a3af0a406099948ebccfab70d2158e376f91"
+      "sha256": "2ab46e5c408047a20563d93cbbc285ed9cc2b2e771d58822b803c03993f93c60"
     },
     {
       "path": "2026-12-07/control-rg/dependencies.json",
@@ -204,11 +204,11 @@
     },
     {
       "path": "2026-12-07/control-rg/scripts/verify.py",
-      "sha256": "b4b6e6dd21af33b849c3b04dabb12ffb6573a5e49d2a0a7c4e6875d885e9abe8"
+      "sha256": "86b7ed4747a2d8743d5f986990efc865023f49fe62804016764fbcffa2cc2a35"
     },
     {
       "path": "2026-12-07/control-rg/sha256-manifest.json",
-      "sha256": "619154957f673297307d0f975607ba171e86b2a258a0823f3670628b7a8837c4"
+      "sha256": "20e0ecfec0237408ba11845771da430adda723d6b7ed0b2e08c5f83369070881"
     },
     {
       "path": "2026-12-07/control-rg/source-inventory.json",
@@ -216,7 +216,7 @@
     },
     {
       "path": "2026-12-07/control-rg/unfinished/README.md",
-      "sha256": "662aff5b147d83ad06e831ab665ed60febeb631a4cb36fa1fffe3f6edcfaf3e1"
+      "sha256": "14c0f1020e0244c933a5e62a271c8bff0fd9bf142993f65fbe1639433969c4d8"
     },
     {
       "path": "2026-12-07/control-rg/unfinished/SplitElevenReduction-errors.log",
@@ -700,11 +700,15 @@
     },
     {
       "path": "2026-12-07/discrete-adc/PR-READINESS.md",
-      "sha256": "56ac4c5763b732f423fd8f4026e4a84e5c8b1bdf1c4c8042658cb8e3b08c4e27"
+      "sha256": "2db2f1ea92ff91d647ae5492d45a442c1e5a00492213f5ae477fe9793ff67ea4"
     },
     {
       "path": "2026-12-07/discrete-adc/README.md",
-      "sha256": "d22331d9ca05ff653d58f8b835707131c29c41ea166da4d6c51b588b9ad947ec"
+      "sha256": "97e5913f451dc2deff20797cc8ab0ee7af9813f978cd202d3ac69bb2482e8e87"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/SHA256SUMS",
+      "sha256": "04ef62dbda45e22ba75cca1af3a1b93fba49912297551d5d7e540bb8399ff2f6"
     },
     {
       "path": "2026-12-07/discrete-adc/inventory.json",
@@ -717,6 +721,10 @@
     {
       "path": "2026-12-07/discrete-adc/licenses/mathlib-LICENSE",
       "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/manifest.json",
+      "sha256": "39c280d409a1114b28163a8a16d0d4ad33669c3b97ad215631ceeb96d27441f2"
     },
     {
       "path": "2026-12-07/discrete-adc/pr-review-evidence.json",
@@ -837,6 +845,14 @@
     {
       "path": "2026-12-07/discrete-adc/unfinished/rumor-synchronization-audit.md",
       "sha256": "40f1d5b1b74b910d9934d9956d0f20f43fc0c364264ab9f06c30f8dff789a225"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/targets.json",
+      "sha256": "80ae574d7cde7dc9cf1b970726ec428fab04390bf778800510be64f9f44784a9"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verification-summary.json",
+      "sha256": "f989f7a95b38fb6db7786e6bda3a699d27b83404fc52c3a3e91e6e9c4b583ff5"
     },
     {
       "path": "2026-12-07/discrete-adc/verified/ADCDACErrorChain.lean",
@@ -1693,6 +1709,10 @@
     {
       "path": "2026-12-07/statphys-neural/unfinished/young-source/TauCeti_Combinatorics_Young_Interlacing.lean",
       "sha256": "6fe44f153bc6330443b463d420a2636c81c3748b4453b4d643e3f750bb91a46d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/validation.json",
+      "sha256": "b77fa0ff7fc87e069b717f5cb81610760fbd7c9acadfb17d7cc5e73bd9edffd9"
     },
     {
       "path": "2026-12-07/statphys-neural/verified/GaussianAttentionMoment.lean",

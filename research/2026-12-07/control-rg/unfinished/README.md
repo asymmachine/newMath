@@ -10,3 +10,13 @@ Do not import these into the main library or include them in the passing manifes
 - notes/: preserved final research notes, not all Lean-checked. They must never override the passing manifest.
 
 Reproduce a candidate error using the same pinned compiler/dependency staging as scripts/verify.py, substituting its candidate file. No paid-request scripts, credentials or model dispatchers are included. Continuing research requires a new instruction.
+
+Executable diagnostic replay (does not promote a candidate to verified):
+
+```sh
+python3 verify.py --mathlib /path/to/pinned/mathlib --candidate unfinished/candidates/SplitElevenReduction.lean --report /tmp/split11-errors.json --keep-temp
+python3 verify.py --mathlib /path/to/pinned/mathlib --candidate unfinished/candidates/ZeroCountMultiplicativity.lean --keep-temp
+python3 verify.py --mathlib /path/to/pinned/mathlib --candidate unfinished/candidates/NonuniformRG-model-candidate.lean --keep-temp
+```
+
+A nonzero compiler exit is expected for known unfinished candidates; see temporary logs/report. These commands perform no model calls and do not rewrite the source bundle.

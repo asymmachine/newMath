@@ -40,6 +40,18 @@ jobs:
         run: test "$(git -C .research-mathlib rev-parse HEAD)" = 0df444a360eaa60ab8c11dca51a86af692955474
       - name: Check verified research
         run: |
-          for group in control-rg discrete-adc statphys-neural; do
-            python3 "research/2026-12-07/$group/verify.py" --mathlib "$GITHUB_WORKSPACE/.research-mathlib"
-          done
+          mkdir -p "$RUNNER_TEMP/research-logs"
+          python3 research/2026-12-07/control-rg/verify.py --mathlib "$GITHUB_WORKSPACE/.research-mathlib" --keep-temp | tee "$RUNNER_TEMP/research-logs/control-rg.txt"
+          python3 research/2026-12-07/discrete-adc/verify.py --mathlib "$GITHUB_WORKSPACE/.research-mathlib" | tee "$RUNNER_TEMP/research-logs/discrete-adc.txt"
+          python3 research/2026-12-07/statphys-neural/verify.py --mathlib "$GITHUB_WORKSPACE/.research-mathlib" | tee "$RUNNER_TEMP/research-logs/statphys-neural.txt"
+      - name: Retain compiler evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: research-validation-evidence
+          retention-days: 14
+          path: |
+            ${{ runner.temp }}/research-logs/
+            /tmp/newmath-control-rg-*/**/*.log
+            /tmp/newmath-discrete-adc-verify-*/logs/*.log
+            /tmp/statphys-neural-check-*/*.log

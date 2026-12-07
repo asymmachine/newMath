@@ -7,7 +7,7 @@ PIN='0df444a360eaa60ab8c11dca51a86af692955474'
 ALLOW={'propext','Classical.choice','Quot.sound'}
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--mathlib',default=os.environ.get('MATHLIB_DIR'));ap.add_argument('--lean',default=os.environ.get('LEAN_BIN') or shutil.which('lean'));ap.add_argument('--report');ap.add_argument('--keep-temp',action='store_true');ap.add_argument('--only',action='append',default=[],help='Stem or relative verified path; repeatable');ap.add_argument('--check-hashes-only',action='store_true');args=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('--mathlib',default=os.environ.get('MATHLIB_DIR'));ap.add_argument('--lean',default=os.environ.get('LEAN_BIN') or shutil.which('lean'));ap.add_argument('--report');ap.add_argument('--keep-temp',action='store_true');ap.add_argument('--candidate',action='append',default=[],help='Explicit unfinished relative path; diagnostic only, never promoted to verified');ap.add_argument('--only',action='append',default=[],help='Stem or relative verified path; repeatable');ap.add_argument('--check-hashes-only',action='store_true');args=ap.parse_args()
  sums=json.loads((ROOT/'sha256-manifest.json').read_text())
  bad=[n for n,h in sums.items()if not (ROOT/n).is_file()or sha(ROOT/n)!=h]
  if bad:raise SystemExit('SHA256 mismatch: '+', '.join(bad))
@@ -42,12 +42,23 @@ def main():
    if rc:report['failed'].append({'dependency':dep['module'],'compiler_exit':rc,'log':log});break
   if not report['failed']:
    records=json.loads((ROOT/'verified/manifest.json').read_text())['artifacts']
+   if args.candidate:
+    records=[]
+    for name in args.candidate:
+     candidate=(ROOT/name).resolve()
+     if (ROOT/'unfinished').resolve() not in candidate.parents:raise SystemExit('Candidate must be under unfinished/')
+     records.append({'path':str(candidate.relative_to(ROOT)),'axiom_targets':[],'kind':'UNFINISHED_DIAGNOSTIC_NOT_VERIFIED'})
+    report['candidate_results']=[]
    for item in records:
     source=item['path']
     if args.only and not any(x==Path(source).stem or x==source for x in args.only):continue
     rc,ax,log=compile_file(source,'Checks/'+Path(source).name,item['axiom_targets'])
     result={'path':source,'sha256':sha(ROOT/source),'compiler_exit':rc,'axioms':sorted(ax),'log':log,'kind':item['kind']}
-    if rc==0 and ax<=ALLOW:report['passed'].append(result);print('PASS '+source,flush=True)
+    if args.candidate:
+     result['verified']=False;report['candidate_results'].append(result)
+     if rc:report['failed'].append(result)
+     print('CANDIDATE '+source+' exit='+str(rc),flush=True)
+    elif rc==0 and ax<=ALLOW:report['passed'].append(result);print('PASS '+source,flush=True)
     else:report['failed'].append(result);print('FAIL '+source,flush=True)
   report['ok']=not report['failed'];report['passed_count']=len(report['passed']);report['failed_count']=len(report['failed'])
   if args.report:

@@ -1,0 +1,858 @@
+{
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "entries": [
+    {
+      "file": "verified/ADCDACErrorChain.lean",
+      "module": "ADCDACErrorChain",
+      "area": "adc",
+      "prior": false,
+      "sha256": "4f67e39f7cfb4688232a05708f94f28bec89bb727f56f32bfe68d46300ce9b70",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic",
+        "Mathlib.Topology.MetricSpace.Lipschitz"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 11
+    },
+    {
+      "file": "verified/BifurcationNormalForms.lean",
+      "module": "BifurcationNormalForms",
+      "area": "adc",
+      "prior": false,
+      "sha256": "c76f49dfc7e74dc0dbd27e69c8414af623d7bc082d4c0d0f75b7e2e1e6f3ceca",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic",
+        "Mathlib.Analysis.Calculus.Deriv.Add",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Analysis.Calculus.Deriv.Comp",
+        "Mathlib.Analysis.Calculus.Deriv.Pow"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 27
+    },
+    {
+      "file": "verified/BinaryDAC.lean",
+      "module": "BinaryDAC",
+      "area": "adc",
+      "prior": false,
+      "sha256": "791907453e7a779103b3aeeca5e58d7cc0246dc918fe6e5f18ebd60853409c8f",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 13
+    },
+    {
+      "file": "verified/EdgeCircleCap.lean",
+      "module": "EdgeCircleCap",
+      "area": "erdos827",
+      "prior": false,
+      "sha256": "9d241c4c6793f20f043724f07046e5e5c7822ca0473c49c6cf13c74a1ec98aee",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic",
+        "Mathlib.Topology.MetricSpace.Basic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 2
+    },
+    {
+      "file": "verified/FiniteCycleWindow.lean",
+      "module": "FiniteCycleWindow",
+      "area": "quantized-phase",
+      "prior": false,
+      "sha256": "86d8bac3897d22d451a3e008a174e7efd713ada820064de099ea6b3371b6102b",
+      "local_dependencies": [
+        "FiniteQuantizedLogistic"
+      ],
+      "mathlib_imports": [],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 13
+    },
+    {
+      "file": "verified/FiniteDegreeBound.lean",
+      "module": "FiniteDegreeBound",
+      "area": "erdos827",
+      "prior": false,
+      "sha256": "0d1777bcd22817b1869ec95a3193a7d18a9b9f634208f85e76c217a4c792dd01",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic",
+        "Mathlib.Combinatorics.Enumerative.DoubleCounting"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/FiniteQuantizedLogistic.lean",
+      "module": "FiniteQuantizedLogistic",
+      "area": "adc",
+      "prior": false,
+      "sha256": "54e1be5565cb29889600ff69de1309da9cc8645dee078be161756fdf9a5e369a",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 8
+    },
+    {
+      "file": "verified/GeometricRainbow63.lean",
+      "module": "GeometricRainbow63",
+      "area": "erdos827",
+      "prior": false,
+      "sha256": "78ba24abeaa48f4e567c021c9b6125ac6acd99e54f3ccf34e64c666cbbe95498",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic",
+        "Mathlib.Combinatorics.Enumerative.DoubleCounting",
+        "Mathlib.Data.Finset.Powerset",
+        "Mathlib.Topology.MetricSpace.Basic",
+        "Mathlib.Analysis.InnerProductSpace.PiL2"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 11
+    },
+    {
+      "file": "verified/IntegerSevenCertificate.lean",
+      "module": "IntegerSevenCertificate",
+      "area": "erdos827",
+      "prior": false,
+      "sha256": "206b5c5a7b96f9702c7d2558424700593cb23867a8c00c789d1c9d43b3496326",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 9
+    },
+    {
+      "file": "verified/LocalMultiplierStability.lean",
+      "module": "LocalMultiplierStability",
+      "area": "adc",
+      "prior": false,
+      "sha256": "325801a076d57e0164e8fe8c685e7d32f062df4844b29ee7bef48aba6478fc9c",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic",
+        "Mathlib.Analysis.Calculus.Deriv.Polynomial",
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+        "Mathlib.Analysis.SpecificLimits.Basic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 5
+    },
+    {
+      "file": "prior/Mathmatica/PeriodDoubling.lean",
+      "module": "Mathmatica.PeriodDoubling",
+      "area": "existing-user-baseline",
+      "prior": true,
+      "sha256": "5532d4d72ceec56b0f8470b3ab7af352d9fbce51803d8b75c87ea200a1510d4a",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Analysis.Calculus.Deriv.Add",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Analysis.SpecialFunctions.Sqrt",
+        "Mathlib.Dynamics.PeriodicPts.Lemmas",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/Mathmatica/PeriodTwoMultiplier.lean",
+      "module": "Mathmatica.PeriodTwoMultiplier",
+      "area": "user-research-extension",
+      "prior": false,
+      "sha256": "1247355de50d99eed3502a5bf8e75f111be24a281aaf4ce558c08fe0e6fec7d1",
+      "local_dependencies": [
+        "Mathmatica.PeriodDoubling"
+      ],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/N16PhaseData.lean",
+      "module": "N16PhaseData",
+      "area": "quantized-phase",
+      "prior": false,
+      "sha256": "17e9edd7dfd0c9933f06afeae8672855a2b5e22ee425a8e649e1c14a73a36476",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 3
+    },
+    {
+      "file": "verified/NegativeGainDynamics.lean",
+      "module": "NegativeGainDynamics",
+      "area": "quantized-phase",
+      "prior": false,
+      "sha256": "dc0ba1783ae55f8523bd678a91ce8644852d35e49977995853b29f644dcfe61f",
+      "local_dependencies": [
+        "UniformHalfUp"
+      ],
+      "mathlib_imports": [],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 14
+    },
+    {
+      "file": "verified/PairCountingCandidate.lean",
+      "module": "PairCountingCandidate",
+      "area": "erdos827",
+      "prior": false,
+      "sha256": "0c730ea223d33395bd65d9c271de6b6d55458a4c459aca1ee6022c2ffaf695f4",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic",
+        "Mathlib.Combinatorics.Enumerative.DoubleCounting",
+        "Mathlib.Data.Finset.Powerset"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 5
+    },
+    {
+      "file": "verified/QuantizedContinuumContrast.lean",
+      "module": "QuantizedContinuumContrast",
+      "area": "user-research-extension",
+      "prior": false,
+      "sha256": "739bbaccdabf27085dc3991e914bcfbfd8a161f97767f1fc76903576bcad3a61",
+      "local_dependencies": [
+        "FiniteCycleWindow",
+        "Mathmatica.PeriodTwoMultiplier"
+      ],
+      "mathlib_imports": [
+        "Mathlib.Data.Rat.Cast.Order"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/QuantizedDeadband.lean",
+      "module": "QuantizedDeadband",
+      "area": "adc",
+      "prior": false,
+      "sha256": "5a811cfb8ac1ddbf09cbe536893d9e109a2e55dcdaeff4cda2d9947f15256e1e",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 10
+    },
+    {
+      "file": "verified/QuantizedLinearError.lean",
+      "module": "QuantizedLinearError",
+      "area": "adc",
+      "prior": false,
+      "sha256": "4303cacb6dd51bb3bcb7c6a6bdaaa0c0157d7c9826469f34c34a7bfd2c852175",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic",
+        "Mathlib.Analysis.SpecificLimits.Basic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 9
+    },
+    {
+      "file": "verified/RadiusCertificate.lean",
+      "module": "RadiusCertificate",
+      "area": "erdos827",
+      "prior": false,
+      "sha256": "a532d96613746b3a33cfcb68959c607e17456547a629b0361c15210f7258b88d",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 5
+    },
+    {
+      "file": "verified/RealCircleBridge.lean",
+      "module": "RealCircleBridge",
+      "area": "erdos827",
+      "prior": false,
+      "sha256": "e0d384547746163a94b27f9bbc139c2c5f14287c66ec92f9674fae83eb959cb2",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 4
+    },
+    {
+      "file": "verified/RumorAffineTransition.lean",
+      "module": "RumorAffineTransition",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "7f082ace145f055e95ef658f24c22b9a23c07ae021322d39687e2acf8bd0d364",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/RumorBinaryDenominator.lean",
+      "module": "RumorBinaryDenominator",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "bd69ef13cb7e7f976cf4b4d4499d94b1529ef6d6a30e197a42645689bdd87cfe",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/RumorBoundedRecurrence.lean",
+      "module": "RumorBoundedRecurrence",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "4cab5cd3e4bf4bff5f6f5b5fd6b80bf4476a918ab98c797629839b54d424d87a",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/RumorCheckpointDivisibility.lean",
+      "module": "RumorCheckpointDivisibility",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "c5a6069e4110cf0f601695605ec1b7594e604744fbfc5cf587be70ccfb362eca",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/RumorCoalescence.lean",
+      "module": "RumorCoalescence",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "6d3d7b002dc6b4303b773a246ceef487c929a189155867f39a2c636d103cb9f0",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/RumorEndpoint.lean",
+      "module": "RumorEndpoint",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "be69b25e32de84e11cacad9ae724693ff513415dfe0a6c2638bf2e42c3a12f3f",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/RumorExpandingErrors.lean",
+      "module": "RumorExpandingErrors",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "47a175a72e6c7fc09170fd7f5b3a59e7b06c1c677c9f9ebd4a74f5a79ca4c779",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/RumorFactorialApproximation.lean",
+      "module": "RumorFactorialApproximation",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "49b6e438780c9300e74e792c35c70f7162a797b90b4c6347ffd82996b8420863",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic",
+        "Mathlib.Analysis.SpecificLimits.Normed",
+        "Mathlib.Analysis.Normed.Group.InfiniteSum",
+        "Mathlib.Analysis.Asymptotics.Defs"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/RumorFactorialTails.lean",
+      "module": "RumorFactorialTails",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "d4f21c434d41a89307b4dfe85e8bef227d3f8016671b66f9ec70e1b0da9c122e",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic",
+        "Mathlib.Analysis.SpecificLimits.Normed",
+        "Mathlib.Analysis.Normed.Group.InfiniteSum",
+        "Mathlib.Analysis.Asymptotics.Defs"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/RumorIntegerRigidity.lean",
+      "module": "RumorIntegerRigidity",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "d3dc7073d69ffacc678f78e6a6270e60966b3d8aafffd190fa5b584387e9eb3f",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/RumorOffsetReduction.lean",
+      "module": "RumorOffsetReduction",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "c693993ba477ecf593c6d714f694dadca0ad222bb8b62753af1ffc8dcc9ffb0a",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 8
+    },
+    {
+      "file": "verified/RumorPrimeDiagonal.lean",
+      "module": "RumorPrimeDiagonal",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "2d5c78039e4aa040860f107755f7d5171cb2d0b8dda14fc054c8bd127ee7af14",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 2
+    },
+    {
+      "file": "verified/RumorRationalTail.lean",
+      "module": "RumorRationalTail",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "e5e5d1d7a1feb12bd25595512606ae88420cd975fbb484a42e8ce2cb551cc815",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/RumorResidueCardinality.lean",
+      "module": "RumorResidueCardinality",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "098fd6f9633aba8597a1e0150f4df829e657a848fb8653ff1027ed97183085b1",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/RumorSecantSeparation.lean",
+      "module": "RumorSecantSeparation",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "6221a4e959793d191f8ce702150baa08bdf66ff36ab421c4827f355d598d8daa",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/RumorSparseDigitBound.lean",
+      "module": "RumorSparseDigitBound",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "71919b3e249091ba72281e0d6d6a21d87f2475f3d2c5ed7a966f2b2beaebcca7",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 1
+    },
+    {
+      "file": "verified/RumorSparseInverse.lean",
+      "module": "RumorSparseInverse",
+      "area": "rumor",
+      "prior": false,
+      "sha256": "13ef4999744b70be3acc6b04da50a700a299a38547f1028bf853720cc0326d50",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 3
+    },
+    {
+      "file": "verified/SARCertificate.lean",
+      "module": "SARCertificate",
+      "area": "adc",
+      "prior": false,
+      "sha256": "d6eca86db417d67e9b531e663be56e8ddee254121b6f9bbab503829d4b96d795",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 3
+    },
+    {
+      "file": "verified/SaturatedQuantization.lean",
+      "module": "SaturatedQuantization",
+      "area": "adc",
+      "prior": false,
+      "sha256": "f4273521fe440a78b2c78f160fda986cffa5e0c4dbec7b36ed197dfe82529223",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 13
+    },
+    {
+      "file": "verified/ScalarDiscretizationError.lean",
+      "module": "ScalarDiscretizationError",
+      "area": "adc",
+      "prior": false,
+      "sha256": "3e0f922b58881b9f67ac8077c85b0d94f007d5389473b4e68405a120e02ac30e",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic",
+        "Mathlib.Analysis.Calculus.Deriv.Add",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Analysis.Calculus.Deriv.Comp",
+        "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 5
+    },
+    {
+      "file": "verified/SigmaDeltaInvariants.lean",
+      "module": "SigmaDeltaInvariants",
+      "area": "adc",
+      "prior": false,
+      "sha256": "11037dea58665652aff0fb5ddab893ba1fd72126d30fcbac0325d59c92ee768d",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 13
+    },
+    {
+      "file": "verified/StochasticRoundingMoments.lean",
+      "module": "StochasticRoundingMoments",
+      "area": "adc",
+      "prior": false,
+      "sha256": "4395f2943c762bf413fd854efab1dfa6579f6d7674866fcb0a54d4310ee128a1",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 3
+    },
+    {
+      "file": "verified/UniformHalfUp.lean",
+      "module": "UniformHalfUp",
+      "area": "adc",
+      "prior": false,
+      "sha256": "990eace85387542a63e23f91c28273d1ab0269bf25f4c9130bc6cb9c7d2327d8",
+      "local_dependencies": [],
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 12
+    },
+    {
+      "file": "verified/WoomouPhase.lean",
+      "module": "WoomouPhase",
+      "area": "quantized-phase",
+      "prior": false,
+      "sha256": "c12c51b71d51371666e22b8e207a360a3ab8d2cfb5f87f58eb447a2ef6a8634e",
+      "local_dependencies": [
+        "FiniteQuantizedLogistic"
+      ],
+      "mathlib_imports": [],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 8
+    },
+    {
+      "file": "verified/WoomouPhase91.lean",
+      "module": "WoomouPhase91",
+      "area": "quantized-phase",
+      "prior": false,
+      "sha256": "6849d1b4c62c5c363c7d539e86513c979ffaecd4bc103eb31fd0f3755109dda7",
+      "local_dependencies": [
+        "WoomouPhase"
+      ],
+      "mathlib_imports": [],
+      "status": "passed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_count": 8
+    }
+  ],
+  "validation_evidence": "Fresh parent worktree run: exit0,45/45,generator exact reproduction. Logs remain in CI artifacts/original validation receipt; rerunning verify.py prints its temporary output directory."
+}

@@ -19,3 +19,7 @@ The live upstream Mathlib master observed during review was6ab08a033f29692d52a38
 PeriodTwoMultiplier imports the user's pre-existing PeriodDoubling definitions instead of presenting the duplicate logistic core as new. The baseline is explicitly prior work. The4.33 compatibility validation does not establish the separate4.37.0-rc1 root replay. Integration into newMath is handled by the parent worktree/CI, not by editing its working tree from this helper.
 
 No paid model requests were started for this export/review.
+
+## Archive integration PR
+
+The parent created [asymmachine/newMath PR1](https://github.com/asymmachine/newMath/pull/1) for the user research archive/integration. That PR does not assert an accepted solution to the external37-bound or universal-termination target. This helper did not edit the parent worktree or create an external solution PR.
