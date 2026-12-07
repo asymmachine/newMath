@@ -1,0 +1,3 @@
+'IsingRG.decimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingRG.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingRG.rg_closed_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]

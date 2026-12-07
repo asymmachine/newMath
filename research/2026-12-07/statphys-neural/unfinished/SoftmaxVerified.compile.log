@@ -1,0 +1,119 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:30:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:47:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:51:70: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:51:70: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:62:0: warning: automatically included section variable(s) unused in theorem `TauCeti.softmaxJacobian_entry`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:67:65: warning: This simp argument is unused:
+  Ne.symm e
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [softmaxJacobian, Matrix.diagonal, Matrix.vecMulVec, e]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:67:80: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:67:80: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:66:62: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:77:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:78:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:92:8: warning: automatically included section variable(s) unused in theorem `_private._stdin.0.TauCeti.smProj_apply`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:113:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:128:18: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:136:4: warning: Unused tactic linter: `exact hasFDerivAt_pi.2 (smDrow z)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:136:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:167:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'TauCeti.hasFDerivAt_softmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.hasFDerivAt_softmax_of_subsingleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:298:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:300:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'TauCeti.FiniteSoftmax.matrix_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.FiniteSoftmax.bil_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.FiniteSoftmax.binary_equal_logits' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:414:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/SoftmaxVerified.lean:417:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'TauCeti.actual_softmax_fderiv_quad_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

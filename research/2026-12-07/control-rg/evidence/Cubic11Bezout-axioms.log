@@ -1,0 +1,4 @@
+<ORIGINAL_ARTIFACT_ROOT>/Cubic11Bezout.lean:57:67: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Cubic11.no_common_zero' depends on axioms: [propext, Quot.sound]

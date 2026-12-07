@@ -1,0 +1,14 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:1:0: error: unknown module prefix 'SoftmaxJacobian'
+
+No directory 'SoftmaxJacobian' or file 'SoftmaxJacobian.olean' in the search path entries:
+/Users/sijie/.codex/artifacts/lean-crt-formalization/mathlib4/.lake/packages/Cli/.lake/build/lib/lean
+/Users/sijie/.codex/artifacts/lean-crt-formalization/mathlib4/.lake/packages/batteries/.lake/build/lib/lean
+/Users/sijie/.codex/artifacts/lean-crt-formalization/mathlib4/.lake/packages/Qq/.lake/build/lib/lean
+/Users/sijie/.codex/artifacts/lean-crt-formalization/mathlib4/.lake/packages/aesop/.lake/build/lib/lean
+/Users/sijie/.codex/artifacts/lean-crt-formalization/mathlib4/.lake/packages/proofwidgets/.lake/build/lib/lean
+/Users/sijie/.codex/artifacts/lean-crt-formalization/mathlib4/.lake/packages/importGraph/.lake/build/lib/lean
+/Users/sijie/.codex/artifacts/lean-crt-formalization/mathlib4/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/Users/sijie/.codex/artifacts/lean-crt-formalization/mathlib4/.lake/packages/plausible/.lake/build/lib/lean
+/Users/sijie/.codex/artifacts/lean-crt-formalization/mathlib4/.lake/build/lib/lean
+/Users/sijie/.elan/toolchains/leanprover--lean4---v4.33.1/lib/lean
+/Users/sijie/.elan/toolchains/leanprover--lean4---v4.33.1/lib/lean

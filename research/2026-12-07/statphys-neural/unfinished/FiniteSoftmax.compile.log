@@ -1,0 +1,23 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/FiniteSoftmax.lean:98:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/FiniteSoftmax.lean:100:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/FiniteSoftmax.lean:222:22: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/FiniteSoftmax.lean:222:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'TauCeti.FiniteSoftmax.soft_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]

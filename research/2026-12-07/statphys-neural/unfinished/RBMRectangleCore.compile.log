@@ -1,0 +1,8 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/RBMRectangleCore.lean:21:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/RBMRectangleCore.lean:25:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RBMRectangleCore.joint_flat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RBMRectangleCore.weight_eq_of_jointMass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

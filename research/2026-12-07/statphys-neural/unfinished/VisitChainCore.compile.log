@@ -1,0 +1,2 @@
+'VisitChainCore.follow' depends on axioms: [propext, Quot.sound]
+'VisitChainCore.closed_once' depends on axioms: [propext, Quot.sound]

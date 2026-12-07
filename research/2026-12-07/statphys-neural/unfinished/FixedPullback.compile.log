@@ -1,0 +1,4 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/FixedPullback.lean:50:2: warning: Unused tactic linter: `change y ∈ closure (Set.range f)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'FixedPullback.denseRange_of_precomp_injective' depends on axioms: [propext, Classical.choice, Quot.sound]

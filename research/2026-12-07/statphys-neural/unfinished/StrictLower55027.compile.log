@@ -1,0 +1,25 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/StrictLower55027.lean:31:4: warning: Try `simp at ht` instead of `simpa using ht`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/StrictLower55027.lean:40:2: warning: Try `simp at hi` instead of `simpa using hi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/StrictLower55027.lean:92:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/StrictLower55027.lean:94:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/StrictLower55027.lean:141:34: warning: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.diagonal, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/StrictLower55027.lean:140:73: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'StrictLower55027.pow_card_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictLower55027.inv_one_add_eq_geom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictLower55027.conjugate_apply' depends on axioms: [propext, Classical.choice, Quot.sound]

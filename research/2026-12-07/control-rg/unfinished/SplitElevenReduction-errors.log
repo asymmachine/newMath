@@ -1,0 +1,196 @@
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:23:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:29:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:48:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'ElevenModel.goodPrimePoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:111:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:112:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:111:4: warning: Unused tactic linter: `intro x y` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:112:4: warning: Unused tactic linter: `(fin_cases x) <;> fin_cases y <;> decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:139:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'instSub', which is 'noncomputable'
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:151:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:161:35: error: unsolved goals
+A : Type u_1
+k : Type u_2
+inst✝¹ : CommRing A
+inst✝ : Field k
+f : A →+* k
+h11 : 11 = 0
+h38 : 38 = 16
+⊢ C (f 16) * X ^ 2 - C (f 38) = C 16 * X ^ 2 - C 38
+Try this:
+  [apply] exact Splits.C 16
+Try this:
+  [apply] exact Splits.X_sub_C 1
+Try this:
+  [apply] exact Splits.X_sub_C (-1)
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:175:30: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:176:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:175:30: warning: Unused tactic linter: `exact?` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:176:29: warning: Unused tactic linter: `exact?` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:189:8: warning: automatically included section variable(s) unused in theorem `_private._stdin.0.ElevenModel.displayed_integral`:
+  [IsDomain R]
+  [IsDiscreteValuationRing R]
+  [IsFractionRing R K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain R] [IsDiscreteValuationRing R] [IsFractionRing R K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:210:65: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:211:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:212:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:215:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:218:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:219:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:210:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:210:65: warning: Unused tactic linter: `done` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:211:4: warning: Unused tactic linter: `simp <;> ring <;> done` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:212:4: warning: Unused tactic linter: `have hd : (S • W).Δ = (↑(S.u⁻¹) : K) ^ 12 * W.Δ := by
+  simp [variableChange_def, WeierstrassCurve.Δ, WeierstrassCurve.b₂, WeierstrassCurve.b₄, WeierstrassCurve.b₆,
+      WeierstrassCurve.b₈] <;>
+    ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:215:4: warning: Unused tactic linter: `have hc : (S • W).c₄ = (↑(S.u⁻¹) : K) ^ 4 * W.c₄ := by
+  simp [variableChange_def, WeierstrassCurve.c₄, WeierstrassCurve.b₂, WeierstrassCurve.b₄] <;> ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:218:4: warning: Unused tactic linter: `rw [hd, hc]` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:219:4: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:242:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:245:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:245:43: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:237:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:245:32: warning: Unused tactic linter: `exact hb` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:245:43: warning: Unused tactic linter: `order` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:249:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:251:43: error: unsolved goals
+R : Type u_1
+inst✝⁵ : CommRing R
+inst✝⁴ : IsDomain R
+inst✝³ : IsDiscreteValuationRing R
+K : Type u_2
+inst✝² : Field K
+inst✝¹ : Algebra R K
+inst✝ : IsFractionRing R K
+h11 : 11 = 0
+this : WeierstrassCurve.IsIntegral R (model K) := displayed_integral R K
+⊢ ¬IsUnit 11
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:271:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:272:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:251:52: warning: This simp argument is unused:
+  h11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:289:37: error: Function expected at
+  PadicInt
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  11
+
+Hint: The identifier `PadicInt` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:290:28: error: Function expected at
+  PadicInt
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  11
+
+Hint: The identifier `PadicInt` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+'ElevenModel.unique_singular11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenModel.split_at_residue_eleven' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<ORIGINAL_ARTIFACT_ROOT>/SplitElevenReduction.lean:310:14: error(lean.unknownIdentifier): Unknown constant `ElevenModel.split11`

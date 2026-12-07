@@ -1,0 +1,18 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/OnePointFourier.lean:80:6: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/OnePointFourier.lean:84:6: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'OnePointFourier.bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OnePointFourier.bound_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

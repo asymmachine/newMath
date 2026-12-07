@@ -1,0 +1,10 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/FinitePointInterpolation.lean:119:35: warning: This simp argument is unused:
+  Module.finrank_pi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FinitePointInterpolation.joint_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePointInterpolation.quotient_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePointInterpolation.finite_points' depends on axioms: [propext, Classical.choice, Quot.sound]

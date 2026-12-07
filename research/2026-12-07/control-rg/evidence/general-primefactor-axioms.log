@@ -1,0 +1,56 @@
+<ORIGINAL_ARTIFACT_ROOT>/GeneralPrimeFactorFormula.lean:437:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/GeneralPrimeFactorFormula.lean:438:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/GeneralPrimeFactorFormula.lean:439:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/GeneralPrimeFactorFormula.lean:471:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/GeneralPrimeFactorFormula.lean:607:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/GeneralPrimeFactorFormula.lean:608:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/GeneralPrimeFactorFormula.lean:620:46: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/GeneralPrimeFactorFormula.lean:620:46: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'OMA.S_oeis_a366417.A366450_eq_prod_primeFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a366417.A366450_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

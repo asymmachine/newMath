@@ -1,0 +1,4 @@
+'LeanMathContribution.etaPref_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathContribution.etaPref_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathContribution.coeff_etaBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathContribution.a006571_succ_body' depends on axioms: [propext, Classical.choice, Quot.sound]

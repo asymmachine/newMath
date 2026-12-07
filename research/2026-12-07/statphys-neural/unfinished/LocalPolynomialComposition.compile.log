@@ -1,0 +1,23 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/LocalPolynomialComposition.lean:49:10: warning: `Polynomial.finset_sum_coeff` has been deprecated: Use `Polynomial.finsetSum_coeff` instead
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/LocalPolynomialComposition.lean:55:40: warning: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coeff_C_mul, coeff_X_pow, Ne.symm hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/LocalPolynomialComposition.lean:110:19: warning: This simp argument is unused:
+  c0Mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Polynomial.comp, Polynomial.eval₂_add, Polynomial.eval₂_mul, coeff_add, hg0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/LocalPolynomialComposition.lean:207:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/LocalPolynomialComposition.lean:214:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'LocalPolynomialComposition.starts_comp_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalPolynomialComposition.starts_iterPoly' depends on axioms: [propext, Classical.choice, Quot.sound]

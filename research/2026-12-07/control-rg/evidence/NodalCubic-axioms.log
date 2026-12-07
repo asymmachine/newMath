@@ -1,0 +1,29 @@
+<ORIGINAL_ARTIFACT_ROOT>/NodalCubic.lean:35:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/NodalCubic.lean:35:22: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/NodalCubic.lean:75:43: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/NodalCubic.lean:94:28: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/NodalCubic.lean:75:43: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/NodalCubic.lean:78:4: warning: Unused tactic linter: `change evaluate (classify p) = p` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/NodalCubic.lean:94:28: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/NodalCubic.lean:108:13: warning: This simp argument is unused:
+  not_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [s]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeanMathContribution.NodalCubic.card_original' depends on axioms: [propext, Classical.choice, Quot.sound]

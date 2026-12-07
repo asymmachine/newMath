@@ -1,0 +1,1 @@
+'PoleComplex.compact_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]

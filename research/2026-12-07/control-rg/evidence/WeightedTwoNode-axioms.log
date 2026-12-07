@@ -1,0 +1,11 @@
+<ORIGINAL_ARTIFACT_ROOT>/AuditWeightedTwoNode.lean:91:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditWeightedTwoNode.lean:189:4: warning: Unused tactic linter: `change |x (k + 1) - X (k + 1)| ≤ _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditWeightedTwoNode.lean:193:4: warning: Unused tactic linter: `change |y (k + 1) - Y (k + 1)| ≤ _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'WeightedTwoNode.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedTwoNode.layer_tracking' depends on axioms: [propext, Classical.choice, Quot.sound]

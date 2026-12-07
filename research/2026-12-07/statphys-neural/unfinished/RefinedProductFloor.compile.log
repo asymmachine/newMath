@@ -1,0 +1,16 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/RefinedProductFloor.lean:21:11: warning: This simp argument is unused:
+  add_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/RefinedProductFloor.lean:80:11: warning: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FiniteProductFloor.commonFloor_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteProductFloor.SharedHiddenBit.exact_epsilons' depends on axioms: [propext, Classical.choice, Quot.sound]

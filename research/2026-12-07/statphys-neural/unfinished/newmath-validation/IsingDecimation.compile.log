@@ -1,0 +1,3 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/newmath-ready/Mathmatica/IsingDecimation.lean:20:9: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`

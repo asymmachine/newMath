@@ -1,0 +1,5 @@
+<ORIGINAL_ARTIFACT_ROOT>/AuditAsynchronousSweep.lean:193:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SerialSweep.net_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SerialSweep.starvation' depends on axioms: [propext, Classical.choice, Quot.sound]

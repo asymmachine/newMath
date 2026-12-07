@@ -1,0 +1,3 @@
+# Unfinished / not submitted as verified claims
+
+The Real-parameter candidate is model output only: no Lean verification was attempted before shutdown. Paper-only entropy/EGF/synchronization notes are not full Lean proofs, even where mathematical audits exist. Erdos827 bound37 and universal rumor termination remain unproved by this helper; verified components are strictly scoped in the top README. Original4.37.0-rc1 integration/replay remains the parent task. Historical compatibility error logs are preserved; no model runner, credential, lease or cache is exported. No API request is authorized by this handoff.

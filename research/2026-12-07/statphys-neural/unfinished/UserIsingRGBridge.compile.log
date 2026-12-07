@@ -1,0 +1,8 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/UserIsingRGBridge.lean:20:9: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'TauCeti.IsingDecimation.contracting_decimation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mathmatica.RGUniversality.Ising.universalFixedPoint_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mathmatica.RGUniversality.Ising.coupling_observable_universality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

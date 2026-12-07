@@ -1,0 +1,12 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/PointKFunctional.lean:52:30: warning: This simp argument is unused:
+  setAverage_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/PointKFunctional.lean:52:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'PR55036Point.pointK_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PR55036Point.no_average_only' depends on axioms: [propext, Classical.choice, Quot.sound]

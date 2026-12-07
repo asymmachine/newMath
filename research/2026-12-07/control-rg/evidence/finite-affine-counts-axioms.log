@@ -1,0 +1,6 @@
+'LeanMathContribution.affine_count_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathContribution.affine_count_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathContribution.affine_count_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathContribution.affine_count_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathContribution.affine_count_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathContribution.affine_count_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]

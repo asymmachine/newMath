@@ -1,0 +1,2058 @@
+{
+  "owner": "Woomou",
+  "note": "Integrity catalog, not a claim of proof completion or novelty. See per-collection validation.",
+  "files": [
+    {
+      "path": "2026-12-07/FUTURE_CANDIDATES.json",
+      "sha256": "efbbe9604c0f862242b0a4ac25366c598cf2a8940fdefa4a0ff99a16ababe4e9"
+    },
+    {
+      "path": "2026-12-07/README.md",
+      "sha256": "0bc8f14e61c36f376c27e818002fb202ab4728297db2cf8da56820bcdac92fff"
+    },
+    {
+      "path": "2026-12-07/UPSTREAM.md",
+      "sha256": "38f07bb22675bb7c7bcbcb6f18aa9d8548b7b306b569fc78bbbf726c20fde78e"
+    },
+    {
+      "path": "2026-12-07/control-rg/NOTICE.md",
+      "sha256": "d4b88f5770036b73a1ad2e415b18fd1f4e8b93d5cefa8cd29ed5b76db40ef7ea"
+    },
+    {
+      "path": "2026-12-07/control-rg/README.md",
+      "sha256": "7ccb0d402de5448872b67b7ba81889187a533945182b6c31040895347889f01e"
+    },
+    {
+      "path": "2026-12-07/control-rg/SHA256SUMS",
+      "sha256": "2da5ef0329c94e19665224022841a3af0a406099948ebccfab70d2158e376f91"
+    },
+    {
+      "path": "2026-12-07/control-rg/dependencies.json",
+      "sha256": "929ddc8ed49194b020a0cff78e6e75eaed1fcbac25cfe29d2ee8b01fe515bf73"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/AsynchronousSweep-axioms.log",
+      "sha256": "6f822d26b340c9215464d640b942c11804f45428bcc2bf571e82233881953fb0"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/BoundedFeedbackError-axioms.log",
+      "sha256": "2cbffe443519654078563d7745db911ae734a087e6bd694d7c86827f76597ebf"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/Cubic11Bezout-axioms.log",
+      "sha256": "ab3b5538945d5c3883c9368628c3c3f8fe6962b50bb6dfff9c28c94cd0e80e39"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/DelayWindow-axioms.log",
+      "sha256": "b48cc271f65bf977bacab5e311171e192f1e64f09b17ef38559871362e6cbe40"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/EquilibriumPerturbation-axioms.log",
+      "sha256": "17000e4c99128230011951e42782d515440a95b7abe3e9fc71a09d1e1d64854c"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/InvariantNeuralBox-axioms.log",
+      "sha256": "07229026709220ff0ae269fc06557ca95af646fe67449259b93897c10845facb"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/NarrowSquarefreeMultiplicativity-axioms.log",
+      "sha256": "1159606cf555a33e007bc2612dfcebfac159969f4a0e69363c5e287c013b3bce"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/NeuralSmallGain-axioms.log",
+      "sha256": "9dd747fc1ff93b72fe49335b46577a00bf7b7f1c403d5a14bc11f43b4e0c9bd6"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/NodalCubic-axioms.log",
+      "sha256": "bce188fa2f76b5a3633f7df69eb22c5028c2aa073ff66522ded50f41494c8be4"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/QuadraticCharacterPointCount-axioms.log",
+      "sha256": "c7cefaf926c9bfb288a1cfcddfa44034b471e75a339e423e81350c14fe07ea99"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/QuadraticLyapunov-axioms.log",
+      "sha256": "0430cfa9f05bbc7f5bf627a29f4abc711b5a77af28b66a24b8eb3a21d8147006"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/ResidualNeuralBlock-axioms.log",
+      "sha256": "d8ea5882ef32020e0a6a0ac206a8515d4a28d2744d9dd06c45205f8681d96e81"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/RowMixing-axioms.log",
+      "sha256": "9f7d268fdfc460130c15bcf47b8ee92914e02b2ad9f8fe0e03d7779b192bfa83"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/SwitchedLinear-axioms.log",
+      "sha256": "a34d5bfed05417f6fcbbe94505816c195c341bb9465a3ff9485d861e89357f5a"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/WeightedSchur-axioms.log",
+      "sha256": "12f808dee0c2dff08587666bdd7a5c5d951f9a8d8ab3b0d78dc5f1ac26367380"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/WeightedTwoNode-axioms.log",
+      "sha256": "32c3f6579f02ba9cc631a4f2650fe38684dd2d1da8756b34c832c4094bd7d92b"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/binarycrt-axioms.log",
+      "sha256": "33ad7e31961fc6ac779ade34e24a0ec590021eb017657d700e316521b2ff0011"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/birational-axioms.log",
+      "sha256": "ae8967bb2d277e4ae685b8c711b0ff0c45683f0fa1166bce62a542a7444cf4b8"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/eta-table-literal-axioms.log",
+      "sha256": "aafa4692bad3338dd5dd8a1562a037ec1a80530311cb319e8641c80d37979ee5"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/finite-affine-counts-axioms.log",
+      "sha256": "dce3a1a9d2418583cae26f5eee5d32b4662b03eae671f688b650df85b2430a70"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/finite-prime-certificates-axioms.log",
+      "sha256": "417623907a3c11a19a220ae92a7bc5ba198ea8593a9e245bd57e98fd92235c65"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/gcdweight-axioms.log",
+      "sha256": "4a5782b41a89179a917659895f2d9d589a5f6d261630bb7d502c106f297c296a"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/general-primefactor-axioms.log",
+      "sha256": "68efa243c3cb422c061a08751be7feb7fbdfc67546014f46fa132551ff35bd4a"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/geometric-rg-axioms.log",
+      "sha256": "b237a7827c63ea04b0b108e6ba47a496b85901feddab8fd52f1d95638d392219"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/moebiusweight-axioms.log",
+      "sha256": "cabac88439d906dee487a42bcc870ae417898ae0bb4df4dd2fff140761386532"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/moving-rg-axioms.log",
+      "sha256": "c42e6deca318629fc4b9e8ee9ad368a839e4dc413df01a68e0e81bb0fedb27db"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/official-checker-verdict.json",
+      "sha256": "0e98e06473daa3b00ae7aef6206b5ae082e79d2d4396ac4377856c9bfe7496d5"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/originalcoefficientbridge-axioms.log",
+      "sha256": "8e9828acecc5d08d5c52c9e4f1b2c73c4787cad22712b2bd6894bcad218c1fc6"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/primecase101-axioms.log",
+      "sha256": "7fbdaf5e907816ea6990cd213f484e60e38117950a2d9a2069d54a450a85be4b"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/primepower-axioms.log",
+      "sha256": "55a1e61e6a6b9d8bc89b29996b721144932b3b69e8b84ba98a1ae6ac0606f7d9"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/reduction-candidate-axioms.log",
+      "sha256": "ff4770007269d29ae1d6c109bc7ffd2504ec68a1120a39189cce9a326d6b7be1"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/robust-rg-axioms.log",
+      "sha256": "3258ca853b76f65b98848169235b8cfa4e7b530afe925bad02592edf053c7b73"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/squarefreebridge-axioms.log",
+      "sha256": "72c92fa3d99f614ee8bc03d655391b648f7aab5e4c5fcf3a048b28baeabd658d"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/squarefreenth-axioms.log",
+      "sha256": "dc55453cd679717bb350b1d68f49f27919272138e18d55130b432a32199563a3"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/stabilization-axioms.log",
+      "sha256": "8bbbb7151af79e0a282e5bcf52c1059adb63e0572df1b7f11ff47b4bca22a976"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/two-modular-inputs-axioms.log",
+      "sha256": "3e9e08fd317203f7a6bb895dc769de6f6d320d6e5a18eec597d545bd1c3dbfbf"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/upstream-H2-official-verdict.json",
+      "sha256": "5f13890bcefcd1e924817013f19501470aa550c2005862db52247998a3cbf5c2"
+    },
+    {
+      "path": "2026-12-07/control-rg/evidence/weighted-count-axioms.log",
+      "sha256": "33dc825e20b99cb9d8d164afe9b474fe6a2ece27ad53c4e5e8981c4717d545e3"
+    },
+    {
+      "path": "2026-12-07/control-rg/fixtures/prior/Mathmatica/RGUniversality.lean",
+      "sha256": "5ab196cfb9e719db77c7aadadf333f39de63c9a12ce8311d47fe64746ba3b19c"
+    },
+    {
+      "path": "2026-12-07/control-rg/fixtures/prior/OMAStatements/S_oeis_a366417.lean",
+      "sha256": "f7104e2455df717a81ae4471dc8bf3201e3933f0dbb08fa92ccc762c106ef1d7"
+    },
+    {
+      "path": "2026-12-07/control-rg/fixtures/prior/reference/upstream-H2-proof.lean",
+      "sha256": "af7894e12c70fd78b7d8896f4de79e7f086dbea0b81569a6c9e58e452361d0db"
+    },
+    {
+      "path": "2026-12-07/control-rg/fixtures/prior/reference/upstream-existing-R1.lean",
+      "sha256": "fab24a8e79e5592b24d5eba4b8181f4db35e2c9cfa50fe55a25c57c39c8eee7e"
+    },
+    {
+      "path": "2026-12-07/control-rg/licenses/Apache-2.0.txt",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "path": "2026-12-07/control-rg/scripts/verify.py",
+      "sha256": "b4b6e6dd21af33b849c3b04dabb12ffb6573a5e49d2a0a7c4e6875d885e9abe8"
+    },
+    {
+      "path": "2026-12-07/control-rg/sha256-manifest.json",
+      "sha256": "619154957f673297307d0f975607ba171e86b2a258a0823f3670628b7a8837c4"
+    },
+    {
+      "path": "2026-12-07/control-rg/source-inventory.json",
+      "sha256": "55d38c3fc58af4efadda9bfa0992a6fac1805a8befc4d97b095a1cb46cb4589c"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/README.md",
+      "sha256": "662aff5b147d83ad06e831ab665ed60febeb631a4cb36fa1fffe3f6edcfaf3e1"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/SplitElevenReduction-errors.log",
+      "sha256": "0399416e9d5b7efce4654c9961afbc85175fa65064c9bf59fd19ebcfc87b165c"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/ZeroCountMultiplicativity-errors.log",
+      "sha256": "a474f44ff477af2a17d29cb3644ec495f437aa311940c95653b0b59eb4574d43"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/candidates/NonuniformRG-model-candidate.lean",
+      "sha256": "f8b8ffe502d1133f0ebce59f5b65da12ed6129e805b5369a8d4e79178f77a444"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/candidates/SplitElevenReduction.lean",
+      "sha256": "09f4f2dd884b9583c54188de2127bcfb26bfce53de540bafa4d9dc11fb05a9c6"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/candidates/ZeroCountMultiplicativity.lean",
+      "sha256": "ca79701dc677083144c69e6455e228200692f050f7cb3adc0f73cecd7c201aef"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/arithmetic-rhs-euler-factor.md",
+      "sha256": "be06a441d47d16a72fe7d244089c14a5bfb09f3de53c7caa9604551e5607d7c6"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/asd-frobenius-arithmetic.md",
+      "sha256": "483fdb2a0c0855eb46b4af783a744fbd28d7f29d00eb7a2cba8ad17d329653f4"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/bad-eleven-node-parametrization.md",
+      "sha256": "ee5e5ced9e7229fe19a870d6ef83af5264cd4f5e3e58f794392a1074c7f9fdcd"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/binary-crt-weighted-sum.md",
+      "sha256": "f7464ae111f922ebf5599f94c5be69acc23b74935674a9a9cf9859adcf15ceef"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/birational-field-identity.md",
+      "sha256": "16914c9dd312bf9788b3e94865a931f9224303bf63c58ea5ce84a02ca90bf55d"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/checker-reduction-packaging.md",
+      "sha256": "45ba999963834b4bc66ab7bb26a77f5488f5e8db6c95b2ee6bdcff40896d39b3"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/coeff-source-proof.md",
+      "sha256": "5256073b5cdab8862947e50bc340e2445dec0ffb4f34c31447a719905ac35e8e"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/coefficient-divisor-recurrence.md",
+      "sha256": "f06f7c31e0230dabfac2dfdc97a214fd24290d02b9c8d35fcc7df008bcd3e6a1"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/control-asynchronous-sweep.md",
+      "sha256": "b79280ebc01c39f4d363fa35a52f652b2b2b569c3f092b84207aad0c03a3407f"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/control-attention-nonexpansive.md",
+      "sha256": "e43c923b4af739e64dc60915600f6617ad7df088570c1a06b462d75a167f156a"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/control-bounded-error-feedback.md",
+      "sha256": "595b41800c7326adcf02232aca339754ef8bc4f2adf94a0e6a84e5213d629581"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/control-delay-window.md",
+      "sha256": "e245854139eba1ea9e5932e80ff8a99fd36af4dff76f0301771b698d5d96727e"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/control-equilibrium-perturbation.md",
+      "sha256": "94da9092dd41046b824c6411880afbf9dc45ac27d9c5c29e354644735f28f413"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/control-invariant-neural-box.md",
+      "sha256": "d4f883045320433f63da2c768346ec0a0405fb2db3944440e33c1f0f0a63b003"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/control-neural-smallgain.md",
+      "sha256": "783bc5355f40c6546e8aeb51db9802b5156e16819d9fbf0b18b2748ec3693314"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/control-quadratic-lyapunov.md",
+      "sha256": "037fa1d8905ac68bd9b7f7f2dbb51c0ace0b2311b6ad228aeadae4e0b4617035"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/control-residual-block.md",
+      "sha256": "17f3c5924c6d6f72dfa46d097001c042300c2c00ee46d06fd3104f33a17308b4"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/control-switched-linear.md",
+      "sha256": "06b8af10077ad3985d1fa6e69f071ce8fe0077b5d0003fa0e2e7e66d4de3580c"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/control-user-archive-inexact-RG.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/control-user-archive-nonuniform-sol.md",
+      "sha256": "a7b5053351c5f81c58c81ba4c5f58ce535c038abeb212e5c173f0de79231a4e8"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/control-weighted-schur.md",
+      "sha256": "3449c884bf68da7d398d6507a0a042c993b5fa6218853d3d84ef8c9f597dc10b"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/control-weighted-two-node.md",
+      "sha256": "a762e9c8b014c63c7828ad3323c008c069a9c0261f9499c452068129ac713487"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/coprime-weight-factor.md",
+      "sha256": "e470cbe0a7332f2e5672d7d970e24a84281e035303651f876c2f66f3d5f3351c"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/crt-gcd-weight.md",
+      "sha256": "0107f5bbc2f9c7325bde76959964657f87d8f66eec8c2cdd7a2762c6a5f9d37c"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/curve-five-torsion.md",
+      "sha256": "9368f85c0b801ab8f44d3f2709120e11c7ff2ef68e1babc9e2e091f0a26a2927"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/divisor-zero-count-multiplicativity.md",
+      "sha256": "bc0b63a82001ff2d3b1e110064f426014dc3e683f72c96dce2c554cc54492089"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/eta-divisor-recurrence-repair.md",
+      "sha256": "53c115c57444dfa086f12e370beb844f8d1be65e57362f7a0dc84246cc973651"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/eta-first-jet-repair.md",
+      "sha256": "c31a780eca7c08633b373763d47c39a5b76d846a18d3d47c49477362c4e11a58"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/eta-qexp-minimal-extraction.md",
+      "sha256": "f29d867b04185bbbcf613beab308c43415e0ffd1eda6a53a2e41611749ae2bd8"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/finite-eta-recurrence-extension.md",
+      "sha256": "5401433b0b617c85ff3c2cbee43a9bd0038d99b309740895b51674fa42141cd8"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/finite-prime-certificates.md",
+      "sha256": "4945694f84d1cae58655ba3b6160e495e5e6f620d76be495d1d2e1d09ca5696e"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/five-torsion-card-divisibility.md",
+      "sha256": "530b47e77b7ec0c0ee3ce93c01e45415c9210e5c8b730023addb49066141c33b"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/general-rhs-primefactor-formula.md",
+      "sha256": "d2d0ec44a96cf230e368a9325d22a4f3f4c54b7281450a5015fd5ddaa26c4e53"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/good-prime-card-trace.md",
+      "sha256": "f6b4b8d0f2eee678b364999a03fa7cdfb2e758e54f2c475450fcbf7ddd60de68"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/good-reduction-field-certificate.md",
+      "sha256": "64dbd2467aaf2dd0f8197988958fb3ba80100ea948003438718454a3ee7ef1bf"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/icc-residue-reindexing.md",
+      "sha256": "4e7d8f752fc223583922fffe5cbcf85e536c2ad80d36e979154ca03b0430c710"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/mobius-divisor-bridge.md",
+      "sha256": "b74b6134d2dfd4ab0a500138f6ef5b48e3071d9b0001cca80e18f09e8573c344"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/modular-eta-periodicity-proof.md",
+      "sha256": "fca7d6be334ac45897cb66c1e560043ac39fecb83a94a746951ff6ebe9271b42"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/modularity-source-boundary.md",
+      "sha256": "68ab5d5887491dabcc7098591601efcaeca5527a3835a669b9d2a4613afbabb5"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/narrow-squarefree-multiplicativity.md",
+      "sha256": "31608d79c21463823b3dd62e855e1b7c56553096207264d07ba1cbe93feb48ac"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/original-coefficient-bridge.md",
+      "sha256": "2253a61e74a6e101f0ef98f0d88d1a0d8e0d2ac9cced2af3f82575695699da17"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/prime-local-count.md",
+      "sha256": "4c90d4f0db0889674e6e8a9c6b6c922494498a669cc42e9ca8a90879b16cbcf3"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/prime-trace-remaining-route.md",
+      "sha256": "48b376b2e911a4028dc5974168ea550be84a284c946853c101669f4953b02ade"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/primepower-compile-ready.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/primepower-rhs-extension.md",
+      "sha256": "d7a894b242fcf5b4cb5c09ed68f8a8e32b28088aef993bdb92c3fbc376f9252e"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/primepower-uniqueness.md",
+      "sha256": "dc915a191dd78fad24ae59399136b594320b7d7a0346e1c3d157f6abacd2278b"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/quadratic-character-pointcount.md",
+      "sha256": "16066cbca00be27c360bbc0bec49038c3f0fb583aae5c2c57ca78e9519870ae9"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/reduction-independent-audit-round2.md",
+      "sha256": "66bf6c1d58fe06ecebaabcaadd08e82f800e7ae02d46c0ae9e71e5dedfb8c0ab"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/reduction-independent-audit.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/regroup-gcd-bins.md",
+      "sha256": "700b9913cdb997a60928d278b37a67a99c96331b3824154982766d1338680e70"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/split-eleven-reduction-certificate.md",
+      "sha256": "05d417984a00cb6c4e244fe2b4678927a251db15b32eb8080f9f011e03f77d49"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/squarefree-enumeration-converse.md",
+      "sha256": "3c87c098f280e0c7b5b1c76dd87bc05ac5817e16addf89b8f38f47fe6a59676f"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/squarefree-multiplicative-bridge.md",
+      "sha256": "7d60bdaa5e4bb2199059e684dc8098c82b431ed1fed86a13c793707bb2c9d52b"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/weierstrass-eleven-invariants.md",
+      "sha256": "4ff40b340e6cbbbc9c9fb847f5adf9bb7f4096bee5f04dc18939790af89363f9"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/notes/weighted-exact-proof.md",
+      "sha256": "05e8d50aa2c60965dc2d94e8815d07cae85d149555d0d14676dd648e1a59e424"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/superseded/EtaTableLiteralCertificates.lean",
+      "sha256": "95ca4fcf67196149a925cb06c426bba91f4c66e8e18daf234fdb5c2d3720256e"
+    },
+    {
+      "path": "2026-12-07/control-rg/unfinished/superseded/FiniteEtaCoefficients.lean",
+      "sha256": "b563b2ea673ff7f61f72edd7e8086deabfc178d91e2fe33053f474b74876fc1c"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/control/AsynchronousSweep.lean",
+      "sha256": "406970317d47cc237a42c4d40d93bffc791669c85d969cfd23c87348f7e643f9"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/control/BoundedFeedbackError.lean",
+      "sha256": "02e27d819eece385b93026c28cb0d7cca8cc6c385c2c3f34f895a0d968659d27"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/control/DelayWindow.lean",
+      "sha256": "174dfddf11041cff632d01c8726f474987441b928e2b5b54935e2c7f22c34476"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/control/EquilibriumPerturbation.lean",
+      "sha256": "bedc4e66cbc8d5bb71bfcc5681406ac39eace9705e228946e1f8a9290a52e694"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/control/InvariantNeuralBox.lean",
+      "sha256": "73864575ab74dd9783b10a2b4b99e7eb622f40c39e0b370cbd6b5f0a596bd85e"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/control/NeuralSmallGain.lean",
+      "sha256": "ba2f566e009eb3f6a648872f3f73e49b76f147f5198d7f0a76d6855dfc1db294"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/control/QuadraticLyapunov.lean",
+      "sha256": "61de8818591a301c9f17b1db442288ec4e8142aa58ff89822874b74854376f39"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/control/ResidualNeuralBlock.lean",
+      "sha256": "c2d4cabf3bce226deaf31ed05acb863e73f61df7ab2ded76e9af38d387ffbd6e"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/control/RowMixing.lean",
+      "sha256": "c010921a713eaad37f310a51955504e2ce12347855251f8b85a0ce44877ae11f"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/control/SwitchedLinear.lean",
+      "sha256": "1e6ed82e2b32a85edc2376eb5c91ab59a2b5c9e2a3bb6dfe51c5f2e2b57a1f6e"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/control/WeightedSchur.lean",
+      "sha256": "82ef021bf3407a6e39d5c7e1bcff9efbb5d111f718a5ff673a72f86c1b9c5d52"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/control/WeightedTwoNode.lean",
+      "sha256": "e28559977b1a269931783c1d090649a7f6bee5cf2c66f58c5c1500cc323f8a54"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/manifest.json",
+      "sha256": "caa5cfe30de01aa38a8bea6f8075011533f776092eed2b7f6dba78252c2393e4"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/ASDTrace.lean",
+      "sha256": "3c0e94b1cf3ef3a53e5cefabc61f872399c3b741941c54fd8d3faf401a9c359f"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/ArchiveRobustRG.lean",
+      "sha256": "472727485595156bab8a011d4b7b388c5f3a34657bccc58d3647c4b32471c24b"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/ArithmeticRHSEulerFactor.lean",
+      "sha256": "2fb4adc16e7ab0c42d96a398d81a3cd64bcda449500a3c238aa50cd3b37155f6"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/BinaryCRT.lean",
+      "sha256": "2a0779f24303405df323740d98abe9cb27dea1396bae6bb02a0a3e95b5f6e664"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/BirationalAlgebra.lean",
+      "sha256": "6e45a8c09a3b998878b7541678904407ff7d800526a3e02fb8d50afc9b768c8d"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/CombinedArithmetic.lean",
+      "sha256": "6d343b6829ff38d4c204c7cf3aa70877bd8f9bfac882180f58e89e7b894c8900"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/CoprimeWeight.lean",
+      "sha256": "67d46609939d769dcfd04124b727c21171f1ad4234f8338769ffe108d034bede"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/Cubic11Bezout.lean",
+      "sha256": "7895a2c21d679365ef902af514f959e26660a764ca3238eb176a125de95cb76a"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/ElevenModel.lean",
+      "sha256": "004d6c618cbd0cc94f281df7a0408d84ea6e89eaa3a5ac44d238dd407e88f5b3"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/Eta11Analytic.lean",
+      "sha256": "f26f3da92ddf2531b5030c657f4aefe42b4fd0d11935dc9516c6260460b6fddf"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/EtaDivisorRecurrence.lean",
+      "sha256": "9b710dd1f860e39d03f845f8df9b85c04dafd28b5de11803c004794bc67cd257"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/EtaTable.lean",
+      "sha256": "84c59b54908e70b0b8df9f1e63f1f44dab3d32436810d9f06ff4b4190fea3811"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/EtaTableLiteralSmall.lean",
+      "sha256": "d487a8fae046155ea2b1313414f772435c50a213f07699f7d77f5060ac044a0a"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/EtaTableSplit101.lean",
+      "sha256": "b07223172e76536a8a716584090d88b9fbcc4e15adc17db26a38e3636cade89d"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/FiniteAffineCounts.lean",
+      "sha256": "b7664ae30227dd33c4be20d235d6a2e714566ae71584f7a3690fae28ed0c913e"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/FinitePrimeCertificates.lean",
+      "sha256": "e3697fe921475968436d7dcda2651ba0423396da90678e8cd15f90da6ea9003c"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/FiveCardDivisibility.lean",
+      "sha256": "38833f069833f59e8b0824af7c26a28e557efb681dd12c0abf0dc24b2efde155"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/FiveTorsion.lean",
+      "sha256": "f990cf669ea0926e5e238fbcb02f847f42f39d8c832da3bf90ac9e8b99350b7b"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/GcdBins.lean",
+      "sha256": "381cb5e6ead00bd35b8e9180dce8915420685f2e7d1eae74be381fa40335d444"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/GcdWeight.lean",
+      "sha256": "ed1c65efcd052d8f78de8c7306ff6d456919a3cb24bd155d606b8ea00e0725a3"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/GeneralPrimeFactorFormula.lean",
+      "sha256": "4e81b0e19e4674ed0610784f95bb0968145c6326e134c78cddb7508f746d83cc"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/GoodPrimeCardTrace.lean",
+      "sha256": "85e7211c973c39ec11259f0f841fcff13f77b13ccc875f99b83df559e097bf8e"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/MoebiusWeight.lean",
+      "sha256": "b6713e6089521d4f0fe891608d6931aa12373ad98d927fb0b2a6c2238ee482e5"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/NarrowSquarefreeMultiplicativity.lean",
+      "sha256": "931f64dde6b1cf98c974fb8bcccbab9aff38897e4bcf377b18e235210b373c58"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/NodalCubic.lean",
+      "sha256": "32d9dc37c48fe44d1eff30c78a1695dfc376565b2e9a5b0ccbd8cde1805c000d"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/OriginalCoefficientBridge.lean",
+      "sha256": "4f3db34f87cb7dbe47783339ebb39f905b17af968b27c8390db631ed3bffe076"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/PositiveResidues.lean",
+      "sha256": "3dfc0366218bdd7e8e19764248eb35f01d9b90d176c91d1d38dfaee04ebbdc89"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/PrimeCase101.lean",
+      "sha256": "3c921e3125c7565063797123c7df5ca8101e7adbee1d41f6ea475b8c8f2d300b"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/PrimePowerExtension.lean",
+      "sha256": "bf5285e89fc1e86a40236c6ad69594a2f0058aaf5be8015d80177a464d2e4b45"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/QuadraticCharacterPointCount.lean",
+      "sha256": "233df822cfe8fe1631d482c986310f76fbd2873a3f373860b857b50b127f383e"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/R_oeis_a366417_R1.lean",
+      "sha256": "7e69180d630e3a506731afacf05b8ebab86df946dcf7ce2e427905b1cc395e5e"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/ResidueReindex.lean",
+      "sha256": "f6aededc3c77db7d1af648384eef5007a179dfe23bd93b9c1a08959a9921f70b"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/SquarefreeBridge.lean",
+      "sha256": "92c1b6fb4de86f4e3ac9f43db1c725db5aa5af7c89eecf12c230a3cca0dcc98e"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/SquarefreeIndex.lean",
+      "sha256": "638320cde162eb18c1a9dbbc0c7cde6ec3f22b081420a2dad7c3bc6f5474164f"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/SquarefreeNth.lean",
+      "sha256": "eb9c02e504e5f8b04ff079a85e3e0a6d38537a17cc85dbdf3edf74bbb888f61d"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/SquarefreeRestriction.lean",
+      "sha256": "c52c3c02a8cbd10830059b19517e39f02a1aadd0e8f937122388a46538d49804"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/Stabilization.lean",
+      "sha256": "cf546408d4ad111e013441e425b5f23388b631f3f32d9ed5d52da542ad055be8"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/TwoModularInputs.lean",
+      "sha256": "7b13522089fa1753b1be86a5c65bc7d75254591df127b452da034057c2b2749e"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/oeis/WeightedCount.lean",
+      "sha256": "d08d06b9ed4518dd0f60b901ba1f39ccad46756ce64eb087d25d0ead2ccb8ec8"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/rg/GeometricNoiseRG.lean",
+      "sha256": "337bd556226f3b9dfe00d7ea898266b1fd997536732b4dd6a5a42819f0eabebb"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/rg/MovingEquilibriumRG.lean",
+      "sha256": "d80e5b3d6c98fafe0c03eff95b2927c8feed679c4189431c2bf0e8f35690b96b"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/rg/RobustRGUniversality.lean",
+      "sha256": "40c69aa0609e14837e0928fa276b5f942f0657020d8345791165c76f18a50496"
+    },
+    {
+      "path": "2026-12-07/control-rg/verified/rg/VanishingNoiseRG.lean",
+      "sha256": "510efec78a7622eb29a97c18ed4869bf0f6d3ba490d78c6dd2ee4ef152e36a93"
+    },
+    {
+      "path": "2026-12-07/control-rg/verify.py",
+      "sha256": "ceeb29e4cb78130f5c2a1378febbbcf59c24bf51e933e516507aef555afdf426"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/DEPENDENCIES.md",
+      "sha256": "f6fbd98a4955f22df8391b2836b342e0999ace4e955972b5e1945397bc2bad90"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/PR-READINESS.md",
+      "sha256": "56ac4c5763b732f423fd8f4026e4a84e5c8b1bdf1c4c8042658cb8e3b08c4e27"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/README.md",
+      "sha256": "d22331d9ca05ff653d58f8b835707131c29c41ea166da4d6c51b588b9ad947ec"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/inventory.json",
+      "sha256": "5132815c948f31dd3ecf8f65d8694abeddd54ad24745ad98beb222bff178ef7d"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/lean-toolchain",
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/licenses/mathlib-LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/pr-review-evidence.json",
+      "sha256": "a77e6e65c0c87499ec805498a4130388ba695fc946575a347ead3eaa3e5ddaeb"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/prior/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/prior/Mathmatica/PeriodDoubling.lean",
+      "sha256": "5532d4d72ceec56b0f8470b3ab7af352d9fbce51803d8b75c87ea200a1510d4a"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/prior/README.md",
+      "sha256": "cb04b2906b9e209ae7f9a2bad295a2cb99ff57bdc43989b1d640333d096852b2"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/support/N16-exact-phase-cells.json",
+      "sha256": "09e4addaad8ae8642c12e2fd49cd96e7edaa93dcb2d9f52340f8a873e72377b4"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/support/cells91.json",
+      "sha256": "5e60352dd578e8a998911dc078f9299549593aadc353cd33d8e7418f528aed23"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/support/check_finite_logistic_phases.py",
+      "sha256": "40f90a56149d8da42bbe189198572598271d0decdfaceecd6181a0827c84682b"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/support/dedicated-family-validation.json",
+      "sha256": "7bf2a031b2177df49a5342cb104293ad6426336ecd0560bda318d95e093a468b"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/support/generate_phase91.py",
+      "sha256": "70c221b28d65a587c438d163ef307c71d2b164043f8cdab6b96de3e9814bdf78"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/support/injectivity-counterexample.json",
+      "sha256": "071713f0a8f57b80619938dc5b204203601938bd78f4bc69081ff7e28b3eca8b"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/support/rational-family-search.json",
+      "sha256": "1eba73dcdd7c3429b642f810de3470147bffd5ae9578cc2544a1979524ddb794"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/support/rumor-exact-validation.json",
+      "sha256": "5f6495e6d30128851a73ebbd3334872c9b4f5cbb4e7378e3c2bfae14a58b181a"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/support/sevenpoint-exact-validation.json",
+      "sha256": "1a01441e9edd34185cb8a7ddaaca27a7f5ba955b355d4adba9c67ff0265f90cc"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/support/validated-fivepoint-bound.json",
+      "sha256": "09a72680e663589caad6907d7f99f0c195466fb75aa6cda5c5f2c36993c89d71"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/README.md",
+      "sha256": "afde627366cc920c2d980882c7a681404f32484d3d7562bd65935754d5d306e1"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/RealParameterCandidate1.lean",
+      "sha256": "ef3e791073aa658d2c744590d66ecd5809723cfa67692ede62e31066f4f4a889"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/STATUS.json",
+      "sha256": "50de39f46f4ef7b4d5b0b954b0ed63ee0879fcfa244f70d25348a016ada012fb"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/bifadc-real-parameter-sol.md",
+      "sha256": "6458e3cec769aa53ecb2d10971a145de2cd123f4b3bba89de04d65290db38949"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/multiplier-extension-build.log",
+      "sha256": "25efe7fa132547d98e149f80d2e219aab439e84265eb60bfc192525c063af390"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/original-compat-build.log",
+      "sha256": "468edf0bef6a140febf75c3690b96b4dc99d2915e3bb1bf36faf32e7d2162047"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/patched-compat-build.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/rumor-coalescence-audit.md",
+      "sha256": "bd863f9fae1ed7075da29f3f90f3e6a594225e114e8d46b01760eff5105b6045"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/rumor-egf-classification-audit.md",
+      "sha256": "89f777863a435322184e7dca4418e765def06a47b2f2399231340be5e3106ea7"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/rumor-entropy-audit.md",
+      "sha256": "e7d7d21c7a34f6b6e7d6906d90bfef0b4226bda890f2231375f07c97c882f41a"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/rumor-factorial-theorem-strengthen.md",
+      "sha256": "4b798a51c44792fa243021123b24baf0354c28ac3dd6387a2acece9f4cf9fe99"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/rumor-global-synchronization.md",
+      "sha256": "4362416082b61169599306c1ecb742aee83734546577e9192bb357777b3dcdc6"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/rumor-halfentropy-independent-audit.md",
+      "sha256": "6e0049d16d9095239c46febe4be34a3ef8b836b0f166688a8dfb7b523ce2a674"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/rumor-padic-proof.md",
+      "sha256": "a6b6572df8045b09b81aa4acbe4bcccf1b9608534a1c6d767072939b980af97c"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/rumor-quotient-identity.md",
+      "sha256": "c9278e1768cc7b9756be768d064fc5865234814219dbe2c5dc0b9398d17db33f"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/unfinished/rumor-synchronization-audit.md",
+      "sha256": "40f1d5b1b74b910d9934d9956d0f20f43fc0c364264ab9f06c30f8dff789a225"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/ADCDACErrorChain.lean",
+      "sha256": "4f67e39f7cfb4688232a05708f94f28bec89bb727f56f32bfe68d46300ce9b70"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/BifurcationNormalForms.lean",
+      "sha256": "c76f49dfc7e74dc0dbd27e69c8414af623d7bc082d4c0d0f75b7e2e1e6f3ceca"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/BinaryDAC.lean",
+      "sha256": "791907453e7a779103b3aeeca5e58d7cc0246dc918fe6e5f18ebd60853409c8f"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/EdgeCircleCap.lean",
+      "sha256": "9d241c4c6793f20f043724f07046e5e5c7822ca0473c49c6cf13c74a1ec98aee"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/FiniteCycleWindow.lean",
+      "sha256": "86d8bac3897d22d451a3e008a174e7efd713ada820064de099ea6b3371b6102b"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/FiniteDegreeBound.lean",
+      "sha256": "0d1777bcd22817b1869ec95a3193a7d18a9b9f634208f85e76c217a4c792dd01"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/FiniteQuantizedLogistic.lean",
+      "sha256": "54e1be5565cb29889600ff69de1309da9cc8645dee078be161756fdf9a5e369a"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/GeometricRainbow63.lean",
+      "sha256": "78ba24abeaa48f4e567c021c9b6125ac6acd99e54f3ccf34e64c666cbbe95498"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/IntegerSevenCertificate.lean",
+      "sha256": "206b5c5a7b96f9702c7d2558424700593cb23867a8c00c789d1c9d43b3496326"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/LocalMultiplierStability.lean",
+      "sha256": "325801a076d57e0164e8fe8c685e7d32f062df4844b29ee7bef48aba6478fc9c"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/Mathmatica/PeriodTwoMultiplier.lean",
+      "sha256": "1247355de50d99eed3502a5bf8e75f111be24a281aaf4ce558c08fe0e6fec7d1"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/N16PhaseData.lean",
+      "sha256": "17e9edd7dfd0c9933f06afeae8672855a2b5e22ee425a8e649e1c14a73a36476"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/NegativeGainDynamics.lean",
+      "sha256": "dc0ba1783ae55f8523bd678a91ce8644852d35e49977995853b29f644dcfe61f"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/PairCountingCandidate.lean",
+      "sha256": "0c730ea223d33395bd65d9c271de6b6d55458a4c459aca1ee6022c2ffaf695f4"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/QuantizedContinuumContrast.lean",
+      "sha256": "739bbaccdabf27085dc3991e914bcfbfd8a161f97767f1fc76903576bcad3a61"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/QuantizedDeadband.lean",
+      "sha256": "5a811cfb8ac1ddbf09cbe536893d9e109a2e55dcdaeff4cda2d9947f15256e1e"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/QuantizedLinearError.lean",
+      "sha256": "4303cacb6dd51bb3bcb7c6a6bdaaa0c0157d7c9826469f34c34a7bfd2c852175"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RadiusCertificate.lean",
+      "sha256": "a532d96613746b3a33cfcb68959c607e17456547a629b0361c15210f7258b88d"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RealCircleBridge.lean",
+      "sha256": "e0d384547746163a94b27f9bbc139c2c5f14287c66ec92f9674fae83eb959cb2"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorAffineTransition.lean",
+      "sha256": "7f082ace145f055e95ef658f24c22b9a23c07ae021322d39687e2acf8bd0d364"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorBinaryDenominator.lean",
+      "sha256": "bd69ef13cb7e7f976cf4b4d4499d94b1529ef6d6a30e197a42645689bdd87cfe"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorBoundedRecurrence.lean",
+      "sha256": "4cab5cd3e4bf4bff5f6f5b5fd6b80bf4476a918ab98c797629839b54d424d87a"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorCheckpointDivisibility.lean",
+      "sha256": "c5a6069e4110cf0f601695605ec1b7594e604744fbfc5cf587be70ccfb362eca"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorCoalescence.lean",
+      "sha256": "6d3d7b002dc6b4303b773a246ceef487c929a189155867f39a2c636d103cb9f0"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorEndpoint.lean",
+      "sha256": "be69b25e32de84e11cacad9ae724693ff513415dfe0a6c2638bf2e42c3a12f3f"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorExpandingErrors.lean",
+      "sha256": "47a175a72e6c7fc09170fd7f5b3a59e7b06c1c677c9f9ebd4a74f5a79ca4c779"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorFactorialApproximation.lean",
+      "sha256": "49b6e438780c9300e74e792c35c70f7162a797b90b4c6347ffd82996b8420863"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorFactorialTails.lean",
+      "sha256": "d4f21c434d41a89307b4dfe85e8bef227d3f8016671b66f9ec70e1b0da9c122e"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorIntegerRigidity.lean",
+      "sha256": "d3dc7073d69ffacc678f78e6a6270e60966b3d8aafffd190fa5b584387e9eb3f"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorOffsetReduction.lean",
+      "sha256": "c693993ba477ecf593c6d714f694dadca0ad222bb8b62753af1ffc8dcc9ffb0a"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorPrimeDiagonal.lean",
+      "sha256": "2d5c78039e4aa040860f107755f7d5171cb2d0b8dda14fc054c8bd127ee7af14"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorRationalTail.lean",
+      "sha256": "e5e5d1d7a1feb12bd25595512606ae88420cd975fbb484a42e8ce2cb551cc815"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorResidueCardinality.lean",
+      "sha256": "098fd6f9633aba8597a1e0150f4df829e657a848fb8653ff1027ed97183085b1"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorSecantSeparation.lean",
+      "sha256": "6221a4e959793d191f8ce702150baa08bdf66ff36ab421c4827f355d598d8daa"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorSparseDigitBound.lean",
+      "sha256": "71919b3e249091ba72281e0d6d6a21d87f2475f3d2c5ed7a966f2b2beaebcca7"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/RumorSparseInverse.lean",
+      "sha256": "13ef4999744b70be3acc6b04da50a700a299a38547f1028bf853720cc0326d50"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/SARCertificate.lean",
+      "sha256": "d6eca86db417d67e9b531e663be56e8ddee254121b6f9bbab503829d4b96d795"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/SaturatedQuantization.lean",
+      "sha256": "f4273521fe440a78b2c78f160fda986cffa5e0c4dbec7b36ed197dfe82529223"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/ScalarDiscretizationError.lean",
+      "sha256": "3e0f922b58881b9f67ac8077c85b0d94f007d5389473b4e68405a120e02ac30e"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/SigmaDeltaInvariants.lean",
+      "sha256": "11037dea58665652aff0fb5ddab893ba1fd72126d30fcbac0325d59c92ee768d"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/StochasticRoundingMoments.lean",
+      "sha256": "4395f2943c762bf413fd854efab1dfa6579f6d7674866fcb0a54d4310ee128a1"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/UniformHalfUp.lean",
+      "sha256": "990eace85387542a63e23f91c28273d1ab0269bf25f4c9130bc6cb9c7d2327d8"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/WoomouPhase.lean",
+      "sha256": "c12c51b71d51371666e22b8e207a360a3ab8d2cfb5f87f58eb447a2ef6a8634e"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verified/WoomouPhase91.lean",
+      "sha256": "6849d1b4c62c5c363c7d539e86513c979ffaecd4bc103eb31fd0f3755109dda7"
+    },
+    {
+      "path": "2026-12-07/discrete-adc/verify.py",
+      "sha256": "1b708cf9bd23df9f9d817e015fe8abcfb3016bbc274b33dfac814d86bec0bc3b"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/README.md",
+      "sha256": "e7ee9afa00dff004c9bfff26c498ace2795ebbe66c9ae1af3edfadca241ccaca"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/manifest.json",
+      "sha256": "0b67525aa2cd86956c466d89cf62ffa3cf8c8f0548a1f124c741f263226050ad"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/AGENTS.md.txt",
+      "sha256": "3dd6b9bae09e0a553f748e59335988edf0ca09e7d1d033d0350c543428d776bb"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/AffineCosts.compile.log",
+      "sha256": "324eed626cfedfb942c0cca1c16b2ceb396522601089610e069e0596751690f5"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/Basic.lean",
+      "sha256": "cd76c7e2a0d172e60d35beff9bb940e168737147133be5acb0627e7f7595a8fa"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/BinaryExactTV.compile.log",
+      "sha256": "b5e1b43d9849a671ed47772075e09b5ef154ece7c9f2f2f1179d3a62fff709fa"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/CLOSEOUT.md",
+      "sha256": "2ba19fabc709a6ebe944ca859b9ffec892b9a6160ed08617733dd256a32e33e8"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/ChainCovol.compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/ChainCovol.lean",
+      "sha256": "b9f1b6177f532c8c6f8d20e889e6ca7ff7e8ac6b6f98b7d147f86ece4693c65b"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/FaceCircle.compile.log",
+      "sha256": "2fb8d669185ccef13ff6729c5b8510771372905c2746c2b5bc06f689e43c5584"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/FaceUnionUpper.compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/FaceUnionUpper.lean",
+      "sha256": "90dd49631a5d6d3461df46020177f7173cb8de98a1907defa4c91e6838c0ef2e"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/FiniteHadamard.compile.log",
+      "sha256": "874c54e67a613e2edb24ad7899dde30cc315f627bf509fb6939209eebe215aa5"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/FiniteLogitCE.compile.log",
+      "sha256": "92011297d306943e88001f67fa4d7d2c627a479274ec8136a926aa951216d4f8"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/FinitePointInterpolation.compile.log",
+      "sha256": "2917f45faccc63d9996311f45eb947b3a57457eb0b53a7440baa81790029c876"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/FinitePunctures.compile.log",
+      "sha256": "332dba962d45955290b84859ddd206085241e2d96161f75e05abd49d3e36748d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/FiniteSoftmax.compile.log",
+      "sha256": "2043cac2892ba48b8f1f88577878d00b9dd3712b6133dae1ea69a9d467797d71"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/FixedPullback.compile.log",
+      "sha256": "3005b359ddee5b6f52cbd17332d6995ead2ec1d3bd0f63168073fd4b7747f97d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/FrobeniusInverse.compile.log",
+      "sha256": "d6ad5e61d51d1b60aa2b525a5109fa86ce8d8923613492dad3bfd1af9501e853"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/GaussianAttentionMoment.compile.log",
+      "sha256": "474bc7dc204c4004295a08ab08516401dfe2b3863b2233f2323f822102faa70d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/GaussianAttentionMoment.modular.compile.log",
+      "sha256": "403fdc01fe8109dda40e00289f837351933b74cbc9e4b3db162fcbce5c2f2792"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/GaussianAttentionMomentCandidate.lean",
+      "sha256": "2c84a7a710cacd5a10fa065f0b29a6abc7490c7d7273694e4b32249454467a31"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/IsingDecimationConcrete.lean",
+      "sha256": "8efa375b01ab6629a99580af05eb61588ceae1172971fb470078beb805fb3b49"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/IsingHeatBath.compile.log",
+      "sha256": "5d9a185bbfa4be578d66cdf1eafd4ecf4f335c55673f21cf9bea281ab2eadb6c"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/IsingRG.compile.log",
+      "sha256": "31eee0ebb7f3faa719eb51ba862fdfc3a3bff6f4167ebf195ff7dde516411aa3"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/KFunctionalBudget.compile.log",
+      "sha256": "ecd13a7fb8aa29dc60a5e1ebe4f836c72fb6d7a31fb0e8c29f13364e2581b2fa"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/LocalPolynomialComposition.compile.log",
+      "sha256": "bc7bd6ee1bd2b83cc6277a5e937f800c832b01a9c5a682d39311c72c8a60c5b7"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/MultiplicativeFibre.compile.log",
+      "sha256": "5a557b9c015f55460e1080fc8e1fb4ad06a6652bf42560e5cf9282731782b82d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/MultiplicativeValuation.compile.log",
+      "sha256": "9e25be3e813ffbd27950268f129e08d35449765b9d1a5cd71efcefcac576789d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/OnePointFourier.compile.log",
+      "sha256": "40c8ecbca96a79a96d52de90a51493c632e28d63052dea8bad919fcdc47a4299"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/PackedFourier.compile.log",
+      "sha256": "2679344fd5b4739bb353c1f9821fe4fa98402bf74c4bf22b4ab9458e9f6b715d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/PointKFunctional.compile.log",
+      "sha256": "5c3edbf9d018b95b7b797f7fe027745e8eb9d6ac1214c06bd544a5c5ecfc642c"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/PoleComplex.compile.log",
+      "sha256": "ce33a34e346a3acdaa18055710bb97182c96a24c12631261a7e07c2f5c876d3e"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/PolydiscBoundary.compile.log",
+      "sha256": "f6d35d53cf0deb39ade875e65e49b09548c6dffa69c0ce07fdcd999b65d8fa15"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/PolynomialJets.compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/PolynomialJets.lean",
+      "sha256": "68a1bb352f3710bceb5c7497b4429380acfb19382c231514eddf4fd7c2fbf245"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/PurityOperations.lean",
+      "sha256": "efa06d342e28d446b958769cea412cc0cf1f200fe88d7fc69f62dfc8cd334256"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/RBMRectangleCore.compile.log",
+      "sha256": "62f9bf1134be392f654f0198f578eb407c089efff96293331195666a8cffbd18"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/README.md",
+      "sha256": "38a2b5f84a1801059e9751a327998e3e167425bb9f2f4a3602b97e2ca6ec9237"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/RGInhomogeneousErasure.compile.log",
+      "sha256": "ba468251a8d6cdbd37ec1897a1c91f16f67ef06c9a2d0c14fc00d716786fe828"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/RGInhomogeneousErasure.lean",
+      "sha256": "130ca267a328a25a4b5ded96c60a39f911ea7676c7993a5b7cdd83998bf5b146"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/RealAxisUniqueness.compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/RealAxisUniqueness.lean",
+      "sha256": "109b5868086bee3d82c39c3bff678ce8cd6711055fee038b8f42f30e0157a140"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/RefinedProductFloor.compile.log",
+      "sha256": "4a1a741782797667da2c095a9ca49fa8b94930fdacdfc3f4d8759067abf105bb"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/RegularProjection.lean",
+      "sha256": "26f1215f395558ec2affc5e2b9763f6b75c059a1a170bb1df4fc745b1a508cca"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/RegularizationDiagonal.compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/RegularizationDiagonal.lean",
+      "sha256": "833b894783c96de33e06f2180b04a9d1a4b16e21ecb5ae60d0960f23d6e49c55"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/SoftmaxAndLossVerified.compile.log",
+      "sha256": "d400734e47391c82449edcfea754cd4fff0b11da8d78dd8929231ed6b8ec9adf"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/SoftmaxCovarianceCore.compile.log",
+      "sha256": "1af55688e785dba164ee6018929cfb62532af971fa3496298d9f50e13bca600f"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/SoftmaxJacobian.compile.log",
+      "sha256": "4a414b6205a4313f573588d24f413ba2c51e45773f325f001a89f31496f55e79"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/SoftmaxJacobian.modular.compile.log",
+      "sha256": "e9b4a727f19a47f7da840cb73e33465ee36cd822968a1fc652168d4f0f8f22f5"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/SoftmaxRank.compile.log",
+      "sha256": "aa0dff156dc45e931b57a62988d3958351ddb6598613922b7dd1292ea304d29b"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/SoftmaxVerified.compile.log",
+      "sha256": "5d2e21dac56a4db96ae823a5ef9731ebd78787f36d2be57fa5f01ad68ed1e8a0"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/SoftmaxVerifiedLipschitz.compile.log",
+      "sha256": "e8175159b25cbebb7877025c3424cbf547e15b669de40ed1a06e59cf38eac965"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/StrictLower55027.compile.log",
+      "sha256": "13d9608ab9c8e703a92895e3c01038cd2d359d159b9cd85ef31ef1ac0695b285"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/TCSeriesLead.compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/TCSeriesLead.lean",
+      "sha256": "40cf5d58ba3d66a8aa770fdb1fbe90e8d7923c8cb5c914e5bbf316d1962b56b8"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/TensorOrder.compile.log",
+      "sha256": "5523def998ce1af0f528084f72d361904240e0bb8748601084f0fc1125a3cfd8"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/TorsionDetection.compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/TorsionDetection.lean",
+      "sha256": "b45b0f789da7c66abfa404db05494327d392f67e6d4149a857d691a1d1350547"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/UserIsingRGBridge.compile.log",
+      "sha256": "d17d075c172d9e51bafb0e0767abcaf2d98646e6cb2ed6e1364b5b5f505cac56"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/VisitChainCore.compile.log",
+      "sha256": "b41ee6829553c2ec81d96dd6b7d17d4312b282da51fcbe0ea9a1faae8be01e6c"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/Witness55019.compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/Witness55019.lean",
+      "sha256": "5bbdb74ae9c9cc794f6b609ad8ece04c14895470b85cdd91de7afe1c389b7609"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/analytic-uniqueness-pullback-real-axis.md",
+      "sha256": "ad2e4c801a96a620f0def88d4c598fa5a37a7e3574dfad60f22d75ee1445c8cb"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/attention-softmax-sharp-covariance.md",
+      "sha256": "1c745f6a809d175c420c67562073daa95675aab956036f86ba0ddc6053657aab"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/auslander-bridger.md",
+      "sha256": "f1cec9b0214312a95bfbe8dfa2c1574aee335b28b14f0be8a018a50bf7c10700"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/auslander-scalar-naturality-lemma.md",
+      "sha256": "c482a9ebf3d4a502b588bac7b579129d58da576ee6443bcd29d2398c8fdebb1f"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/binary-parametric-tv-extension.md",
+      "sha256": "d06554e471a2b0db6200f5e1c49c3ea711be60f8c5c02c7fae9ee09312966017"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/codimension-ideals-new-finite-interpolation.md",
+      "sha256": "0af3fa7b3c942a4a8a8b3a605d4ce36e5f6271e7ecc024b0cb697aafcc1a70e8"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/dataaugment-visible-reversible.md",
+      "sha256": "de782cee215e8b3d1b9ec9a47439d71eec7c73029090c0fdaaf528d130b7391d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/doeblin-full-l1-lean.md",
+      "sha256": "e2ec27d8f2051588cbb9ebdd0c50a545d0eaa2345652e05e39ffd9b9d0dfcbda"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/doeblin-iterate-kernel.md",
+      "sha256": "6fcd75df2932fcf18ec519e5724369133074b5d5b6703f6ec93eb43093102b14"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/dynamics-pool/GibbsMeasuresAndTheIsingModel-3.1.md",
+      "sha256": "674093c323afea86a73ed69f635b7c7568b9ab9e034ae045e54d1e812ae9992e"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/dynamics-pool/SoftMaximum.lean",
+      "sha256": "a0746288674805c703d6f6f011c37e513a4c0747c496a65a4a9837a128b7492f"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/dynamics-pool/SoftmaxCrossEntropyAndAttention-1.1.md",
+      "sha256": "796ffff4f7d5d742abde14c7dc0655784bff478a1f8f91f6c7beb5c59ce14bd2"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/dynamics-pool/SoftmaxCrossEntropyAndAttention-1.2.md",
+      "sha256": "77cbce04a0c473a3d3390c2b666a83264daf45859acfe104b5ddab6df4cf4cbc"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/dynamics-pool/SoftmaxCrossEntropyAndAttention-1.4.md",
+      "sha256": "d9020232442ae6293b135c4741aef3508e596c74438f2ccf2c2bdcd354d343d2"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/dynamics-pool/SoftmaxCrossEntropyAndAttention-1.5.md",
+      "sha256": "c79749e976b6c71f6710a38124442309b142b9bddedc86293795538e26996021"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/dynamics-pool/SoftmaxCrossEntropyAndAttention-2.1.md",
+      "sha256": "39ed5bb29b35c5c51f6b36a79a660da4ff65d7d659ddada455dedbd55f329528"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/dynamics-pool/SoftmaxCrossEntropyAndAttention-2.2.md",
+      "sha256": "102ef75e98544a4aef2b0c4eb3fef06028cf02e9b62c318749a1570b241e904c"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/dynamics-pool/SoftmaxCrossEntropyAndAttention-2.4.md",
+      "sha256": "bd1f31e4deea8f2b0316b76c0c62d8fb0a1c3a980c8054658f3b025b2e9ed802"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/dynamics-pool/SoftmaxCrossEntropyAndAttention-2.5.md",
+      "sha256": "dccfa927f9e8c8ffe9cc72e4dea0633cea1d85ddbedb00d9c9100b304c02b79b"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/dynamics-pool/gibbs-roadmap.md",
+      "sha256": "980d1aa38f37343823cd41e6bcd6ae494c2f320aa65c0e2c42117cd35acffaad"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/dynamics-pool/source-notes.md",
+      "sha256": "07b8b3ceeb7a6db6ee1ecc4fc66206e8854302c5a535ef98fe1ce80921faa621"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/dynamics-pool/user-RGUniversality.lean",
+      "sha256": "5ab196cfb9e719db77c7aadadf333f39de63c9a12ce8311d47fe64746ba3b19c"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/face-union-monomial-separation.md",
+      "sha256": "177b41fb9a5a5cbeddf793e7a3d68ce63e566518520900cb917d9af0c336de1f"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/finite-interpolation-kernel-rank.md",
+      "sha256": "3b7abb2671d1ae994a5bba24231d80d88943af5cf59e808ed6a3004ed15846f0"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/finite-jets-hermite-interpolation.md",
+      "sha256": "9905ed4a0f4394867e7274b65738e508aea917cf166ad8168521989faf4bf401"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/formal-height-scalar-units.md",
+      "sha256": "bc29e114e12307d62dd29255a86bf6f4d43c0766ada8ce3a6f886f84ee665c19"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/formal-leading-composition-xhigh.md",
+      "sha256": "58482d53d6b788311aa5c352365bfdea92a171cf260ec3470cc5cda15e78a7e0"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/formal-multiplicative-height-new-proof.md",
+      "sha256": "c4e837ff55f90554da7a06a8505d06505908f46e68b4f888956c80c74b72dd98"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/fourier-dimension-new-sharpness.md",
+      "sha256": "d51b8dbeebec7a4afd580291cbb4c359425349c4386b3a6be5fd301cfd018746"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/fourier-finite-packing-norm.md",
+      "sha256": "2c6b7e363c1d72804f6bb0f29fd96d918af0f30cc7d2d29784b8c0cf29b00486"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/fourier-vanishing-target-boundary.md",
+      "sha256": "7aaab8cd6436c9ae99df55887e108a6d37897c6debf6b667655378ae35f39cfe"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/frobenius-coordinates-new-reconstruction.md",
+      "sha256": "83c2ba89dd603dfa16e059e7597255cb9fdb25cfd366fe2ffa32d9865912b95a"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/gauss-general-base-domain.md",
+      "sha256": "68299c4c1774a3fefb0e434f2da60abb4a462f4f166328c39cc40fff1a337705"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/gauss-monic-factor-lean.md",
+      "sha256": "1d9687a9fe3d216bbd76b9bdec64e66d1dc5f7bf0e5643493d035412680e2dc1"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/gauss-visits-empty-chain-successor.md",
+      "sha256": "50a520e337bf5b103e58a826da0def92f8483ce733b6904cc5f4cfd7b4579526"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/gibbs-iff-kernel-integration.md",
+      "sha256": "83369f6863f1700fdc00799803eeb4730379177a6ea90f3981d596cafc1a2047"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/gibbs-matrix-iff-lean.md",
+      "sha256": "caea0c01c8462e360acb67e7ca82302af79df6a2b60d5b3583f01f809f67a57f"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/holomorphic-hull-new-complete-reinhardt.md",
+      "sha256": "f82ce70f04badab8f412b305e6328c64b62f258fd615e53bb67ef1256a0a684b"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/holomorphic-pullback-new-character-lift.md",
+      "sha256": "8b79326c2c05f6277656e2532d6ea270e16534bbfbd5a5c6cfb23acb57ae7aae"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/hull-nontrivial-torus-core.md",
+      "sha256": "06f4bd73b65538f273e60b42a41328a50e2358ed189d35fda829afccb3083da1"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/integral-exact-sequence-factor.md",
+      "sha256": "590608f539a91f5ce85a1ed7eca9ca6edda5776303771c175ae0633a1e362a7f"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/integral-subquotients.md",
+      "sha256": "7dd6ffc852fdb63dea135bba6c0963a50ff9f90a103414c9cf7427c641e61dd2"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/ising-exact-heatbath-influence.md",
+      "sha256": "f2e089544d683dde1765fbbac9fa194dc870c2c570cede3ca06e90496fec16cb"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/kfunctional-concavity-exact-envelope.md",
+      "sha256": "e40470b7d9c35dee074b7deb22064083a3954a0ab0b5ad5c66465da69c581af5"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/kfunctional-new-dilation-lemma.md",
+      "sha256": "60fc0b8b9f7720fdb7ba04b9d65adc91ad361406f168e73de7b06c4fd5bca6f5"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/kfunctional-sharp-zero-dimension.md",
+      "sha256": "a4744e09df2d40d968f55d29d0eab661a0e03c43cb608df0f293f5e8d7025e9d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/kleinian-covolume-finite-index-chain.md",
+      "sha256": "92a2a26c12fa7a0e359fdaba1be37c50368692fc6395a736d3f8a428fa1f787a"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/logodds-lean-core.md",
+      "sha256": "c42ec92397a4478550172a55602cc34ff9c16e283ea9f797c18ef3c2aa58b226"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/neural-bounded-attention-perturbation.md",
+      "sha256": "2ddfe6a30fb4361db762c87af899c9f87a8a970f4351d4c16da64b26a69e2b8b"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/neural-crossentropy-minimizers-boundary.md",
+      "sha256": "e5f0a01b2c6f215dc8c57e1bbf203b023c52176c6ac3e6ab7ac82ac118f0125e"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/neural-gaussian-attention-sharp-moment.md",
+      "sha256": "7787b3ed50ee18edadc9f7e7d273531e09593a4aa4db374786f2160046246d57"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/neural-scalar-l2-attention-global-stability.md",
+      "sha256": "d3a9b43bc7f02b3d1f49244ba1dd649b1f74219d221dcd95eede90b4d964151e"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/neural-softmax-actual-jacobian.md",
+      "sha256": "465a6f1df10d8796646531d1498fe865501533b7c9f0895cad3e3690624994cd"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/neural-softmax-kernel-range-rank.md",
+      "sha256": "63ae6d3a2990b3451aa551ac301f8626da7e9a58b075aa061e95c6b4e15fcc7c"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/newmath-concrete-ising-contracting-flow.md",
+      "sha256": "a404b92123237f20a5de120c658db8eddd57df87d0a2c970973f6c92d036c6db"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/newmath-inhomogeneous-rg-microscopic-erasure.md",
+      "sha256": "d539e4b61da6aa77a34424a91238e0399b7c93cd0b1e7e240f0e28f0a49c521c"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/newmath-validation/IsingDecimation.compile.log",
+      "sha256": "14d263867502b28f865865173ac1fa8449f59a9ac04ce351071bfa785c778dba"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/newmath-validation/IsingRGUniversality.compile.log",
+      "sha256": "f842355828b5efc4cb3d76c62f4b792e12c4558374b37037ff396fe19905cd4e"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/newmath-validation/RGUniversality.compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/one-step-mixing-rigidity.md",
+      "sha256": "fda15a6c51c00edc4118be1756d134b2a00d8e31ddf3b7ebf4e74ac7f56ccd33"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/phase-weighted-randomscan-contraction.md",
+      "sha256": "7b1bd405c80ff14fc2a8126df5228ec7f2a0f1883f94cd1c2dd3cc67b17b2407"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/power-series-leading-composition.md",
+      "sha256": "7e0134ebceac732f02ec5f875e9a481c09e5512e032bb2cd1707a266b41a66fc"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/proper-embedding-rational-curve-extension.md",
+      "sha256": "076a1dcf8fbac6b655abcb8120d4d0bf212305a86cf15ce161cc5eb86bc1c57f"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/public-comment-current.md",
+      "sha256": "324f45603ea69b5a7c22c1466efbdd7103946c2cecd34eb09fc85a22f94e4508"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/public-comment-expanded.md",
+      "sha256": "6a2945e9125284ec45dd5da9921778e352fc282181c505bd2a99f1f59cca7e6a"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/public-comment.md",
+      "sha256": "77845141db648964f9b958fdfa3269f1032036e14da02c4d5cb491b729ca937b"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/public55006.md",
+      "sha256": "c1add24513f95554c5d497d63281983e09ef7fcad82bb241401995f4e7666dbc"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/public55014.md",
+      "sha256": "c02e1596ebe13d71ff03f8ce8c871fd9d9f6187679675d47753a02046a634e40"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/public55024-current.md",
+      "sha256": "3c5fd5151838c0bd342d24868ad1dc4c97bcc66fb3205c31be861672cdcab2cb"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/public55024.md",
+      "sha256": "bf12ca0621940d680cfc7db6a6be30b399aef74a35baa47639144feb937c4f88"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/pullback-dense-image-boundary.md",
+      "sha256": "e5f3cbc677f0db20c74be8d8028c3c2c6cee1a398b1ef5a553f7bc2761bb0563"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/qchar-divisor-cocycle-orders.md",
+      "sha256": "8e0f6342df62956a1990a0dbb11fff9098679bde510e5e1cdc72f9694ad1251a"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/rational-final-subquotient.md",
+      "sha256": "652728bfb52faad8c8b98571bede0eef40720f98a1a0ac97ab16058ce8baa720"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/raytower-finite-torsion-exact-injection.md",
+      "sha256": "3afee5d19155a60e65f6b77790400fdc60bd2e39141c55f273dedfc455f97b05"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/rbm-adversarial-api.md",
+      "sha256": "a7a8f47b47609f2f3cd4135d290f5ebe0f4ce4acd0e83424ebf68486ca41297b"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/rbm-epsilon-boundary-lean.md",
+      "sha256": "974e7b7d5963d0106d3bb88b98a0f644660677e4618596ddb328186659e27ba9"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/rbm-layer-influence-product-contraction.md",
+      "sha256": "bdbb7fb2009397907f222ffa395d653b9bb0b35d823a396b0a9402bd9ca2a49d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/rbm-logodds-identifiability.md",
+      "sha256": "dd0bb45ffd7534ab36801e7d47d932c2c0c879d3f1ae1c3ca1054777f99b794d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/rbm-pair-exact-counterexample.md",
+      "sha256": "5ee19364f47b2876b40ebc3a026706e9f065fe1cd7fa012fe3766fb993be8a82"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/rbm-sharp-iff.md",
+      "sha256": "2348d72245f874d6a074d96a86d8deae48ebd4a7b62cfe39758c1c27c6409bac"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/rbm-standard-exact-lean.md",
+      "sha256": "db26c263a60c9207e2a8e96732bb11a9c918f547deef5f029678165a747095e7"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/refined-minorization-lean-core.md",
+      "sha256": "5bc7350d9f374ec2668eaf53e570426c576c940144ee200f202d6f2a8dffc3dd"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/refined-product-minorization.md",
+      "sha256": "a01b800f42c51e0b9b66d5df220203801a7f6cb28072d9d3234bf26e03840820"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/review-draft.md",
+      "sha256": "0d3b4ddbf3d6517e41e3fdda23d6c152a7c9b99ac9ab76ac1e404da4f3862670"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/rg-exact-decimation-kernel.md",
+      "sha256": "89ad5dd334789751d9865b494d3d6cf999eb07ee206fae5facda87871ca3de53"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/rg-ising-partition-trace-coarsegrain.md",
+      "sha256": "002c6d0c4c128f129ff8aac49a80873bbdb5bb5e6e8a4f84284aff7a9738ae5b"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/rg-positive-transfer-projective-contraction.md",
+      "sha256": "ae2ab8e1b1672af1d6036dd299355569034209e985ff217010a2de7e528c15a3"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/roadmap.md",
+      "sha256": "3360b2e06e702b13f2936b621d6a8b02e10f34acacb3f51f582240cd6ae4429f"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/scalar-upgrade-uniqueness.md",
+      "sha256": "e519ff10b9966de05efa1d7f57ae3a0da6fc781ac6beb6c349a1e97d90c245ce"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/softmax-sharp-oscillation-tv.md",
+      "sha256": "accb15f82bc7f7da37da32b88905c7aa19e0b86e1a96a0ef4ae8f53c3b0dfde4"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/start.md",
+      "sha256": "73291355a9bffb372518e4483ddf2ba4f86daa83a4f687adfeeecd4cd3ce5842"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/stein-punctures-multiannulus-hull.md",
+      "sha256": "65c09ae87ebc8be2eb52e15259f5ba029da0bf101882f11d623eb1d111b4af41"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/systolic-matrix-trace-growth-sharp.md",
+      "sha256": "4dbc724b53caf4d44faf6f98a8249d0615a728c24c45a2880c8c40361505c774"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/tempered-regularization-diagonal-sequence.md",
+      "sha256": "4d587d3873ca03d1fe3bb1c0ed1c5e857e7ad917631ddbdc482d6dd2ade39401"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/theta-qchar-new-cocycle-theorem.md",
+      "sha256": "e515e89dcf8b2e43b121be64cad51e37ce82ef9388a6aa341b315db818bda8d2"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/theta-totalized-sharp-cocycle-application.md",
+      "sha256": "229693824599dbd299c21cf8ea657041e992c171039e0d28a5f894b44c889a52"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/triangle-closed-endpoint-lean.md",
+      "sha256": "17c0caa5ed265e28bbd4f4b0268b632661b4bfe7097f39b65deb0ae6aa13b45d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/triangle-scalar-sharp-lean.md",
+      "sha256": "b13ad191549c0b1f76123680874ec84fc4bc6e458f3dc7e4c33f9bd09ccfdc09"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/variance-rigidity-complete-wrapper.md",
+      "sha256": "911a4a692cbf27b582f4aa185c36c1dac856a890f4c74e4676fb71004caa290d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/visible-doeblin-lemma.md",
+      "sha256": "3211dc82fa18c012e1874da9b6670788a5506c805791d7a893b0bcf198834cdd"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/weighted-unipotent-finite-inverse.md",
+      "sha256": "7864657905165862bd8a147e2894364d3313f5b3e5fac0b91c67f6e34109e2e4"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/young-frobenius-reconstruction-checker.md",
+      "sha256": "a065de985104fcbef9142987c42053d6c6f204a58fd543d2a1f471f0db2c7b6b"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/young-source/TauCeti_Combinatorics_Young_Durfee.lean",
+      "sha256": "2dc41df7c01ed9b99b6e25eab0874dd1c29d1761df6df16e9b5215b34eb03a86"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/young-source/TauCeti_Combinatorics_Young_HookLength_Basic.lean",
+      "sha256": "4f40b37e7dd424e77ae118f5f163fecd2d0da0010c83a4ee3682b28f40ca6aed"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/unfinished/young-source/TauCeti_Combinatorics_Young_Interlacing.lean",
+      "sha256": "6fe44f153bc6330443b463d420a2636c81c3748b4453b4d643e3f750bb91a46d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/GaussianAttentionMoment.lean",
+      "sha256": "b544911a08526ea621136880e24affa76310fcb9adfd37b1612c2b8b36faaa4b"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/Mathmatica/IsingDecimation.lean",
+      "sha256": "6ce2ad70253a930ecab4cfa534b869ebebe7db9b31ed107f1c0c755cfb628d03"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/Mathmatica/IsingRGUniversality.lean",
+      "sha256": "d569ff5adf86840e0038571269a9a35b63754cd530a266c79c6ba28c327e79f1"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/Mathmatica/RGUniversality.lean",
+      "sha256": "5ab196cfb9e719db77c7aadadf333f39de63c9a12ce8311d47fe64746ba3b19c"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/SoftmaxAndLossVerified.lean",
+      "sha256": "11162f8e44e0e1e6f798ad86b5f96d39b890c878852fec9602761b5ca91dba64"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/SoftmaxJacobian.lean",
+      "sha256": "029e8cd89ff1a0b3843f9665e20e8c4ea5c39ea5d8ea1eb3a08463170d514420"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/dependency-snapshots/newmath-ready/Mathmatica/IsingDecimation.lean",
+      "sha256": "6ce2ad70253a930ecab4cfa534b869ebebe7db9b31ed107f1c0c755cfb628d03"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/dependency-snapshots/newmath-ready/Mathmatica/IsingRGUniversality.lean",
+      "sha256": "d569ff5adf86840e0038571269a9a35b63754cd530a266c79c6ba28c327e79f1"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/dependency-snapshots/newmath-validation/Mathmatica/RGUniversality.lean",
+      "sha256": "5ab196cfb9e719db77c7aadadf333f39de63c9a12ce8311d47fe64746ba3b19c"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/AffineCosts.lean",
+      "sha256": "a794406beb53782b4a5bd7727df271203d936411bc0cec4e167193757407a5c7"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/BinaryExactTV.lean",
+      "sha256": "65af0164cb29c1795d9b99a9813b76a0eeeaad487b6526e26b18347155365815"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/BinaryGibbs.lean",
+      "sha256": "a4b65530d1c5f81683a1d0df704af087732b4d521ea901f0a99b122b309efdcd"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/DoeblinFloor.lean",
+      "sha256": "e14276e710f8b503996db0277ff91b5d769ce816236a1439ebd08db74a534226"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/EvaluationKernels.lean",
+      "sha256": "1941a7ccb8efb091b68bb4feb460b6e905b876ef242221844921ebc08f8d6b27"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/ExactMixingRigidity.lean",
+      "sha256": "914ed01839cea06043709ca1583938b53fbaa7d9aa29c4d250b2d029c807cbd7"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/FaceCircle.lean",
+      "sha256": "e6178f22e89da9e161d5cde2d95bc16a0a50f8f806f6e12c33d072cb490af79a"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/FiniteDataAugmentation.lean",
+      "sha256": "62fddac1e5121c54e2e15b2896f04a50343eff13bd806fd2133696e95b2f71d2"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/FiniteHadamard.lean",
+      "sha256": "9395ba803f4952d6af6b126712c0aa4d3ac27125cb8df114b4c7efd000ba23f8"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/FiniteLogitCE.lean",
+      "sha256": "3909383adb06bff50f170ff3d170f5b6c157c607f1fe80415ecde5fd7503a9ce"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/FinitePointInterpolation.lean",
+      "sha256": "11b9ad72e5b0cfc0362bb9ba8021a086474a290676ef9fb6a711aa6774702769"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/FinitePunctures.lean",
+      "sha256": "dec6c607ad6e4e72586d26f52b70e8014c212e8c0868eea82da4511d133f574b"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/FiniteSoftmax.lean",
+      "sha256": "35f782d1b8e906c7cb488f4a03ff1b51183952b64c2bde7eab18251c0750fac2"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/FixedPullback.lean",
+      "sha256": "4878e015f522e70834ff2ddc93828e52bfd43d44a3026a4702d595c434ba204f"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/FrobeniusDiagramCore.lean",
+      "sha256": "07fb0b5d031647cf12e9fdff830e3c9d5a74c6d0a5d55b8902c4e7c12f188863"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/FrobeniusInverse.lean",
+      "sha256": "02bede0a90ff12567320e1cdfa9ec40c8c48fe272d8efd7e3437d0e495074b49"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/GaussianAttentionMoment.lean",
+      "sha256": "b544911a08526ea621136880e24affa76310fcb9adfd37b1612c2b8b36faaa4b"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/GeneralMonicFactor.lean",
+      "sha256": "b6eecfd9376dadafbf97660c2a09dba74efa7239e0246c283e4b78e62074959f"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/GibbsBalance.lean",
+      "sha256": "d2a13d1833f15e18ac0b0fada6948f30d9db9bdb596f2a45be8f3533b15f9e72"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/GibbsFiniteTable.lean",
+      "sha256": "9b9e5563ff5f71444b7c237039763389994c68d1a4b88f864f168b193fb6cf3b"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/IsingHeatBath.lean",
+      "sha256": "1e598abf4f6bee49b82a2ec5169f0d5779ca3b6ea791c3dafb01e287f26a0b64"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/IsingRG.lean",
+      "sha256": "a038526dcf327ebc1d8226d803ff706d9cd69c86d302dbcd50179f47bcb39213"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/KFunctionalBudget.lean",
+      "sha256": "45dc412dd926423b974a903499b4e213cb7f79414dc40e20aa2ca1c0925330d6"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/LocalPolynomialComposition.lean",
+      "sha256": "8bc41513a0b5b86a46811f409b3a64da9e29fb4f3eaae8ffd97a4a921757b4a4"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/MonicFactor.lean",
+      "sha256": "8f61b720ca375f8da673b6a94b3d276f7773a889aac76c9391cfb15f0cdefba5"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/MultiplicativeFibre.lean",
+      "sha256": "efd63f96b3c68a76f8325b3d4f16711f2a9791d94e311112fa5f23a652b1c0ec"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/MultiplicativeValuation.lean",
+      "sha256": "206d3b1254982b619e279d8c014dd6dea608e4b0a490dd6c98ad84378620b834"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/OnePointFourier.lean",
+      "sha256": "9b5f8a0c9601c8c73f23e9a21d3c0aa6f78005a6e059a9263a93c3527c3b8a60"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/PackedFourier.lean",
+      "sha256": "218b1eeafc510df39f613aeb5e8e0d446128afcfd71e558de45a33f558473443"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/PointKFunctional.lean",
+      "sha256": "b1a54a400c84eee4e16afa66b39baed7ae33bdf7756272b107897fa30a3cc729"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/PoleComplex.lean",
+      "sha256": "7dd117ef4672fbf2e9a4086fece4ca94a5b837aaf7416f6a19d49ba3fce2ad0e"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/PolydiscBoundary.lean",
+      "sha256": "d2f4eec97a0878aed81c8726d3803ee08fe0eeacddeca11b683205ff99ace00c"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/RBMRectangleCore.lean",
+      "sha256": "6c6c9a81729ec0d658ad94d22e9e7b9a2fce38165c62af79e934cfc39252ac6d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/RBMRigidity.lean",
+      "sha256": "b5c7597873bbc9541c229a558184b51c9173ae25b01599e8d76e8d2b7bfcfc06"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/RBMStandard.lean",
+      "sha256": "d7f38ca133c2d014efe1c3f54b324e598a44231104c64ab1ebf78ccaad1b0217"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/RefinedProductFloor.lean",
+      "sha256": "d7ff6221064399fdfd87e1a15df995c301d341033d64dec312296a16d6b8c8ea"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/ScalarLiftUniqueness.lean",
+      "sha256": "de237a6e941097a17bb262710484c8d49fe5293990863895410f67b813fcd7de"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/ScalarNaturality.lean",
+      "sha256": "96712a61af13069fc1002b24c98372ca16f4e5d887fe2419c519013ba35cc052"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/ScalarTwistCounterexample.lean",
+      "sha256": "bda57d951fe1060bb53f24ed5f0d54896288301d7d0033b56b88a79f6492778c"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/SoftmaxAndLossVerified.lean",
+      "sha256": "11162f8e44e0e1e6f798ad86b5f96d39b890c878852fec9602761b5ca91dba64"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/SoftmaxCovarianceCore.lean",
+      "sha256": "b607b60011d7bd3ca2b1147f0367fe9a59aa053e4bbcb68ec0bce412e495eddb"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/SoftmaxJacobian.lean",
+      "sha256": "029e8cd89ff1a0b3843f9665e20e8c4ea5c39ea5d8ea1eb3a08463170d514420"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/SoftmaxRank.lean",
+      "sha256": "1ce17b4263fb8b43dfe2536dc3cb002cbdfd9453704aa4f9fa51958c4e28fd8d"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/SoftmaxVerified.lean",
+      "sha256": "eee9aaa5426de579eeb804698be5db4b80dc9cff02fc56bf610f2766d8eb0ea3"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/SoftmaxVerifiedLipschitz.lean",
+      "sha256": "ca731b7415af6bcc9d56c42285243a7a738eb8b7a8c47d575c40130627c5af9a"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/StrictLower55027.lean",
+      "sha256": "89ff32acd423f98cacfee798e9d88ddf7ab6d5c97d40935708bb0e3ea3df877e"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/TensorCocycleCore.lean",
+      "sha256": "c16bbdf3250c2da42fc00a1c2601055ef2473ef81e5a32275bda56bf2e3904f4"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/TensorOrder.lean",
+      "sha256": "85f559e424d3c5df4a1960b6ac50b8e16cf8b766b12435317c66f29d63f516a7"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/TotalizedCocycle.lean",
+      "sha256": "7d2f0f2bb017423c9c3bdabceb91e2804d0e521020d384e2d0c96da3afb64c88"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/TriangleScalar.lean",
+      "sha256": "3c756c1cda9a835ae1998c831177844719f0e663a26ae6009a52b8c1148dcc8c"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/UserIsingRGBridge.lean",
+      "sha256": "7f785443a9cd8312c9de36b954523e9ec4c510389a282df31e118a6911587a60"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/VarianceRigidity.lean",
+      "sha256": "c66068e25128aaaed2e732d5dae9c9eb24999673ee1a01d55fcec40b52980234"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verified/standalone/VisitChainCore.lean",
+      "sha256": "bf657972ef7cd26c51228bc03e17f489342b42b4cec11ce9a7a7ff6dc87bc700"
+    },
+    {
+      "path": "2026-12-07/statphys-neural/verify.py",
+      "sha256": "c598bbd974dc6841e4043c2ec5743e22f7aed7fd2e5f75fc69a8c8a7db95cfe5"
+    },
+    {
+      "path": "README.md",
+      "sha256": "f3f796fa5ca9f791621d2fc25b03225066d4cd595b96210f3dd873cd3cd7cdd2"
+    },
+    {
+      "path": "check_manifest.py",
+      "sha256": "7588e2fb86bad98561b100ac4fbb4988e8253b1bf5f754e0c82d4ff100c1b831"
+    },
+    {
+      "path": "prior-antigravity/README.md",
+      "sha256": "306e9d52edf75b793528e05c899db280eb054704dade83b01b4fb53ebc981667"
+    },
+    {
+      "path": "prior-antigravity/experiment-check.json",
+      "sha256": "ea8d1110baaf1236c681bedaa11377cba3a90ed28d36f1c925b68fc9a7ba03a5"
+    },
+    {
+      "path": "prior-antigravity/experiments/csp_engine.c",
+      "sha256": "290e2c97ae9eb030dcdbaf55077088b14ef895a23eff3b8e1f9ba38d6c734981"
+    },
+    {
+      "path": "prior-antigravity/experiments/hard_graph_bfs.py",
+      "sha256": "a89a8b683e167ae8f7a26e5c322ce904a30dcb562c09f8bbe5457cfb0083e15c"
+    },
+    {
+      "path": "prior-antigravity/experiments/hybrid_kappa_r.py",
+      "sha256": "3c6b8f2edddd51ab578699d9c2f3ded11c1cb4c4bd5bfbac3fcbe84f108cc8a2"
+    },
+    {
+      "path": "prior-antigravity/experiments/kmm_pareto_bfs.py",
+      "sha256": "a508bbd8bc718bd934cd3f55c3c0fe99266fd59db53df0afe8aa5c5569cadb27"
+    },
+    {
+      "path": "prior-antigravity/experiments/pebbling_labs.py",
+      "sha256": "638bca32983e654b1b3baf89eba1af1788f8d10b09ac3a071b2050fb5a5b08ff"
+    },
+    {
+      "path": "prior-antigravity/experiments/pebbling_recomp_and_redteam.py",
+      "sha256": "99446ca374b68b1d15510349131b2dbb6fd39ac39a45e03af4cbc3bdf225fa81"
+    },
+    {
+      "path": "prior-antigravity/experiments/redteam_audit.py",
+      "sha256": "b182c5bd4938f6efe7d38644d82033c3534c179ca268f8a5f34e47e0deb29715"
+    },
+    {
+      "path": "prior-antigravity/experiments/rg_stacking_check.py",
+      "sha256": "5c946e55ae68d7cb7e6d468efa9a74cb091ded9a0860c828083d5b21179b03ad"
+    },
+    {
+      "path": "prior-antigravity/experiments/run_stage1_lab.py",
+      "sha256": "829ebf2c6f6ffa7643fea28ccf1ad7ea262f9e9604fca9fe768ca9cb8677a833"
+    },
+    {
+      "path": "prior-antigravity/experiments/stage1_results.csv",
+      "sha256": "014c2c8291217808035a3c8f184ae82a179dfa272f1add91734770de44523b5f"
+    },
+    {
+      "path": "prior-antigravity/notes/bridge_audit_report.md",
+      "sha256": "7fccb28a9d330fb0f44a6c67ee1499f8d7efcd0e29fb5b9fff796f6e77011bde"
+    },
+    {
+      "path": "prior-antigravity/notes/dynamical_bridging_note.md",
+      "sha256": "c3815013fd00ed653b77057e26e64646cb0338199c55955171cf84db68eec613"
+    },
+    {
+      "path": "prior-antigravity/notes/fork1_hybrid_basis_memo.md",
+      "sha256": "d9f2b78ffdb22cca4a844aa762d1c4a08006d037948927a0d0541a614cdb358b"
+    },
+    {
+      "path": "prior-antigravity/notes/quotient_invariants_note.md",
+      "sha256": "b0988cef5ea05843754b0d7e47ea0d29a6cf694e0652c4403a284ba5f5327c4f"
+    },
+    {
+      "path": "prior-antigravity/notes/recomputation_tracks_note.md",
+      "sha256": "ad94c5b9e3f96a61aa18f5c07eda944965fe64db763d394e1c675c3e7e44a77e"
+    },
+    {
+      "path": "prior-antigravity/notes/residual_entropy_note.md",
+      "sha256": "73b1790858da5342bfc96034f984f9631e006bdf7a1106a97409c0ff64e3537b"
+    },
+    {
+      "path": "prior-antigravity/notes/space_phase_transition_note.md",
+      "sha256": "b4584ec9953bf203e3b571258872ed71895f1193b3edab64cddee5c6ec367298"
+    },
+    {
+      "path": "prior-antigravity/notes/stage1_experiment_report.md",
+      "sha256": "dc49ca5b273fbee231b960d13fc492a6c0255bb5b54d68d79a14b5c60167b8f4"
+    },
+    {
+      "path": "prior-antigravity/notes/stage2_design_redteam_memo.md",
+      "sha256": "f1734995cdd900c4741258f75746f637ddd355904712fd5d8cf2676becf06ccb"
+    },
+    {
+      "path": "prior-antigravity/notes/theme_reassessment_memo.md",
+      "sha256": "bc84abd14f8a344e8f1a3dfa57cfcc81729358b3ed1edaaf8be53118409b4b3c"
+    },
+    {
+      "path": "prior-antigravity/notes/time_space_dynamical_note.md",
+      "sha256": "83f225b94f10344206cc68cb15fe90449402fcb758afee8bfa75f9e2ff8fc204"
+    },
+    {
+      "path": "prior-antigravity/notes/transfer_dictionary_rg_note.md",
+      "sha256": "f86d83e94a2b6016515d955642aa01b64e2c98287604809b1a3d5db25efef39c"
+    },
+    {
+      "path": "prior-antigravity/provenance.json",
+      "sha256": "9d2bc348c43da762ca3dcb3b4c932b36e60c8d1fc334e270449c205b6d8c3f5f"
+    }
+  ]
+}
