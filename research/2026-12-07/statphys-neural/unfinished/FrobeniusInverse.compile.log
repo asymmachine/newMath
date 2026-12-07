@@ -1,0 +1,3 @@
+'FrobeniusInverse.downclosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusInverse.row_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusInverse.emitted_length' depends on axioms: [propext, Quot.sound]

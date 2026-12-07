@@ -1,0 +1,4 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/TensorOrder.lean:12:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TensorOrder.theta_integer_order_cocycle' depends on axioms: [propext, Classical.choice, Quot.sound]

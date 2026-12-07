@@ -1,0 +1,40 @@
+{
+  "lean": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "staging_order": [
+    {
+      "module": "Mathmatica.RGUniversality",
+      "source": "fixtures/prior/Mathmatica/RGUniversality.lean",
+      "role": "PRIOR owner module Woomou, Apache-2.0; not a new contribution"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a366417",
+      "source": "fixtures/prior/OMAStatements/S_oeis_a366417.lean",
+      "role": "PRIOR upstream statement; Credit Sudharsan Rajendiran; original main contains sorry and is NOT proved by compiling this fixture"
+    },
+    {
+      "module": "Mathmatica.BoundedFeedbackError",
+      "source": "verified/control/BoundedFeedbackError.lean",
+      "role": "new checked dependency for MovingEquilibriumRG"
+    },
+    {
+      "module": "Mathmatica.RobustRGUniversality",
+      "source": "verified/rg/RobustRGUniversality.lean",
+      "role": "new checked archive extension"
+    },
+    {
+      "module": "Mathmatica.VanishingNoiseRG",
+      "source": "verified/rg/VanishingNoiseRG.lean",
+      "role": "new checked archive extension"
+    }
+  ],
+  "direct_newmath_integration_order": [
+    "existing Mathmatica.RGUniversality (prior)",
+    "BoundedFeedbackError -> Mathmatica/BoundedFeedbackError.lean",
+    "RobustRGUniversality -> Mathmatica/RobustRGUniversality.lean",
+    "VanishingNoiseRG -> Mathmatica/VanishingNoiseRG.lean",
+    "MovingEquilibriumRG -> Mathmatica/MovingEquilibriumRG.lean",
+    "GeometricNoiseRG -> Mathmatica/GeometricNoiseRG.lean"
+  ],
+  "root_4_37_integration": "Not claimed; root project pin must stay unchanged until separately ported and tested."
+}

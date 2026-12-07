@@ -1,0 +1,25 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/IsingHeatBath.lean:21:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/IsingHeatBath.lean:44:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/IsingHeatBath.lean:60:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/IsingHeatBath.lean:62:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Try this:
+  [apply] exact Real.tanh_eq_sinh_div_cosh x
+Try this:
+  [apply] exact Real.sinh_eq x
+Try this:
+  [apply] exact Real.cosh_eq x
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/IsingHeatBath.lean:75:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/IsingHeatBath.lean:80:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TauCeti.IsingHeatBath.greatestTV' depends on axioms: [propext, Classical.choice, Quot.sound]

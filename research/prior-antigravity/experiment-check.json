@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "symmetry_vs_full",
+    "slide": true,
+    "checks": 160,
+    "mismatches": 0
+  },
+  {
+    "kind": "symmetry_vs_full",
+    "slide": false,
+    "checks": 160,
+    "mismatches": 0
+  },
+  {
+    "kind": "closed_forms",
+    "checks": 1056,
+    "mismatches": 0,
+    "tradeoffs": 0
+  }
+]

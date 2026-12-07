@@ -1,0 +1,8 @@
+{
+  "expected": 45,
+  "passed": 45,
+  "failed": {},
+  "generator_exact_reproduction": true,
+  "api_requests": 0,
+  "log_reference": "CI artifacts / original discrete-full-validation receipt"
+}

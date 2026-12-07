@@ -1,0 +1,826 @@
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+import Mathlib.Data.Finset.Card
+import Mathlib.Tactic
+import Mathlib.Data.ZMod.Basic
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Data.Nat.PrimeFin
+import Mathlib.Data.Int.GCD
+import Mathlib.RingTheory.PowerSeries.Basic
+import Mathlib.Data.Nat.Squarefree
+import Mathlib.Data.Nat.Nth
+import Mathlib.Data.Nat.Prime.Infinite
+
+
+
+/-!
+Elementary finite-counting factors for the squarefree CRT identity. The global
+arithmetic CRT equivalence is intentionally not assumed proved by these lemmas.
+-/
+
+namespace LeanMathContribution
+open scoped BigOperators
+
+/-- Weight `1-q` on the zero set and `1` elsewhere has total `card - q * zeros`. -/
+theorem weighted_count {α : Type*} (s : Finset α) (P : α → Prop)
+    [DecidablePred P] (q : ℤ) :
+    (∑ x ∈ s, if P x then 1 - q else 1) =
+      (s.card : ℤ) - q * ((s.filter P).card : ℤ) := by
+  have hc : ((s.filter P).card : ℤ) + ((s.filter (fun x => ¬ P x)).card : ℤ) =
+      (s.card : ℤ) := by
+    exact_mod_cast s.card_filter_add_card_filter_not P
+  calc
+    (∑ x ∈ s, if P x then 1 - q else 1) =
+        ((s.filter P).card : ℤ) * (1 - q) +
+          ((s.filter (fun x => ¬ P x)).card : ℤ) := by
+      rw [Finset.sum_ite]
+      simp [Finset.sum_const]
+      ring
+    _ = (((s.filter P).card : ℤ) + ((s.filter (fun x => ¬ P x)).card : ℤ)) -
+        q * ((s.filter P).card : ℤ) := by ring
+    _ = (s.card : ℤ) - q * ((s.filter P).card : ℤ) := by rw [hc]
+
+/-- Each local residue-pair space of cardinality `p²` contributes `p*(p-N)`. -/
+theorem local_weight_factor {α : Type*} [Fintype α] (P : α → Prop)
+    [DecidablePred P] (p : ℕ) (hcard : Fintype.card α = p * p) :
+    (∑ x : α, if P x then (1 : ℤ) - p else 1) =
+      (p : ℤ) * ((p : ℤ) - ((Finset.univ.filter P).card : ℤ)) := by
+  rw [weighted_count, Finset.card_univ, hcard]
+  push_cast
+  ring
+
+/-- The finite sum-product theorem used after an independently proved CRT equivalence. -/
+theorem independent_local_weights {ι : Type*} [Fintype ι] [DecidableEq ι]
+    {κ : ι → Type*} [∀ i, Fintype (κ i)] (w : ∀ i, κ i → ℤ) :
+    (∑ x : ∀ i, κ i, ∏ i, w i (x i)) = ∏ i, ∑ a, w i a := by
+  exact (Fintype.prod_sum w).symm
+
+/-- Sum factorization once a CRT equivalence and pointwise weight identity are established. -/
+theorem weighted_sum_of_equiv {α ι : Type*} [Fintype α] [Fintype ι] [DecidableEq ι]
+    {κ : ι → Type*} [∀ i, Fintype (κ i)] (e : α ≃ (∀ i, κ i))
+    (f : α → ℤ) (w : ∀ i, κ i → ℤ)
+    (hf : ∀ a, f a = ∏ i, w i (e a i)) :
+    (∑ a, f a) = ∏ i, ∑ b, w i b := by
+  calc
+    (∑ a, f a) = ∑ x : ∀ i, κ i, ∏ i, w i (x i) :=
+      Fintype.sum_equiv e f (fun x => ∏ i, w i (x i)) hf
+    _ = ∏ i, ∑ b, w i b := independent_local_weights w
+
+end LeanMathContribution
+
+
+namespace LeanMathContribution
+
+open scoped BigOperators
+
+abbrev CRTResiduePair (k : ℕ) := ZMod k × ZMod k
+
+/-- Regroup two CRT outputs by modulus rather than by input coordinate. -/
+private def crtRegroup {A B : Type*} :
+    ((A × B) × (A × B)) ≃ ((A × A) × (B × B)) where
+  toFun z := ((z.1.1, z.2.1), (z.1.2, z.2.2))
+  invFun z := ((z.1.1, z.2.1), (z.1.2, z.2.2))
+  left_inv := by
+    rintro ⟨⟨a, b⟩, ⟨c, d⟩⟩
+    rfl
+  right_inv := by
+    rintro ⟨⟨a, c⟩, ⟨b, d⟩⟩
+    rfl
+
+/-- CRT on residue pairs, with one whole residue pair per output modulus. -/
+noncomputable def crtResiduePairEquiv {m n : ℕ} (h : m.Coprime n) :
+    CRTResiduePair (m * n) ≃ (CRTResiduePair m × CRTResiduePair n) :=
+  let e := (ZMod.chineseRemainder h).toEquiv
+  (e.prodCongr e).trans crtRegroup
+
+section PositiveModuli
+
+-- In scope during elaboration of the theorem statements, including their sums.
+local instance crtNeZeroMul (m n : ℕ) [NeZero m] [NeZero n] :
+    NeZero (m * n) :=
+  ⟨mul_ne_zero (NeZero.ne m) (NeZero.ne n)⟩
+
+/-- The forward map uses ordinary `ZMod.cast` on each input coordinate. -/
+theorem crtResiduePairEquiv_apply {m n : ℕ} [NeZero m] [NeZero n]
+    (h : m.Coprime n) (z : CRTResiduePair (m * n)) :
+    crtResiduePairEquiv h z =
+      (((ZMod.cast z.1 : ZMod m), (ZMod.cast z.2 : ZMod m)),
+       ((ZMod.cast z.1 : ZMod n), (ZMod.cast z.2 : ZMod n))) := by
+  -- This is the `to_fun` in the definition of `ZMod.chineseRemainder`.
+  let c := ZMod.castHom
+    (show m.lcm n ∣ m * n by simp [Nat.lcm_dvd_iff]) (ZMod m × ZMod n)
+  change (((c z.1).1, (c z.2).1), ((c z.1).2, (c z.2).2)) = _
+  simp only [c, ZMod.castHom_apply, Prod.fst_zmod_cast, Prod.snd_zmod_cast]
+
+/-- A product of arbitrary local pair weights factors after summing over
+all residue pairs modulo the product. Multiplication need not commute. -/
+theorem sum_crt_residuePair_weights
+    {R : Type*} [NonUnitalNonAssocSemiring R]
+    {m n : ℕ} [NeZero m] [NeZero n] (h : m.Coprime n)
+    (weightM : CRTResiduePair m → R) (weightN : CRTResiduePair n → R) :
+    (∑ z : CRTResiduePair (m * n),
+      weightM (ZMod.cast z.1, ZMod.cast z.2) *
+      weightN (ZMod.cast z.1, ZMod.cast z.2)) =
+    (∑ a : CRTResiduePair m, weightM a) *
+    (∑ b : CRTResiduePair n, weightN b) := by
+  let W : CRTResiduePair m × CRTResiduePair n → R :=
+    fun t => weightM t.1 * weightN t.2
+  calc
+    _ = ∑ t : CRTResiduePair m × CRTResiduePair n, W t := by
+      simpa only [W, crtResiduePairEquiv_apply] using
+        ((crtResiduePairEquiv h).sum_comp W)
+    _ = ∑ a : CRTResiduePair m, ∑ b : CRTResiduePair n,
+          weightM a * weightN b := by
+      rw [Fintype.sum_prod_type]
+    _ = _ := (Fintype.sum_mul_sum weightM weightN).symm
+
+end PositiveModuli
+
+end LeanMathContribution
+
+
+namespace LeanMathContribution
+open scoped BigOperators
+
+/-- The integers 1,...,m form a complete residue system, including m for zero. -/
+def iccOneFinEquiv (m : ℕ) : (↥(Finset.Icc 1 m)) ≃ Fin m where
+  toFun x := ⟨x.1 - 1, by have hx := Finset.mem_Icc.mp x.2; omega⟩
+  invFun x := ⟨x.1 + 1, by simp only [Finset.mem_Icc]; omega⟩
+  left_inv := by
+    intro x
+    apply Subtype.ext
+    have hx := Finset.mem_Icc.mp x.2
+    dsimp
+    omega
+  right_inv := by
+    intro x
+    apply Fin.ext
+    simp
+
+noncomputable def iccOneResidueEquiv (m : ℕ) [NeZero m] :
+    (↥(Finset.Icc 1 m)) ≃ ZMod m :=
+  (iccOneFinEquiv m).trans ((ZMod.finEquiv m).toEquiv.trans (Equiv.addRight 1))
+
+theorem iccOneResidueEquiv_apply (m : ℕ) [NeZero m] (x : ↥(Finset.Icc 1 m)) :
+    iccOneResidueEquiv m x = (x.1 : ZMod m) := by
+  have hv (i : Fin m) : (ZMod.finEquiv m i).val = i.val := by
+    cases m with
+    | zero => exact Fin.elim0 i
+    | succ m => rfl
+  have hi : ZMod.finEquiv m (iccOneFinEquiv m x) = ((x.1 - 1 : ℕ) : ZMod m) := by
+    have hh := ZMod.natCast_zmod_val (ZMod.finEquiv m (iccOneFinEquiv m x))
+    rw [hv] at hh
+    exact hh.symm
+  change ZMod.finEquiv m (iccOneFinEquiv m x) + 1 = (x.1 : ZMod m)
+  rw [hi]
+  have h := Nat.sub_add_cancel (Finset.mem_Icc.mp x.2).1
+  simpa only [Nat.cast_add, Nat.cast_one] using congrArg (fun n : ℕ => (n : ZMod m)) h
+
+theorem sum_icc_one_eq_sum_residues {R : Type*} [AddCommMonoid R]
+    (m : ℕ) [NeZero m] (h : ZMod m → R) :
+    (∑ x ∈ Finset.Icc 1 m, h (x : ZMod m)) = ∑ z : ZMod m, h z := by
+  rw [← Finset.sum_coe_sort]
+  simpa only [iccOneResidueEquiv_apply] using (iccOneResidueEquiv m).sum_comp h
+
+theorem sum_icc_pair_eq_sum_residue_pairs {R : Type*} [AddCommMonoid R]
+    (m : ℕ) [NeZero m] (h : ZMod m × ZMod m → R) :
+    (∑ x ∈ Finset.Icc 1 m, ∑ y ∈ Finset.Icc 1 m, h (x, y)) =
+      ∑ z : ZMod m × ZMod m, h z := by
+  calc
+    _ = ∑ z : ZMod m, ∑ y ∈ Finset.Icc 1 m, h (z, y) :=
+      sum_icc_one_eq_sum_residues m (fun x => ∑ y ∈ Finset.Icc 1 m, h (x, y))
+    _ = ∑ z : ZMod m, ∑ w : ZMod m, h (z, w) := by
+      apply Finset.sum_congr rfl
+      intro z _
+      exact sum_icc_one_eq_sum_residues m (fun w => h (z, w))
+    _ = ∑ z : ZMod m × ZMod m, h z := (Fintype.sum_prod_type h).symm
+
+theorem sum_icc_product_eq_sum_residue_pairs {R : Type*} [AddCommMonoid R]
+    (m : ℕ) [NeZero m] (h : ZMod m × ZMod m → R) :
+    (∑ xy ∈ Finset.Icc 1 m ×ˢ Finset.Icc 1 m, h (xy.1, xy.2)) =
+      ∑ z : ZMod m × ZMod m, h z := by
+  rw [Finset.sum_product]
+  exact sum_icc_pair_eq_sum_residue_pairs m h
+
+end LeanMathContribution
+
+
+open scoped BigOperators
+
+namespace OMA.S_oeis_a366417
+
+/-- No nonzero assumption on `a`: when `a = 0`, the filter keeps every prime. -/
+theorem primeFactors_natGcd_eq_filter (a n : ℕ) (hn : 0 < n) :
+    (Nat.gcd a n).primeFactors = n.primeFactors.filter (fun p => p ∣ a) := by
+  have hg : Nat.gcd a n ≠ 0 := by
+    intro h
+    have hd := Nat.gcd_dvd_right a n
+    rw [h] at hd
+    exact hn.ne' (by simpa using hd)
+  ext p
+  rw [Finset.mem_filter, Nat.mem_primeFactors_of_ne_zero hg,
+    Nat.mem_primeFactors_of_ne_zero hn.ne', Nat.dvd_gcd_iff]
+  tauto
+
+/-- The signed divisibility test, reduced to divisibility of natural numbers. -/
+theorem natCast_dvd_iff_dvd_natAbs (p : ℕ) (z : ℤ) :
+    (p : ℤ) ∣ z ↔ p ∣ z.natAbs := by
+  cases z with
+  | ofNat m =>
+      change (p : ℤ) ∣ (m : ℤ) ↔ p ∣ m
+      rw [Int.natCast_dvd_natCast]
+  | negSucc m =>
+      change (p : ℤ) ∣ -(m.succ : ℤ) ↔ p ∣ m.succ
+      rw [dvd_neg, Int.natCast_dvd_natCast]
+
+/-- The support of the gcd weight, expressed using signed divisibility. -/
+theorem primeFactors_intGcd_eq_filter (z : ℤ) (n : ℕ) (hn : 0 < n) :
+    (Int.gcd z (n : ℤ)).primeFactors =
+      n.primeFactors.filter (fun (p : ℕ) => (p : ℤ) ∣ z) := by
+  rw [Int.gcd_def]
+  change (Nat.gcd z.natAbs n).primeFactors = _
+  rw [primeFactors_natGcd_eq_filter z.natAbs n hn]
+  ext p
+  simp only [Finset.mem_filter, natCast_dvd_iff_dvd_natAbs]
+
+/-- The original integer-valued gcd weight as a product over the primes of `n`. -/
+theorem gcdWeight_eq_prod_ite (z : ℤ) (n : ℕ) (hn : 0 < n) :
+    (∏ p ∈ (Int.gcd z (n : ℤ)).primeFactors, (1 - (p : ℤ))) =
+      ∏ p ∈ n.primeFactors, (if (p : ℤ) ∣ z then 1 - (p : ℤ) else 1) := by
+  rw [primeFactors_intGcd_eq_filter z n hn, Finset.prod_filter]
+
+end OMA.S_oeis_a366417
+
+
+open scoped BigOperators
+
+namespace OMA.S_oeis_a366417
+
+def f (x y : ℤ) : ℤ := x ^ 3 - x ^ 2 - y ^ 2 - y
+
+def T (n k : ℕ) : ℕ :=
+  ((Finset.Icc 1 n ×ˢ Finset.Icc 1 n).filter
+    (fun p : ℕ × ℕ => Int.gcd (f p.1 p.2) n = k)).card
+
+def A023900 (k : ℕ) : ℤ := ∏ p ∈ k.primeFactors, (1 - (p : ℤ))
+
+def A366450 (n : ℕ) : ℚ :=
+  (∑ k ∈ Finset.Icc 1 n, (T n k : ℚ) * (A023900 k : ℚ)) / n
+
+private theorem intGcd_mem_Icc (z : ℤ) (m : ℕ) (hm : 0 < m) :
+    Int.gcd z (m : ℤ) ∈ Finset.Icc 1 m := by
+  rw [Int.gcd_def]
+  change Nat.gcd z.natAbs m ∈ Finset.Icc 1 m
+  have hd := Nat.gcd_dvd_right z.natAbs m
+  have hne : Nat.gcd z.natAbs m ≠ 0 := by
+    intro h
+    rw [h] at hd
+    exact hm.ne' (by simpa using hd)
+  exact Finset.mem_Icc.mpr ⟨Nat.pos_of_ne_zero hne, Nat.le_of_dvd hm hd⟩
+
+theorem A366450_eq_gcd_pair_sum (m : ℕ) (hm : 0 < m) :
+    A366450 m =
+      (1 / (m : ℚ)) *
+        (∑ p ∈ (Finset.Icc 1 m ×ˢ Finset.Icc 1 m),
+          (A023900 (Int.gcd (f p.1 p.2) (m : ℤ)) : ℚ)) := by
+  let t : Finset ℕ := Finset.Icc 1 m
+  let s : Finset (ℕ × ℕ) := t ×ˢ t
+  let d : ℕ × ℕ → ℕ := fun p => Int.gcd (f p.1 p.2) (m : ℤ)
+  let w : ℕ → ℚ := fun k => (A023900 k : ℚ)
+
+  have hd : (s : Set (ℕ × ℕ)).MapsTo d (t : Set ℕ) := by
+    intro p _
+    exact intGcd_mem_Icc (f p.1 p.2) m hm
+
+  have hfiber (k : ℕ) :
+      (T m k : ℚ) * w k =
+        ∑ p ∈ s.filter (fun p => d p = k), w (d p) := by
+    calc
+      (T m k : ℚ) * w k =
+          ∑ _p ∈ s.filter (fun p => d p = k), w k := by
+            change ((s.filter (fun p => d p = k)).card : ℚ) * w k = _
+            simp only [Finset.sum_const, nsmul_eq_mul]
+      _ = ∑ p ∈ s.filter (fun p => d p = k), w (d p) := by
+            apply Finset.sum_congr rfl
+            intro p hp
+            rw [(Finset.mem_filter.mp hp).2]
+
+  have hnum : (∑ k ∈ t, (T m k : ℚ) * w k) = ∑ p ∈ s, w (d p) := by
+    calc
+      (∑ k ∈ t, (T m k : ℚ) * w k) =
+          ∑ k ∈ t, ∑ p ∈ s.filter (fun p => d p = k), w (d p) :=
+            Finset.sum_congr rfl (fun k _ => hfiber k)
+      _ = ∑ p ∈ s, w (d p) := by
+            simp only [Finset.sum_fiberwise_of_maps_to hd]
+
+  change (∑ k ∈ t, (T m k : ℚ) * w k) / (m : ℚ) =
+    (1 / (m : ℚ)) * (∑ p ∈ s, w (d p))
+  rw [hnum, one_div, div_eq_mul_inv, mul_comm]
+
+end OMA.S_oeis_a366417
+
+namespace OMA.S_oeis_a366417
+
+
+/-- Split the signed gcd weight over positive coprime moduli. -/
+theorem A023900_intGcd_mul (z : ℤ) {m n : ℕ}
+    (hm : 0 < m) (hn : 0 < n) (h : m.Coprime n) :
+    A023900 (Int.gcd z ((m * n : ℕ) : ℤ)) =
+      A023900 (Int.gcd z (m : ℤ)) * A023900 (Int.gcd z (n : ℤ)) := by
+  unfold A023900
+  rw [gcdWeight_eq_prod_ite z (m * n) (Nat.mul_pos hm hn),
+      gcdWeight_eq_prod_ite z m hm, gcdWeight_eq_prod_ite z n hn,
+      h.primeFactors_mul, Finset.prod_union h.disjoint_primeFactors]
+
+/-- Changing the signed input by a multiple of the modulus preserves the weight. -/
+theorem A023900_intGcd_congr {k : ℕ} (hk : 0 < k) {u v : ℤ}
+    (huv : (k : ℤ) ∣ u - v) :
+    A023900 (Int.gcd u (k : ℤ)) = A023900 (Int.gcd v (k : ℤ)) := by
+  unfold A023900
+  rw [gcdWeight_eq_prod_ite u k hk, gcdWeight_eq_prod_ite v k hk]
+  apply Finset.prod_congr rfl
+  intro p hp
+  have hpk : (p : ℤ) ∣ (k : ℤ) := by
+    rw [Int.natCast_dvd_natCast]
+    exact Nat.dvd_of_mem_primeFactors hp
+  have hd : (p : ℤ) ∣ u - v := hpk.trans huv
+  have he : (p : ℤ) ∣ u ↔ (p : ℤ) ∣ v := by
+    constructor
+    · intro hu
+      simpa only [show u - (u - v) = v by ring] using (dvd_sub hu hd)
+    · intro hv
+      simpa only [sub_add_cancel] using (dvd_add hd hv)
+  simp only [he]
+
+end OMA.S_oeis_a366417
+
+
+
+open scoped BigOperators
+
+namespace OMA.S_oeis_a366417
+
+open LeanMathContribution
+
+section
+
+local instance weightNeZeroMul (m n : ℕ) [NeZero m] [NeZero n] :
+    NeZero (m * n) :=
+  ⟨mul_ne_zero (NeZero.ne m) (NeZero.ne n)⟩
+
+theorem sum_A023900_intGcd_crt
+    {m n : ℕ} [NeZero m] [NeZero n] (h : m.Coprime n)
+    (F : CRTResiduePair (m * n) → ℤ)
+    (G : CRTResiduePair m → ℤ) (H : CRTResiduePair n → ℤ)
+    (hM : ∀ t, (m : ℤ) ∣ F t - G (ZMod.cast t.1, ZMod.cast t.2))
+    (hN : ∀ t, (n : ℤ) ∣ F t - H (ZMod.cast t.1, ZMod.cast t.2)) :
+    (∑ t : CRTResiduePair (m * n),
+      A023900 (Int.gcd (F t) ((m * n : ℕ) : ℤ))) =
+    (∑ a : CRTResiduePair m, A023900 (Int.gcd (G a) (m : ℤ))) *
+    (∑ b : CRTResiduePair n, A023900 (Int.gcd (H b) (n : ℤ))) := by
+  have hm : 0 < m := Nat.pos_of_ne_zero (NeZero.ne m)
+  have hn : 0 < n := Nat.pos_of_ne_zero (NeZero.ne n)
+  let wm : CRTResiduePair m → ℤ := fun a => A023900 (Int.gcd (G a) (m : ℤ))
+  let wn : CRTResiduePair n → ℤ := fun b => A023900 (Int.gcd (H b) (n : ℤ))
+  calc
+    _ = ∑ t : CRTResiduePair (m * n),
+          wm (ZMod.cast t.1, ZMod.cast t.2) *
+          wn (ZMod.cast t.1, ZMod.cast t.2) := by
+      apply Finset.sum_congr rfl
+      intro t _
+      dsimp only [wm, wn]
+      rw [A023900_intGcd_mul (F t) hm hn h,
+          A023900_intGcd_congr hm (hM t), A023900_intGcd_congr hn (hN t)]
+    _ = _ := sum_crt_residuePair_weights h wm wn
+
+end
+
+end OMA.S_oeis_a366417
+
+namespace OMA.S_oeis_a366417
+open LeanMathContribution
+
+noncomputable def liftPolynomial {k : ℕ} (z : CRTResiduePair k) : ℤ :=
+  f (ZMod.cast z.1 : ℤ) (ZMod.cast z.2 : ℤ)
+
+noncomputable def residueWeight (k : ℕ) (z : CRTResiduePair k) : ℤ :=
+  A023900 (Int.gcd (liftPolynomial z) (k : ℤ))
+
+theorem liftPolynomial_congr {m n : ℕ} (z : CRTResiduePair n) :
+    (m : ℤ) ∣ liftPolynomial z -
+      liftPolynomial ((ZMod.cast z.1 : ZMod m), (ZMod.cast z.2 : ZMod m)) := by
+  apply (ZMod.intCast_zmod_eq_zero_iff_dvd _ m).mp
+  simp [liftPolynomial, f, ZMod.intCast_cast]
+
+theorem residueWeight_natCast (k : ℕ) (hk : 0 < k) (x y : ℕ) :
+    A023900 (Int.gcd (f x y) (k : ℤ)) = residueWeight k (x, y) := by
+  apply A023900_intGcd_congr hk
+  apply (ZMod.intCast_zmod_eq_zero_iff_dvd _ k).mp
+  simp [liftPolynomial, f, ZMod.intCast_cast]
+
+end OMA.S_oeis_a366417
+
+namespace OMA.S_oeis_a366417
+open LeanMathContribution
+
+theorem A366450_eq_residue_sum (m : ℕ) [NeZero m] :
+    A366450 m = (1 / (m : ℚ)) * ∑ z : CRTResiduePair m, (residueWeight m z : ℚ) := by
+  have hm : 0 < m := Nat.pos_of_ne_zero (NeZero.ne m)
+  rw [A366450_eq_gcd_pair_sum m hm]
+  congr 1
+  calc
+    _ = ∑ xy ∈ Finset.Icc 1 m ×ˢ Finset.Icc 1 m,
+          (residueWeight m ((xy.1 : ZMod m), (xy.2 : ZMod m)) : ℚ) := by
+      apply Finset.sum_congr rfl
+      intro xy _
+      exact_mod_cast residueWeight_natCast m hm xy.1 xy.2
+    _ = _ := sum_icc_product_eq_sum_residue_pairs m (fun z => (residueWeight m z : ℚ))
+
+theorem A366450_mul_coprime {m n : ℕ} (hm : 0 < m) (hn : 0 < n)
+    (h : m.Coprime n) : A366450 (m * n) = A366450 m * A366450 n := by
+  haveI : NeZero m := ⟨hm.ne'⟩
+  haveI : NeZero n := ⟨hn.ne'⟩
+  haveI : NeZero (m * n) := ⟨mul_ne_zero hm.ne' hn.ne'⟩
+  have hsum : (∑ t : CRTResiduePair (m * n), residueWeight (m * n) t) =
+      (∑ a : CRTResiduePair m, residueWeight m a) *
+      (∑ b : CRTResiduePair n, residueWeight n b) :=
+    sum_A023900_intGcd_crt h liftPolynomial liftPolynomial liftPolynomial
+      (fun t => liftPolynomial_congr t) (fun t => liftPolynomial_congr t)
+  have hq : (∑ t : CRTResiduePair (m * n), (residueWeight (m * n) t : ℚ)) =
+      (∑ a : CRTResiduePair m, (residueWeight m a : ℚ)) *
+      (∑ b : CRTResiduePair n, (residueWeight n b : ℚ)) := by
+    exact_mod_cast hsum
+  rw [A366450_eq_residue_sum, A366450_eq_residue_sum, A366450_eq_residue_sum, hq]
+  push_cast
+  ring
+
+noncomputable def affineCount (p : ℕ) [NeZero p] : ℕ :=
+  ((Finset.univ : Finset (CRTResiduePair p)).filter
+    (fun z => z.1 ^ 3 - z.1 ^ 2 - z.2 ^ 2 - z.2 = 0)).card
+
+theorem residueWeight_prime {p : ℕ} (hp : p.Prime) (z : CRTResiduePair p) :
+    residueWeight p z =
+      if z.1 ^ 3 - z.1 ^ 2 - z.2 ^ 2 - z.2 = 0 then 1 - (p : ℤ) else 1 := by
+  unfold residueWeight A023900
+  rw [gcdWeight_eq_prod_ite (liftPolynomial z) p hp.pos, hp.primeFactors,
+    Finset.prod_singleton]
+  have he : (p : ℤ) ∣ liftPolynomial z ↔ z.1 ^ 3 - z.1 ^ 2 - z.2 ^ 2 - z.2 = 0 := by
+    rw [← ZMod.intCast_zmod_eq_zero_iff_dvd]
+    simp [liftPolynomial, f, ZMod.intCast_cast]
+  simp only [he]
+
+theorem A366450_prime {p : ℕ} (hp : p.Prime) :
+    letI : NeZero p := ⟨hp.ne_zero⟩
+    A366450 p = (p : ℚ) - affineCount p := by
+  haveI : NeZero p := ⟨hp.ne_zero⟩
+  have hs : (∑ z : CRTResiduePair p, residueWeight p z) =
+      (p : ℤ) * ((p : ℤ) - affineCount p) := by
+    simp_rw [residueWeight_prime hp]
+    exact local_weight_factor _ p (by simp [CRTResiduePair])
+  have hq : (∑ z : CRTResiduePair p, (residueWeight p z : ℚ)) =
+      (p : ℚ) * ((p : ℚ) - affineCount p) := by exact_mod_cast hs
+  rw [A366450_eq_residue_sum, hq]
+  have hpq : (p : ℚ) ≠ 0 := by exact_mod_cast hp.ne_zero
+  field_simp [hpq]
+
+end OMA.S_oeis_a366417
+
+
+/-!
+Independent coefficient-stabilization lemmas for the finite eta product used in
+Left to Solve problem oeis-a366417. This file contains no invocation of the
+upstream conjecture, and no `sorry` or additional axioms.
+-/
+
+namespace LeanMathContribution
+
+open scoped BigOperators
+
+local notation "QX" => (PowerSeries.X : PowerSeries ℤ)
+
+noncomputable def etaFac (k : ℕ) : PowerSeries ℤ :=
+  (1 - QX ^ (k + 1)) ^ 2 * (1 - QX ^ (11 * (k + 1))) ^ 2
+
+noncomputable def etaPref (M : ℕ) : PowerSeries ℤ :=
+  ∏ k ∈ Finset.range M, etaFac k
+
+theorem coeff_mul_X_large (P : PowerSeries ℤ) {d e : ℕ} (h : d < e) :
+    PowerSeries.coeff d (P * QX ^ e) = 0 := by
+  rw [PowerSeries.coeff_mul_X_pow', if_neg (Nat.not_le_of_gt h)]
+
+theorem drop_binom (P : PowerSeries ℤ) {d e : ℕ} (h : d < e) :
+    PowerSeries.coeff d (P * (1 - QX ^ e)) = PowerSeries.coeff d P := by
+  rw [mul_sub, mul_one, map_sub, coeff_mul_X_large P h, sub_zero]
+
+theorem etaPref_step {d M : ℕ} (h : d ≤ M) :
+    PowerSeries.coeff d (etaPref (M + 1)) =
+      PowerSeries.coeff d (etaPref M) := by
+  have h₁ : d < M + 1 := by omega
+  have h₂ : d < 11 * (M + 1) := by omega
+  rw [etaPref, Finset.prod_range_succ]
+  change PowerSeries.coeff d (etaPref M * etaFac M) = _
+  simp only [etaFac, pow_two, ← mul_assoc]
+  rw [drop_binom _ h₂, drop_binom _ h₂, drop_binom _ h₁, drop_binom _ h₁]
+
+theorem etaPref_extend (d M t : ℕ) (h : d ≤ M) :
+    PowerSeries.coeff d (etaPref (M + t)) =
+      PowerSeries.coeff d (etaPref M) := by
+  induction t with
+  | zero => rfl
+  | succ t ih =>
+    change PowerSeries.coeff d (etaPref ((M + t) + 1)) = _
+    exact (etaPref_step (d := d) (M := M + t) (by omega)).trans ih
+
+noncomputable def etaBody : PowerSeries ℤ :=
+  PowerSeries.mk (fun d => PowerSeries.coeff d (etaPref d))
+
+theorem coeff_etaBody (d M : ℕ) (h : d ≤ M) :
+    PowerSeries.coeff d etaBody = PowerSeries.coeff d (etaPref M) := by
+  obtain ⟨t, rfl⟩ := Nat.exists_eq_add_of_le h
+  simpa [etaBody] using (etaPref_extend d d t (le_refl d)).symm
+
+noncomputable def a006571 (m : ℕ) : ℤ :=
+  if m = 0 then 0 else PowerSeries.coeff (m - 1) (etaPref m)
+
+theorem a006571_succ_body (d : ℕ) :
+    a006571 (d + 1) = PowerSeries.coeff d etaBody := by
+  simpa [a006571] using (coeff_etaBody d (d + 1) (by omega)).symm
+
+
+
+/-- Original finite product definition, copied without the unproved upstream theorem. -/
+noncomputable def originalA006571 (m : ℕ) : ℤ :=
+  if m = 0 then 0 else
+    PowerSeries.coeff (m - 1)
+      (∏ k ∈ Finset.range m,
+        (1 - PowerSeries.X ^ (k + 1)) ^ 2 * (1 - PowerSeries.X ^ (11 * (k + 1))) ^ 2 :
+          PowerSeries ℤ)
+
+theorem originalA006571_eq (m : ℕ) : originalA006571 m = a006571 m := by rfl
+
+noncomputable def etaForm : PowerSeries ℤ := PowerSeries.X * etaBody
+
+theorem etaForm_coeff_eq_original (m : ℕ) :
+    PowerSeries.coeff m etaForm = originalA006571 m := by
+  cases m with
+  | zero => simp [etaForm, originalA006571, PowerSeries.coeff_zero_eq_constantCoeff]
+  | succ n =>
+    simpa [etaForm, originalA006571_eq] using (a006571_succ_body n).symm
+
+end LeanMathContribution
+
+
+open scoped BigOperators
+
+namespace SquarefreeBridge
+
+/-- Multiplicativity is required only for positive, coprime natural inputs. -/
+def PosCoprimeMul {α : Type*} [Mul α] (f : ℕ → α) : Prop :=
+  ∀ a b : ℕ, 0 < a → 0 < b → Nat.Coprime a b →
+    f (a * b) = f a * f b
+
+variable {α : Type*} [Mul α] {f g : ℕ → α}
+
+/-- Induct on a finset of distinct primes. The codomain needs only `Mul`:
+we use the same product decomposition on both sides. -/
+theorem eq_prime_product
+    (h_one : f 1 = g 1)
+    (h_prime : ∀ p : ℕ, p.Prime → f p = g p)
+    (hf : PosCoprimeMul f) (hg : PosCoprimeMul g)
+    (s : Finset ℕ) :
+    (∀ q ∈ s, Nat.Prime q) →
+      f (∏ q ∈ s, q) = g (∏ q ∈ s, q) := by
+  classical
+  induction s using Finset.induction_on with
+  | empty =>
+      intro _
+      simpa only [Finset.prod_empty] using h_one
+  | @insert p s hps ih =>
+      intro hall
+      have hp : p.Prime := hall p (Finset.mem_insert_self p s)
+      have hs : ∀ q ∈ s, Nat.Prime q :=
+        fun q hq => hall q (Finset.mem_insert_of_mem hq)
+      have hpos : 0 < ∏ q ∈ s, q :=
+        Finset.prod_pos fun q hq => (hs q hq).pos
+      have hcop : Nat.Coprime p (∏ q ∈ s, q) := by
+        apply hp.coprime_iff_not_dvd.mpr
+        intro hd
+        have hm : p ∈ (∏ q ∈ s, q).primeFactors :=
+          (Nat.mem_primeFactors_of_ne_zero (ne_of_gt hpos)).2 ⟨hp, hd⟩
+        rw [Nat.primeFactors_prod hs] at hm
+        exact hps hm
+      rw [Finset.prod_insert hps, hf p _ hp.pos hpos hcop,
+        hg p _ hp.pos hpos hcop, h_prime p hp, ih hs]
+
+/-- A squarefree natural is the product of its finset of prime factors.
+No separate positivity premise is needed because `hsq.ne_zero` supplies it. -/
+theorem eq_on_squarefree
+    (h_one : f 1 = g 1)
+    (h_prime : ∀ p : ℕ, p.Prime → f p = g p)
+    (hf : PosCoprimeMul f) (hg : PosCoprimeMul g)
+    {m : ℕ} (hsq : Squarefree m) : f m = g m := by
+  have hs : ∀ p ∈ m.primeFactors, Nat.Prime p := by
+    intro p hp
+    exact ((Nat.mem_primeFactors_of_ne_zero hsq.ne_zero).1 hp).1
+  simpa only [Nat.prod_primeFactors_of_squarefree hsq] using
+    (eq_prime_product h_one h_prime hf hg m.primeFactors hs)
+
+/-- With the prime and multiplicativity hypotheses fixed, agreement at `1`
+is necessary and sufficient for agreement at all positive squarefree inputs. -/
+theorem eq_on_pos_squarefree_iff
+    (h_prime : ∀ p : ℕ, p.Prime → f p = g p)
+    (hf : PosCoprimeMul f) (hg : PosCoprimeMul g) :
+    (∀ m : ℕ, 0 < m → Squarefree m → f m = g m) ↔ f 1 = g 1 := by
+  constructor
+  · intro h
+    exact h 1 Nat.zero_lt_one squarefree_one
+  · intro h_one m _ hsq
+    exact eq_on_squarefree h_one h_prime hf hg hsq
+
+/-- Any proposed upper bound on the squarefree naturals is exceeded by a prime. -/
+theorem infinite_squarefree : (Set.ofPred (Squarefree : ℕ → Prop)).Infinite := by
+  intro hfin
+  obtain ⟨b, hb⟩ := hfin.bddAbove
+  obtain ⟨p, hbp, hp⟩ := Nat.exists_infinite_primes (b + 1)
+  have hmem : p ∈ Set.ofPred (Squarefree : ℕ → Prop) := hp.squarefree
+  have hpb : p ≤ b := hb hmem
+  omega
+
+theorem nth_squarefree_spec (k : ℕ) :
+    0 < Nat.nth (Squarefree : ℕ → Prop) k ∧
+      Squarefree (Nat.nth (Squarefree : ℕ → Prop) k) := by
+  have hs := Nat.nth_mem_of_infinite infinite_squarefree k
+  exact ⟨Nat.pos_of_ne_zero hs.ne_zero, hs⟩
+
+/-- For `n ≥ 1`, `n - 1` converts the one-based index to the index of `Nat.nth`.
+The equality also holds at `n = 0` because natural subtraction truncates. -/
+theorem eq_nth_squarefree
+    (h_one : f 1 = g 1)
+    (h_prime : ∀ p : ℕ, p.Prime → f p = g p)
+    (hf : PosCoprimeMul f) (hg : PosCoprimeMul g)
+    (n : ℕ) :
+    f (Nat.nth (Squarefree : ℕ → Prop) (n - 1)) =
+      g (Nat.nth (Squarefree : ℕ → Prop) (n - 1)) := by
+  obtain ⟨hpos, hsq⟩ := nth_squarefree_spec (n - 1)
+  exact (eq_on_pos_squarefree_iff h_prime hf hg).2 h_one _ hpos hsq
+
+end SquarefreeBridge
+namespace LeanMathContribution
+open OMA.S_oeis_a366417
+
+/-- A genuine remaining prime coefficient/point-count input, including p=11. -/
+def PrimeTraceInput : Prop :=
+  ∀ p : ℕ, ∀ hp : p.Prime,
+    letI : NeZero p := ⟨hp.ne_zero⟩
+    (originalA006571 p : ℚ) = (p : ℚ) - affineCount p
+
+/-- A genuine remaining eta-coefficient Hecke multiplicativity input. -/
+def CoprimeCoefficientInput : Prop :=
+  ∀ a b : ℕ, 0 < a → 0 < b → a.Coprime b →
+    originalA006571 (a * b) = originalA006571 a * originalA006571 b
+
+/-- All elementary arithmetic and indexing is discharged; precisely two independent
+modular-form inputs suffice for the supplied OEIS target. Neither input is proved here. -/
+theorem original_target_of_two_modular_inputs
+    (htrace : PrimeTraceInput) (hmul : CoprimeCoefficientInput) (n : ℕ) :
+    (originalA006571 (Nat.nth Squarefree (n - 1)) : ℚ) =
+      A366450 (Nat.nth Squarefree (n - 1)) := by
+  have hone : (originalA006571 1 : ℚ) = A366450 1 := by
+    norm_num [originalA006571, A366450, T, A023900, f,
+      PowerSeries.coeff_zero_eq_constantCoeff]
+  refine SquarefreeBridge.eq_nth_squarefree
+    (f := fun m => (originalA006571 m : ℚ)) (g := A366450) hone ?_ ?_ ?_ n
+  · intro p hp
+    exact (htrace p hp).trans (A366450_prime hp).symm
+  · intro a b ha hb hab
+    change (originalA006571 (a * b) : ℚ) =
+      (originalA006571 a : ℚ) * (originalA006571 b : ℚ)
+    exact_mod_cast hmul a b ha hb hab
+  · intro a b ha hb hab
+    exact A366450_mul_coprime ha hb hab
+
+end LeanMathContribution
+
+
+namespace OMA.S_oeis_a366417.SmallPrimeCert
+
+open LeanMathContribution
+
+section
+
+set_option maxRecDepth 16384
+set_option maxHeartbeats 4000000
+
+/-! Affine counts -/
+
+theorem affineCount_2 : affineCount 2 = 4 :=
+  by decide +kernel
+
+theorem affineCount_3 : affineCount 3 = 4 :=
+  by decide +kernel
+
+theorem affineCount_5 : affineCount 5 = 4 :=
+  by decide +kernel
+
+theorem affineCount_7 : affineCount 7 = 9 :=
+  by decide +kernel
+
+theorem affineCount_11 : affineCount 11 = 10 :=
+  by decide +kernel
+
+theorem affineCount_13 : affineCount 13 = 9 :=
+  by decide +kernel
+
+/-! Coefficients of the original product -/
+
+private noncomputable def rowOf (P : PowerSeries ℤ) (d : ℕ) : ℤ :=
+  PowerSeries.coeff d P
+
+private def binStep (e : ℕ) (a : ℕ → ℤ) (d : ℕ) : ℤ :=
+  if e ≤ d then a d - a (d - e) else a d
+
+private theorem rowOf_bin (P : PowerSeries ℤ) (e : ℕ) :
+    rowOf (P * (1 - (PowerSeries.X : PowerSeries ℤ) ^ e)) =
+      binStep e (rowOf P) := by
+  funext d
+  by_cases h : e ≤ d <;>
+    simp [rowOf, binStep, mul_sub, map_sub, PowerSeries.coeff_mul_X_pow', h]
+
+-- Two steps for the square at e = k+1; two more for the square at 11*e.
+private def etaRow : ℕ → (ℕ → ℤ)
+  | 0 => fun d => if d = 0 then 1 else 0
+  | k + 1 =>
+      binStep (11 * (k + 1))
+        (binStep (11 * (k + 1))
+          (binStep (k + 1) (binStep (k + 1) (etaRow k))))
+
+private theorem etaRow_spec (M : ℕ) : rowOf (etaPref M) = etaRow M := by
+  induction M with
+  | zero =>
+      funext d
+      simp only [rowOf, etaPref, Finset.range_zero, Finset.prod_empty,
+        PowerSeries.coeff_one, etaRow]
+  | succ k ih =>
+      have h : etaPref (k + 1) = etaPref k * etaFac k := by
+        simp only [etaPref, Finset.prod_range_succ]
+      rw [h]
+      simp only [etaFac, pow_two, ← mul_assoc, rowOf_bin, ih, etaRow]
+
+-- Stabilization permits exactly d prefix factors for the coefficient at d.
+private theorem original_succ_cert (d : ℕ) :
+    originalA006571 (d + 1) = etaRow d d := by
+  calc
+    originalA006571 (d + 1) = PowerSeries.coeff d (etaPref d) :=
+      (originalA006571_eq (d + 1)).trans
+        ((a006571_succ_body d).trans (coeff_etaBody d d (le_refl d)))
+    _ = etaRow d d := congrFun (etaRow_spec d) d
+
+theorem originalA006571_2 : originalA006571 2 = -2 :=
+  (original_succ_cert 1).trans (by decide +kernel)
+
+theorem originalA006571_3 : originalA006571 3 = -1 :=
+  (original_succ_cert 2).trans (by decide +kernel)
+
+theorem originalA006571_5 : originalA006571 5 = 1 :=
+  (original_succ_cert 4).trans (by decide +kernel)
+
+theorem originalA006571_7 : originalA006571 7 = -2 :=
+  (original_succ_cert 6).trans (by decide +kernel)
+
+theorem originalA006571_11 : originalA006571 11 = 1 :=
+  (original_succ_cert 10).trans (by decide +kernel)
+
+theorem originalA006571_13 : originalA006571 13 = 4 :=
+  (original_succ_cert 12).trans (by decide +kernel)
+
+/-! Exact comparisons, first in ℤ and then for the original ℚ target. -/
+
+def certPrimes : Finset ℕ := {2, 3, 5, 7, 11, 13}
+
+private theorem mem_cases {p : ℕ} (hp : p ∈ certPrimes) :
+    p = 2 ∨ p = 3 ∨ p = 5 ∨ p = 7 ∨ p = 11 ∨ p = 13 := by
+  simpa only [certPrimes, Finset.mem_insert, Finset.mem_singleton] using hp
+
+theorem trace_eq_original {p : ℕ} [NeZero p] (hp : p ∈ certPrimes) :
+    (p : ℤ) - (affineCount p : ℤ) = originalA006571 p := by
+  rcases mem_cases hp with rfl | rfl | rfl | rfl | rfl | rfl
+  · norm_num [affineCount_2, originalA006571_2]
+  · norm_num [affineCount_3, originalA006571_3]
+  · norm_num [affineCount_5, originalA006571_5]
+  · norm_num [affineCount_7, originalA006571_7]
+  · norm_num [affineCount_11, originalA006571_11]
+  · norm_num [affineCount_13, originalA006571_13]
+
+theorem primecase {p : ℕ} (hp : p ∈ certPrimes) :
+    A366450 p = (originalA006571 p : ℚ) := by
+  have hprime : p.Prime := by
+    rcases mem_cases hp with rfl | rfl | rfl | rfl | rfl | rfl <;> decide
+  haveI : NeZero p := ⟨hprime.ne_zero⟩
+  calc
+    A366450 p = (p : ℚ) - (affineCount p : ℚ) := A366450_prime hprime
+    _ = (originalA006571 p : ℚ) := by
+      exact_mod_cast trace_eq_original hp
+
+end
+
+end OMA.S_oeis_a366417.SmallPrimeCert

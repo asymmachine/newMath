@@ -1,0 +1,4 @@
+'OMA.S_oeis_a366417.primeFactors_natGcd_eq_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a366417.natCast_dvd_iff_dvd_natAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a366417.primeFactors_intGcd_eq_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a366417.gcdWeight_eq_prod_ite' depends on axioms: [propext, Classical.choice, Quot.sound]

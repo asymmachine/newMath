@@ -1,0 +1,221 @@
+{
+  "searched_c_through": 399,
+  "parameter_pairs": 20716,
+  "rational_root_hits": 1,
+  "seconds": 0.17339801788330078,
+  "hits": [
+    {
+      "params": [
+        "401",
+        "40",
+        "399",
+        "551",
+        "380",
+        "247/2",
+        "57/2"
+      ],
+      "points": {
+        "A": [
+          "401",
+          "40"
+        ],
+        "B": [
+          "-401",
+          "-40"
+        ],
+        "C": [
+          "399",
+          "304"
+        ],
+        "D": [
+          "152",
+          "247"
+        ],
+        "E": [
+          "551",
+          "380"
+        ],
+        "F": [
+          "399",
+          "0"
+        ],
+        "G": [
+          "-399",
+          "0"
+        ]
+      },
+      "collisions": {
+        "ABCDE": [
+          [
+            "ABC",
+            "ABD"
+          ]
+        ],
+        "ABCDF": [
+          [
+            "ABC",
+            "ABD"
+          ]
+        ],
+        "ABCDG": [
+          [
+            "ABC",
+            "ABD"
+          ]
+        ],
+        "ABCEF": [
+          [
+            "AEF",
+            "BEF"
+          ]
+        ],
+        "ABCEG": [
+          [
+            "AEG",
+            "BEG"
+          ]
+        ],
+        "ABCFG": [
+          [
+            "ABF",
+            "ABG"
+          ],
+          [
+            "AFG",
+            "BFG"
+          ]
+        ],
+        "ABDEF": [
+          [
+            "AEF",
+            "BEF"
+          ]
+        ],
+        "ABDEG": [
+          [
+            "AEG",
+            "BEG"
+          ]
+        ],
+        "ABDFG": [
+          [
+            "ABF",
+            "ABG"
+          ],
+          [
+            "AFG",
+            "BFG"
+          ]
+        ],
+        "ABEFG": [
+          [
+            "ABF",
+            "ABG"
+          ],
+          [
+            "AEF",
+            "AEG"
+          ],
+          [
+            "AEF",
+            "BEF"
+          ],
+          [
+            "AEF",
+            "BEG"
+          ],
+          [
+            "AEG",
+            "BEF"
+          ],
+          [
+            "AEG",
+            "BEG"
+          ],
+          [
+            "AFG",
+            "BFG"
+          ],
+          [
+            "BEF",
+            "BEG"
+          ]
+        ],
+        "ACDEF": [
+          [
+            "CEF",
+            "DEF"
+          ]
+        ],
+        "ACDEG": [
+          [
+            "CEG",
+            "DEG"
+          ]
+        ],
+        "ACDFG": [
+          [
+            "CFG",
+            "DFG"
+          ]
+        ],
+        "ACEFG": [
+          [
+            "AEF",
+            "AEG"
+          ]
+        ],
+        "ADEFG": [
+          [
+            "AEF",
+            "AEG"
+          ]
+        ],
+        "BCDEF": [
+          [
+            "CEF",
+            "DEF"
+          ]
+        ],
+        "BCDEG": [
+          [
+            "CEG",
+            "DEG"
+          ]
+        ],
+        "BCDFG": [
+          [
+            "CFG",
+            "DFG"
+          ]
+        ],
+        "BCEFG": [
+          [
+            "BEF",
+            "BEG"
+          ]
+        ],
+        "BDEFG": [
+          [
+            "BEF",
+            "BEG"
+          ]
+        ],
+        "CDEFG": [
+          [
+            "CEF",
+            "DEF"
+          ],
+          [
+            "CEG",
+            "DEG"
+          ],
+          [
+            "CFG",
+            "DFG"
+          ]
+        ]
+      }
+    }
+  ]
+}

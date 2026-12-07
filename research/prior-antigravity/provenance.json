@@ -1,0 +1,156 @@
+[
+  {
+    "path": "notes/bridge_audit_report.md",
+    "original_sha256": "0ec71f680ceca5d44fb780b20ce6d4e9799c4cf44d06c471e6dd02cd04481156",
+    "published_sha256": "7fccb28a9d330fb0f44a6c67ee1499f8d7efcd0e29fb5b9fff796f6e77011bde",
+    "origin": "prior owner AntiGravity research",
+    "changes": "portable paths only"
+  },
+  {
+    "path": "notes/dynamical_bridging_note.md",
+    "original_sha256": "c3815013fd00ed653b77057e26e64646cb0338199c55955171cf84db68eec613",
+    "published_sha256": "c3815013fd00ed653b77057e26e64646cb0338199c55955171cf84db68eec613",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "notes/fork1_hybrid_basis_memo.md",
+    "original_sha256": "d9f2b78ffdb22cca4a844aa762d1c4a08006d037948927a0d0541a614cdb358b",
+    "published_sha256": "d9f2b78ffdb22cca4a844aa762d1c4a08006d037948927a0d0541a614cdb358b",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "notes/quotient_invariants_note.md",
+    "original_sha256": "b0988cef5ea05843754b0d7e47ea0d29a6cf694e0652c4403a284ba5f5327c4f",
+    "published_sha256": "b0988cef5ea05843754b0d7e47ea0d29a6cf694e0652c4403a284ba5f5327c4f",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "notes/recomputation_tracks_note.md",
+    "original_sha256": "ad94c5b9e3f96a61aa18f5c07eda944965fe64db763d394e1c675c3e7e44a77e",
+    "published_sha256": "ad94c5b9e3f96a61aa18f5c07eda944965fe64db763d394e1c675c3e7e44a77e",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "notes/residual_entropy_note.md",
+    "original_sha256": "73b1790858da5342bfc96034f984f9631e006bdf7a1106a97409c0ff64e3537b",
+    "published_sha256": "73b1790858da5342bfc96034f984f9631e006bdf7a1106a97409c0ff64e3537b",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "experiments/csp_engine.c",
+    "original_sha256": "290e2c97ae9eb030dcdbaf55077088b14ef895a23eff3b8e1f9ba38d6c734981",
+    "published_sha256": "290e2c97ae9eb030dcdbaf55077088b14ef895a23eff3b8e1f9ba38d6c734981",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "experiments/hard_graph_bfs.py",
+    "original_sha256": "a89a8b683e167ae8f7a26e5c322ce904a30dcb562c09f8bbe5457cfb0083e15c",
+    "published_sha256": "a89a8b683e167ae8f7a26e5c322ce904a30dcb562c09f8bbe5457cfb0083e15c",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "experiments/hybrid_kappa_r.py",
+    "original_sha256": "3c6b8f2edddd51ab578699d9c2f3ded11c1cb4c4bd5bfbac3fcbe84f108cc8a2",
+    "published_sha256": "3c6b8f2edddd51ab578699d9c2f3ded11c1cb4c4bd5bfbac3fcbe84f108cc8a2",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "experiments/kmm_pareto_bfs.py",
+    "original_sha256": "a508bbd8bc718bd934cd3f55c3c0fe99266fd59db53df0afe8aa5c5569cadb27",
+    "published_sha256": "a508bbd8bc718bd934cd3f55c3c0fe99266fd59db53df0afe8aa5c5569cadb27",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "experiments/pebbling_labs.py",
+    "original_sha256": "638bca32983e654b1b3baf89eba1af1788f8d10b09ac3a071b2050fb5a5b08ff",
+    "published_sha256": "638bca32983e654b1b3baf89eba1af1788f8d10b09ac3a071b2050fb5a5b08ff",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "experiments/pebbling_recomp_and_redteam.py",
+    "original_sha256": "e06a777eb0a01ac1af21bc39ebdf667d4802aaa167c3b3c8ea30bc544b700d53",
+    "published_sha256": "99446ca374b68b1d15510349131b2dbb6fd39ac39a45e03af4cbc3bdf225fa81",
+    "origin": "prior owner AntiGravity research",
+    "changes": "portable paths only"
+  },
+  {
+    "path": "experiments/redteam_audit.py",
+    "original_sha256": "b182c5bd4938f6efe7d38644d82033c3534c179ca268f8a5f34e47e0deb29715",
+    "published_sha256": "b182c5bd4938f6efe7d38644d82033c3534c179ca268f8a5f34e47e0deb29715",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "experiments/rg_stacking_check.py",
+    "original_sha256": "5c946e55ae68d7cb7e6d468efa9a74cb091ded9a0860c828083d5b21179b03ad",
+    "published_sha256": "5c946e55ae68d7cb7e6d468efa9a74cb091ded9a0860c828083d5b21179b03ad",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "experiments/run_stage1_lab.py",
+    "original_sha256": "3ffa4df734e4c0448d2f7d3ff999db33695ebb01f519d788efa0d4f8aebf8a86",
+    "published_sha256": "829ebf2c6f6ffa7643fea28ccf1ad7ea262f9e9604fca9fe768ca9cb8677a833",
+    "origin": "prior owner AntiGravity research",
+    "changes": "portable paths only"
+  },
+  {
+    "path": "experiments/stage1_results.csv",
+    "original_sha256": "014c2c8291217808035a3c8f184ae82a179dfa272f1add91734770de44523b5f",
+    "published_sha256": "014c2c8291217808035a3c8f184ae82a179dfa272f1add91734770de44523b5f",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "notes/space_phase_transition_note.md",
+    "original_sha256": "9a86547970e7a34a640fbac0bc8f8bdb77cf1e332c27d68b321f04f22a014f2a",
+    "published_sha256": "b4584ec9953bf203e3b571258872ed71895f1193b3edab64cddee5c6ec367298",
+    "origin": "prior owner AntiGravity research",
+    "changes": "portable paths only"
+  },
+  {
+    "path": "notes/stage1_experiment_report.md",
+    "original_sha256": "9cfe768ba6f36bdacbdab845c335dc05c0245a01802e6a6154e126c14728646b",
+    "published_sha256": "dc49ca5b273fbee231b960d13fc492a6c0255bb5b54d68d79a14b5c60167b8f4",
+    "origin": "prior owner AntiGravity research",
+    "changes": "portable paths only"
+  },
+  {
+    "path": "notes/stage2_design_redteam_memo.md",
+    "original_sha256": "f1734995cdd900c4741258f75746f637ddd355904712fd5d8cf2676becf06ccb",
+    "published_sha256": "f1734995cdd900c4741258f75746f637ddd355904712fd5d8cf2676becf06ccb",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "notes/theme_reassessment_memo.md",
+    "original_sha256": "bc84abd14f8a344e8f1a3dfa57cfcc81729358b3ed1edaaf8be53118409b4b3c",
+    "published_sha256": "bc84abd14f8a344e8f1a3dfa57cfcc81729358b3ed1edaaf8be53118409b4b3c",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "notes/time_space_dynamical_note.md",
+    "original_sha256": "83f225b94f10344206cc68cb15fe90449402fcb758afee8bfa75f9e2ff8fc204",
+    "published_sha256": "83f225b94f10344206cc68cb15fe90449402fcb758afee8bfa75f9e2ff8fc204",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  },
+  {
+    "path": "notes/transfer_dictionary_rg_note.md",
+    "original_sha256": "f86d83e94a2b6016515d955642aa01b64e2c98287604809b1a3d5db25efef39c",
+    "published_sha256": "f86d83e94a2b6016515d955642aa01b64e2c98287604809b1a3d5db25efef39c",
+    "origin": "prior owner AntiGravity research",
+    "changes": "none"
+  }
+]

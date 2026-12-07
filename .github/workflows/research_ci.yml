@@ -1,0 +1,57 @@
+name: Research formalization CI
+
+on:
+  push:
+    paths: ['research/**', '.github/workflows/research_ci.yml']
+  pull_request:
+    paths: ['research/**', '.github/workflows/research_ci.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verified-research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check published inventory
+        run: python3 research/check_manifest.py
+      - name: Install pinned Lean
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.33.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - uses: actions/cache@v4
+        id: mathlib
+        with:
+          path: .research-mathlib
+          key: research-mathlib-linux-4.33.1-0df444a360eaa60ab8c11dca51a86af692955474-v1
+      - name: Prepare pinned Mathlib
+        if: steps.mathlib.outputs.cache-hit != 'true'
+        run: |
+          git init .research-mathlib
+          git -C .research-mathlib remote add origin https://github.com/leanprover-community/mathlib4.git
+          git -C .research-mathlib fetch --depth=1 origin 0df444a360eaa60ab8c11dca51a86af692955474
+          git -C .research-mathlib checkout --detach FETCH_HEAD
+          cd .research-mathlib
+          lake exe cache get
+      - name: Verify exact Mathlib revision
+        run: test "$(git -C .research-mathlib rev-parse HEAD)" = 0df444a360eaa60ab8c11dca51a86af692955474
+      - name: Check verified research
+        run: |
+          mkdir -p "$RUNNER_TEMP/research-logs"
+          python3 research/2026-12-07/control-rg/verify.py --mathlib "$GITHUB_WORKSPACE/.research-mathlib" --keep-temp | tee "$RUNNER_TEMP/research-logs/control-rg.txt"
+          python3 research/2026-12-07/discrete-adc/verify.py --mathlib "$GITHUB_WORKSPACE/.research-mathlib" | tee "$RUNNER_TEMP/research-logs/discrete-adc.txt"
+          python3 research/2026-12-07/statphys-neural/verify.py --mathlib "$GITHUB_WORKSPACE/.research-mathlib" | tee "$RUNNER_TEMP/research-logs/statphys-neural.txt"
+      - name: Retain compiler evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: research-validation-evidence
+          retention-days: 14
+          path: |
+            ${{ runner.temp }}/research-logs/
+            /tmp/newmath-control-rg-*/**/*.log
+            /tmp/newmath-discrete-adc-verify-*/logs/*.log
+            /tmp/statphys-neural-check-*/*.log

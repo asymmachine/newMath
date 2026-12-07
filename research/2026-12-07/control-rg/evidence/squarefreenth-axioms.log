@@ -1,0 +1,4 @@
+'LeanMathContribution.infinite_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathContribution.squarefree_nth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathContribution.positive_squarefree_nth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathContribution.original_argument_valid' depends on axioms: [propext, Classical.choice, Quot.sound]

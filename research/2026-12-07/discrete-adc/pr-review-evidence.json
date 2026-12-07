@@ -1,0 +1,19 @@
+{
+  "checked_utc": "2026-12-07T22:05:52.834682+00:00",
+  "mathlib_master_observed": "6ab08a033f29692d52a38863426c26b85ddbd89e",
+  "external_pr_created": false,
+  "targets": [
+    {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/163124",
+      "observed": "merged; body explicitly says Reduction R1, with universal cases remaining"
+    },
+    {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/216640",
+      "observed": "open; conic/counting component batch, changed_files4"
+    },
+    {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/221440",
+      "observed": "open; A177356.R3, changed_files1"
+    }
+  ]
+}

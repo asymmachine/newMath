@@ -1,0 +1,42 @@
+<ORIGINAL_ARTIFACT_ROOT>/AuditFinitePrimeCertificates.lean:441:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditFinitePrimeCertificates.lean:442:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditFinitePrimeCertificates.lean:443:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditFinitePrimeCertificates.lean:475:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditFinitePrimeCertificates.lean:818:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'OMA.S_oeis_a366417.SmallPrimeCert.primecase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a366417.SmallPrimeCert.originalA006571_13' depends on axioms: [propext, Classical.choice, Quot.sound]

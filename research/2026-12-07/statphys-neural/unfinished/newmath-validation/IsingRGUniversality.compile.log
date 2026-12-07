@@ -1,0 +1,5 @@
+'Mathmatica.IsingDecimation.contracting_decimation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mathmatica.RGUniversality.Ising.universalFixedPoint_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mathmatica.RGUniversality.Ising.coupling_observable_universality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

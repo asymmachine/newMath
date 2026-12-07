@@ -55,3 +55,10 @@ lake exe cache get
 # Build the library
 lake build Mathmatica
 ```
+# New research collections
+
+The [research index](research/README.md) contains the 2026-12-07 formalization
+results and earlier AntiGravity-assisted research notes and experiments.
+The new collection has its own pinned Lean environment, manifests, reproduction
+scripts, verified sources and separate unfinished archive. See its documentation
+for the precise claims and upstream contribution status.

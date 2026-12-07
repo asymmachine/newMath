@@ -1,3 +1,8 @@
 /.lake
 /.lake.nosync
 .DS_Store
+*.olean
+*.ilean
+__pycache__/
+research/prior-antigravity/experiments/csp_engine
+research/2026-12-07/.validation/

@@ -1,0 +1,658 @@
+{
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "records": [
+    {
+      "module": "SoftmaxJacobian",
+      "sha256": "029e8cd89ff1a0b3843f9665e20e8c4ea5c39ea5d8ea1eb3a08463170d514420",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "GaussianAttentionMoment",
+      "sha256": "b544911a08526ea621136880e24affa76310fcb9adfd37b1612c2b8b36faaa4b",
+      "exit_code": 0,
+      "audit_count": 3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "SoftmaxAndLossVerified",
+      "sha256": "11162f8e44e0e1e6f798ad86b5f96d39b890c878852fec9602761b5ca91dba64",
+      "exit_code": 0,
+      "audit_count": 9,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "Mathmatica/RGUniversality",
+      "sha256": "5ab196cfb9e719db77c7aadadf333f39de63c9a12ce8311d47fe64746ba3b19c",
+      "exit_code": 0,
+      "audit_count": 0,
+      "axioms": [],
+      "prior": true
+    },
+    {
+      "module": "Mathmatica/IsingDecimation",
+      "sha256": "6ce2ad70253a930ecab4cfa534b869ebebe7db9b31ed107f1c0c755cfb628d03",
+      "exit_code": 0,
+      "audit_count": 0,
+      "axioms": [],
+      "prior": false
+    },
+    {
+      "module": "Mathmatica/IsingRGUniversality",
+      "sha256": "d569ff5adf86840e0038571269a9a35b63754cd530a266c79c6ba28c327e79f1",
+      "exit_code": 0,
+      "audit_count": 3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/AffineCosts",
+      "sha256": "a794406beb53782b4a5bd7727df271203d936411bc0cec4e167193757407a5c7",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/BinaryExactTV",
+      "sha256": "65af0164cb29c1795d9b99a9813b76a0eeeaad487b6526e26b18347155365815",
+      "exit_code": 0,
+      "audit_count": 8,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/BinaryGibbs",
+      "sha256": "a4b65530d1c5f81683a1d0df704af087732b4d521ea901f0a99b122b309efdcd",
+      "exit_code": 0,
+      "audit_count": 6,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/DoeblinFloor",
+      "sha256": "e14276e710f8b503996db0277ff91b5d769ce816236a1439ebd08db74a534226",
+      "exit_code": 0,
+      "audit_count": 3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/EvaluationKernels",
+      "sha256": "1941a7ccb8efb091b68bb4feb460b6e905b876ef242221844921ebc08f8d6b27",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/ExactMixingRigidity",
+      "sha256": "914ed01839cea06043709ca1583938b53fbaa7d9aa29c4d250b2d029c807cbd7",
+      "exit_code": 0,
+      "audit_count": 5,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/FaceCircle",
+      "sha256": "e6178f22e89da9e161d5cde2d95bc16a0a50f8f806f6e12c33d072cb490af79a",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/FiniteDataAugmentation",
+      "sha256": "62fddac1e5121c54e2e15b2896f04a50343eff13bd806fd2133696e95b2f71d2",
+      "exit_code": 0,
+      "audit_count": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/FiniteHadamard",
+      "sha256": "9395ba803f4952d6af6b126712c0aa4d3ac27125cb8df114b4c7efd000ba23f8",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/FiniteLogitCE",
+      "sha256": "3909383adb06bff50f170ff3d170f5b6c157c607f1fe80415ecde5fd7503a9ce",
+      "exit_code": 0,
+      "audit_count": 0,
+      "axioms": [],
+      "prior": false
+    },
+    {
+      "module": "standalone/FinitePointInterpolation",
+      "sha256": "11b9ad72e5b0cfc0362bb9ba8021a086474a290676ef9fb6a711aa6774702769",
+      "exit_code": 0,
+      "audit_count": 3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/FinitePunctures",
+      "sha256": "dec6c607ad6e4e72586d26f52b70e8014c212e8c0868eea82da4511d133f574b",
+      "exit_code": 0,
+      "audit_count": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/FiniteSoftmax",
+      "sha256": "35f782d1b8e906c7cb488f4a03ff1b51183952b64c2bde7eab18251c0750fac2",
+      "exit_code": 0,
+      "audit_count": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/FixedPullback",
+      "sha256": "4878e015f522e70834ff2ddc93828e52bfd43d44a3026a4702d595c434ba204f",
+      "exit_code": 0,
+      "audit_count": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/FrobeniusDiagramCore",
+      "sha256": "07fb0b5d031647cf12e9fdff830e3c9d5a74c6d0a5d55b8902c4e7c12f188863",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/FrobeniusInverse",
+      "sha256": "02bede0a90ff12567320e1cdfa9ec40c8c48fe272d8efd7e3437d0e495074b49",
+      "exit_code": 0,
+      "audit_count": 3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/GeneralMonicFactor",
+      "sha256": "b6eecfd9376dadafbf97660c2a09dba74efa7239e0246c283e4b78e62074959f",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/GibbsBalance",
+      "sha256": "d2a13d1833f15e18ac0b0fada6948f30d9db9bdb596f2a45be8f3533b15f9e72",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/GibbsFiniteTable",
+      "sha256": "9b9e5563ff5f71444b7c237039763389994c68d1a4b88f864f168b193fb6cf3b",
+      "exit_code": 0,
+      "audit_count": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/IsingHeatBath",
+      "sha256": "1e598abf4f6bee49b82a2ec5169f0d5779ca3b6ea791c3dafb01e287f26a0b64",
+      "exit_code": 0,
+      "audit_count": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/IsingRG",
+      "sha256": "a038526dcf327ebc1d8226d803ff706d9cd69c86d302dbcd50179f47bcb39213",
+      "exit_code": 0,
+      "audit_count": 3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/KFunctionalBudget",
+      "sha256": "45dc412dd926423b974a903499b4e213cb7f79414dc40e20aa2ca1c0925330d6",
+      "exit_code": 0,
+      "audit_count": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/LocalPolynomialComposition",
+      "sha256": "8bc41513a0b5b86a46811f409b3a64da9e29fb4f3eaae8ffd97a4a921757b4a4",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/MonicFactor",
+      "sha256": "8f61b720ca375f8da673b6a94b3d276f7773a889aac76c9391cfb15f0cdefba5",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/MultiplicativeFibre",
+      "sha256": "efd63f96b3c68a76f8325b3d4f16711f2a9791d94e311112fa5f23a652b1c0ec",
+      "exit_code": 0,
+      "audit_count": 3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/MultiplicativeValuation",
+      "sha256": "206d3b1254982b619e279d8c014dd6dea608e4b0a490dd6c98ad84378620b834",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/OnePointFourier",
+      "sha256": "9b5f8a0c9601c8c73f23e9a21d3c0aa6f78005a6e059a9263a93c3527c3b8a60",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/PackedFourier",
+      "sha256": "218b1eeafc510df39f613aeb5e8e0d446128afcfd71e558de45a33f558473443",
+      "exit_code": 0,
+      "audit_count": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/PointKFunctional",
+      "sha256": "b1a54a400c84eee4e16afa66b39baed7ae33bdf7756272b107897fa30a3cc729",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/PoleComplex",
+      "sha256": "7dd117ef4672fbf2e9a4086fece4ca94a5b837aaf7416f6a19d49ba3fce2ad0e",
+      "exit_code": 0,
+      "audit_count": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/PolydiscBoundary",
+      "sha256": "d2f4eec97a0878aed81c8726d3803ee08fe0eeacddeca11b683205ff99ace00c",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/RBMRectangleCore",
+      "sha256": "6c6c9a81729ec0d658ad94d22e9e7b9a2fce38165c62af79e934cfc39252ac6d",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/RBMRigidity",
+      "sha256": "b5c7597873bbc9541c229a558184b51c9173ae25b01599e8d76e8d2b7bfcfc06",
+      "exit_code": 0,
+      "audit_count": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/RBMStandard",
+      "sha256": "d7f38ca133c2d014efe1c3f54b324e598a44231104c64ab1ebf78ccaad1b0217",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/RefinedProductFloor",
+      "sha256": "d7ff6221064399fdfd87e1a15df995c301d341033d64dec312296a16d6b8c8ea",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/ScalarLiftUniqueness",
+      "sha256": "de237a6e941097a17bb262710484c8d49fe5293990863895410f67b813fcd7de",
+      "exit_code": 0,
+      "audit_count": 3,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/ScalarNaturality",
+      "sha256": "96712a61af13069fc1002b24c98372ca16f4e5d887fe2419c519013ba35cc052",
+      "exit_code": 0,
+      "audit_count": 1,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/ScalarTwistCounterexample",
+      "sha256": "bda57d951fe1060bb53f24ed5f0d54896288301d7d0033b56b88a79f6492778c",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/SoftmaxCovarianceCore",
+      "sha256": "b607b60011d7bd3ca2b1147f0367fe9a59aa053e4bbcb68ec0bce412e495eddb",
+      "exit_code": 0,
+      "audit_count": 3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/SoftmaxRank",
+      "sha256": "1ce17b4263fb8b43dfe2536dc3cb002cbdfd9453704aa4f9fa51958c4e28fd8d",
+      "exit_code": 0,
+      "audit_count": 0,
+      "axioms": [],
+      "prior": false
+    },
+    {
+      "module": "standalone/SoftmaxVerified",
+      "sha256": "eee9aaa5426de579eeb804698be5db4b80dc9cff02fc56bf610f2766d8eb0ea3",
+      "exit_code": 0,
+      "audit_count": 6,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/SoftmaxVerifiedLipschitz",
+      "sha256": "ca731b7415af6bcc9d56c42285243a7a738eb8b7a8c47d575c40130627c5af9a",
+      "exit_code": 0,
+      "audit_count": 7,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/StrictLower55027",
+      "sha256": "89ff32acd423f98cacfee798e9d88ddf7ab6d5c97d40935708bb0e3ea3df877e",
+      "exit_code": 0,
+      "audit_count": 3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/TensorCocycleCore",
+      "sha256": "c16bbdf3250c2da42fc00a1c2601055ef2473ef81e5a32275bda56bf2e3904f4",
+      "exit_code": 0,
+      "audit_count": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/TensorOrder",
+      "sha256": "85f559e424d3c5df4a1960b6ac50b8e16cf8b766b12435317c66f29d63f516a7",
+      "exit_code": 0,
+      "audit_count": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/TotalizedCocycle",
+      "sha256": "7d2f0f2bb017423c9c3bdabceb91e2804d0e521020d384e2d0c96da3afb64c88",
+      "exit_code": 0,
+      "audit_count": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/TriangleScalar",
+      "sha256": "3c756c1cda9a835ae1998c831177844719f0e663a26ae6009a52b8c1148dcc8c",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/UserIsingRGBridge",
+      "sha256": "7f785443a9cd8312c9de36b954523e9ec4c510389a282df31e118a6911587a60",
+      "exit_code": 0,
+      "audit_count": 3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/VarianceRigidity",
+      "sha256": "c66068e25128aaaed2e732d5dae9c9eb24999673ee1a01d55fcec40b52980234",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    },
+    {
+      "module": "standalone/VisitChainCore",
+      "sha256": "bf657972ef7cd26c51228bc03e17f489342b42b4cec11ce9a7a7ff6dc87bc700",
+      "exit_code": 0,
+      "audit_count": 2,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "prior": false
+    }
+  ],
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "note": "Fresh local replay, successful compiler exit for every listed source; dependencies and duplicate packaging are not separate new results."
+}

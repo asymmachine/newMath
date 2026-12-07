@@ -1,0 +1,103 @@
+<ORIGINAL_ARTIFACT_ROOT>/ZeroCountMultiplicativity.lean:436:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/ZeroCountMultiplicativity.lean:437:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/ZeroCountMultiplicativity.lean:438:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/ZeroCountMultiplicativity.lean:470:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/ZeroCountMultiplicativity.lean:606:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/ZeroCountMultiplicativity.lean:607:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/ZeroCountMultiplicativity.lean:619:46: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/ZeroCountMultiplicativity.lean:619:46: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/ZeroCountMultiplicativity.lean:662:60: error: unsolved goals
+k : ℕ
+inst✝ : NeZero k
+⊢ (∑ z, if z.1 ^ 3 - z.1 ^ 2 - z.2 ^ 2 - z.2 = 0 then 1 else 0) = {z | z.1 ^ 3 - z.1 ^ 2 - z.2 ^ 2 - z.2 = 0}.card
+<ORIGINAL_ARTIFACT_ROOT>/ZeroCountMultiplicativity.lean:663:41: warning: This simp argument is unused:
+  Finset.sum_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [curveInd, curveVal, affineCount]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/ZeroCountMultiplicativity.lean:669:6: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a =>
+    (if _a then 1 else 0) =
+      (if curveVal (curveRed m z) = 0 then 1 else 0) * if curveVal (curveRed n z) = 0 then 1 else 0
+Error: Application type mismatch: The argument
+  ZMod.decidableEq (m * n) (curveVal z) 0
+has type
+  Decidable (curveVal z = 0)
+but is expected to have type
+  Decidable _a
+in the application
+  @ite ℕ _a (ZMod.decidableEq (m * n) (curveVal z) 0)
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+m n : ℕ
+h : m.Coprime n
+z : CRTResiduePair (m * n)
+⊢ (if curveVal z = 0 then 1 else 0) =
+    (if curveVal (curveRed m z) = 0 then 1 else 0) * if curveVal (curveRed n z) = 0 then 1 else 0
+<ORIGINAL_ARTIFACT_ROOT>/ZeroCountMultiplicativity.lean:711:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/ZeroCountMultiplicativity.lean:712:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`

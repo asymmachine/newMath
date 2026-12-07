@@ -1,0 +1,71 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:75:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:90:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:118:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:133:6: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:134:34: warning: Unused tactic linter: `linarith` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:134:34: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:152:0: warning: automatically included section variable(s) unused in theorem `TauCeti.anchoredEnergy_nonneg`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:164:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:179:32: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:179:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:297:0: warning: automatically included section variable(s) unused in theorem `TauCeti.exists_points_with_anchoredEnergy`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:319:25: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:319:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/GaussianAttentionMoment.lean:341:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'TauCeti.gaussianMoment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.isGreatest_sum_softmax_mul_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.isGreatest_sum_softmax_mul_sq_dim_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+{
+  "dedicated_model_http": 200,
+  "newkey_call_tokens": 15959,
+  "cost_upper": 0.564216,
+  "model_integer_example_exactly_validated": true,
+  "all21_five_sets_bad": true,
+  "quartic_specialization_verified": true,
+  "our_smaller_kernelchecked_example": "(401,40),(-401,-40),(399,304),(152,247),(551,380),(399,0),(-399,0)"
+}

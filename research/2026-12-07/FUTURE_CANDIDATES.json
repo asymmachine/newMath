@@ -1,0 +1,1398 @@
+{
+  "status": "paused; no automatic dispatch",
+  "note": "Future candidate references only. Check current sources, existing proofs and novelty before resuming. These are not assertions of unsolved problems.",
+  "tasks": [
+    {
+      "id": "LinearSystemsAndControl-1.1",
+      "title": "The reachable subspace and the controllability matrix",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "1.1"
+    },
+    {
+      "id": "LinearSystemsAndControl-1.2",
+      "title": "The Kalman rank condition",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "1.2"
+    },
+    {
+      "id": "LinearSystemsAndControl-1.3",
+      "title": "The discrete-time system",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "1.3"
+    },
+    {
+      "id": "LinearSystemsAndControl-1.4",
+      "title": "Invariance under feedback and change of coordinates",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "1.4"
+    },
+    {
+      "id": "LinearSystemsAndControl-1.5",
+      "title": "The Hautus test",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "1.5"
+    },
+    {
+      "id": "LinearSystemsAndControl-1.6",
+      "title": "The Kalman controllability decomposition",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "1.6"
+    },
+    {
+      "id": "LinearSystemsAndControl-2.1",
+      "title": "The unobservable subspace",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "2.1"
+    },
+    {
+      "id": "LinearSystemsAndControl-2.2",
+      "title": "Duality",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "2.2"
+    },
+    {
+      "id": "LinearSystemsAndControl-3.1",
+      "title": "Ackermann's formula",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "3.1"
+    },
+    {
+      "id": "LinearSystemsAndControl-3.2",
+      "title": "Pole placement with one input",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "3.2"
+    },
+    {
+      "id": "LinearSystemsAndControl-3.3",
+      "title": "The pole-shifting theorem",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "3.3"
+    },
+    {
+      "id": "LinearSystemsAndControl-4.1",
+      "title": "The controllability Gramian",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "4.1"
+    },
+    {
+      "id": "LinearSystemsAndControl-4.2",
+      "title": "Steering",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "4.2"
+    },
+    {
+      "id": "LinearSystemsAndControl-5.1",
+      "title": "Hurwitz and Schur stable matrices",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "5.1"
+    },
+    {
+      "id": "LinearSystemsAndControl-5.2",
+      "title": "The Lyapunov equation",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "5.2"
+    },
+    {
+      "id": "LinearSystemsAndControl-5.3",
+      "title": "The Lyapunov equation with an observable output",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "5.3"
+    },
+    {
+      "id": "LinearSystemsAndControl-5.4",
+      "title": "The Stein equation",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "5.4"
+    },
+    {
+      "id": "LinearSystemsAndControl-5.5",
+      "title": "Stabilizability",
+      "topic_tags": [
+        "distributed_control",
+        "matrix_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearSystemsAndControl/README.md",
+      "source_blob_sha": "3586af51ed6bff2671b4e8fb750bed871b66062f",
+      "source_section": "5.5"
+    },
+    {
+      "id": "GibbsMeasuresAndTheIsingModel-1.1",
+      "title": "Densities and the tail",
+      "topic_tags": [
+        "phase_transition",
+        "Gibbs",
+        "renormalization_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel/README.md",
+      "source_blob_sha": "024b7acd833202e79e3eb66da283bfde9c580eae",
+      "source_section": "1.1"
+    },
+    {
+      "id": "GibbsMeasuresAndTheIsingModel-1.2",
+      "title": "Extremal Gibbs measures",
+      "topic_tags": [
+        "phase_transition",
+        "Gibbs",
+        "renormalization_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel/README.md",
+      "source_blob_sha": "024b7acd833202e79e3eb66da283bfde9c580eae",
+      "source_section": "1.2"
+    },
+    {
+      "id": "GibbsMeasuresAndTheIsingModel-1.3",
+      "title": "Limits and the extremal decomposition",
+      "topic_tags": [
+        "phase_transition",
+        "Gibbs",
+        "renormalization_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel/README.md",
+      "source_blob_sha": "024b7acd833202e79e3eb66da283bfde9c580eae",
+      "source_section": "1.3"
+    },
+    {
+      "id": "GibbsMeasuresAndTheIsingModel-2.1",
+      "title": "Existence and uniqueness by compactness",
+      "topic_tags": [
+        "phase_transition",
+        "Gibbs",
+        "renormalization_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel/README.md",
+      "source_blob_sha": "024b7acd833202e79e3eb66da283bfde9c580eae",
+      "source_section": "2.1"
+    },
+    {
+      "id": "GibbsMeasuresAndTheIsingModel-2.2",
+      "title": "Potentials and their specifications",
+      "topic_tags": [
+        "phase_transition",
+        "Gibbs",
+        "renormalization_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel/README.md",
+      "source_blob_sha": "024b7acd833202e79e3eb66da283bfde9c580eae",
+      "source_section": "2.2"
+    },
+    {
+      "id": "GibbsMeasuresAndTheIsingModel-3.1",
+      "title": "Dobrushin's criterion",
+      "topic_tags": [
+        "phase_transition",
+        "Gibbs",
+        "renormalization_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel/README.md",
+      "source_blob_sha": "024b7acd833202e79e3eb66da283bfde9c580eae",
+      "source_section": "3.1"
+    },
+    {
+      "id": "GibbsMeasuresAndTheIsingModel-3.2",
+      "title": "One dimension",
+      "topic_tags": [
+        "phase_transition",
+        "Gibbs",
+        "renormalization_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel/README.md",
+      "source_blob_sha": "024b7acd833202e79e3eb66da283bfde9c580eae",
+      "source_section": "3.2"
+    },
+    {
+      "id": "GibbsMeasuresAndTheIsingModel-4.1",
+      "title": "Monotonicity in finite volume",
+      "topic_tags": [
+        "phase_transition",
+        "Gibbs",
+        "renormalization_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel/README.md",
+      "source_blob_sha": "024b7acd833202e79e3eb66da283bfde9c580eae",
+      "source_section": "4.1"
+    },
+    {
+      "id": "GibbsMeasuresAndTheIsingModel-4.2",
+      "title": "The plus and minus states",
+      "topic_tags": [
+        "phase_transition",
+        "Gibbs",
+        "renormalization_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel/README.md",
+      "source_blob_sha": "024b7acd833202e79e3eb66da283bfde9c580eae",
+      "source_section": "4.2"
+    },
+    {
+      "id": "GibbsMeasuresAndTheIsingModel-4.3",
+      "title": "Uniqueness and the magnetization",
+      "topic_tags": [
+        "phase_transition",
+        "Gibbs",
+        "renormalization_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel/README.md",
+      "source_blob_sha": "024b7acd833202e79e3eb66da283bfde9c580eae",
+      "source_section": "4.3"
+    },
+    {
+      "id": "GibbsMeasuresAndTheIsingModel-5.1",
+      "title": "Uniqueness in one dimension and at high temperature",
+      "topic_tags": [
+        "phase_transition",
+        "Gibbs",
+        "renormalization_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel/README.md",
+      "source_blob_sha": "024b7acd833202e79e3eb66da283bfde9c580eae",
+      "source_section": "5.1"
+    },
+    {
+      "id": "GibbsMeasuresAndTheIsingModel-5.2",
+      "title": "Peierls' argument in two dimensions",
+      "topic_tags": [
+        "phase_transition",
+        "Gibbs",
+        "renormalization_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel/README.md",
+      "source_blob_sha": "024b7acd833202e79e3eb66da283bfde9c580eae",
+      "source_section": "5.2"
+    },
+    {
+      "id": "GibbsMeasuresAndTheIsingModel-5.3",
+      "title": "The critical inverse temperature",
+      "topic_tags": [
+        "phase_transition",
+        "Gibbs",
+        "renormalization_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel/README.md",
+      "source_blob_sha": "024b7acd833202e79e3eb66da283bfde9c580eae",
+      "source_section": "5.3"
+    },
+    {
+      "id": "LyapunovStabilityOfODEs-1.1",
+      "title": "Forward solutions",
+      "topic_tags": [
+        "nonlinear_dynamics",
+        "stability",
+        "bifurcation_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LyapunovStabilityOfODEs/README.md",
+      "source_blob_sha": "21d100150910b75dd495b70224cc2ab17dfffca6",
+      "source_section": "1.1"
+    },
+    {
+      "id": "LyapunovStabilityOfODEs-1.2",
+      "title": "Lyapunov stability",
+      "topic_tags": [
+        "nonlinear_dynamics",
+        "stability",
+        "bifurcation_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LyapunovStabilityOfODEs/README.md",
+      "source_blob_sha": "21d100150910b75dd495b70224cc2ab17dfffca6",
+      "source_section": "1.2"
+    },
+    {
+      "id": "LyapunovStabilityOfODEs-1.3",
+      "title": "Asymptotic stability",
+      "topic_tags": [
+        "nonlinear_dynamics",
+        "stability",
+        "bifurcation_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LyapunovStabilityOfODEs/README.md",
+      "source_blob_sha": "21d100150910b75dd495b70224cc2ab17dfffca6",
+      "source_section": "1.3"
+    },
+    {
+      "id": "LyapunovStabilityOfODEs-1.4",
+      "title": "Exponential stability",
+      "topic_tags": [
+        "nonlinear_dynamics",
+        "stability",
+        "bifurcation_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LyapunovStabilityOfODEs/README.md",
+      "source_blob_sha": "21d100150910b75dd495b70224cc2ab17dfffca6",
+      "source_section": "1.4"
+    },
+    {
+      "id": "LyapunovStabilityOfODEs-2.1",
+      "title": "Complete orbits in a set",
+      "topic_tags": [
+        "nonlinear_dynamics",
+        "stability",
+        "bifurcation_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LyapunovStabilityOfODEs/README.md",
+      "source_blob_sha": "21d100150910b75dd495b70224cc2ab17dfffca6",
+      "source_section": "2.1"
+    },
+    {
+      "id": "LyapunovStabilityOfODEs-2.2",
+      "title": "The ω-limit set of a bounded solution",
+      "topic_tags": [
+        "nonlinear_dynamics",
+        "stability",
+        "bifurcation_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LyapunovStabilityOfODEs/README.md",
+      "source_blob_sha": "21d100150910b75dd495b70224cc2ab17dfffca6",
+      "source_section": "2.2"
+    },
+    {
+      "id": "LyapunovStabilityOfODEs-3.1",
+      "title": "Lyapunov's stability theorem",
+      "topic_tags": [
+        "nonlinear_dynamics",
+        "stability",
+        "bifurcation_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LyapunovStabilityOfODEs/README.md",
+      "source_blob_sha": "21d100150910b75dd495b70224cc2ab17dfffca6",
+      "source_section": "3.1"
+    },
+    {
+      "id": "LyapunovStabilityOfODEs-3.2",
+      "title": "Lyapunov's asymptotic stability theorem",
+      "topic_tags": [
+        "nonlinear_dynamics",
+        "stability",
+        "bifurcation_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LyapunovStabilityOfODEs/README.md",
+      "source_blob_sha": "21d100150910b75dd495b70224cc2ab17dfffca6",
+      "source_section": "3.2"
+    },
+    {
+      "id": "LyapunovStabilityOfODEs-3.3",
+      "title": "LaSalle's invariance principle",
+      "topic_tags": [
+        "nonlinear_dynamics",
+        "stability",
+        "bifurcation_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LyapunovStabilityOfODEs/README.md",
+      "source_blob_sha": "21d100150910b75dd495b70224cc2ab17dfffca6",
+      "source_section": "3.3"
+    },
+    {
+      "id": "LyapunovStabilityOfODEs-3.4",
+      "title": "Global asymptotic stability",
+      "topic_tags": [
+        "nonlinear_dynamics",
+        "stability",
+        "bifurcation_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LyapunovStabilityOfODEs/README.md",
+      "source_blob_sha": "21d100150910b75dd495b70224cc2ab17dfffca6",
+      "source_section": "3.4"
+    },
+    {
+      "id": "LyapunovStabilityOfODEs-4.1",
+      "title": "Chetaev's instability theorem",
+      "topic_tags": [
+        "nonlinear_dynamics",
+        "stability",
+        "bifurcation_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LyapunovStabilityOfODEs/README.md",
+      "source_blob_sha": "21d100150910b75dd495b70224cc2ab17dfffca6",
+      "source_section": "4.1"
+    },
+    {
+      "id": "LyapunovStabilityOfODEs-5.1",
+      "title": "An indefinite Lyapunov equation",
+      "topic_tags": [
+        "nonlinear_dynamics",
+        "stability",
+        "bifurcation_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LyapunovStabilityOfODEs/README.md",
+      "source_blob_sha": "21d100150910b75dd495b70224cc2ab17dfffca6",
+      "source_section": "5.1"
+    },
+    {
+      "id": "LyapunovStabilityOfODEs-5.2",
+      "title": "Exponential stability from the linearization",
+      "topic_tags": [
+        "nonlinear_dynamics",
+        "stability",
+        "bifurcation_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LyapunovStabilityOfODEs/README.md",
+      "source_blob_sha": "21d100150910b75dd495b70224cc2ab17dfffca6",
+      "source_section": "5.2"
+    },
+    {
+      "id": "LyapunovStabilityOfODEs-5.3",
+      "title": "Instability from the linearization",
+      "topic_tags": [
+        "nonlinear_dynamics",
+        "stability",
+        "bifurcation_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LyapunovStabilityOfODEs/README.md",
+      "source_blob_sha": "21d100150910b75dd495b70224cc2ab17dfffca6",
+      "source_section": "5.3"
+    },
+    {
+      "id": "SoftmaxCrossEntropyAndAttention-1.1",
+      "title": "The softmax Jacobian",
+      "topic_tags": [
+        "Transformer",
+        "neural_networks",
+        "attention_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SoftmaxCrossEntropyAndAttention/README.md",
+      "source_blob_sha": "0be56fc4b0ccd7e5ca5c044bc4edbfd00c4f73da",
+      "source_section": "1.1"
+    },
+    {
+      "id": "SoftmaxCrossEntropyAndAttention-1.2",
+      "title": "Kernel, range and rank",
+      "topic_tags": [
+        "Transformer",
+        "neural_networks",
+        "attention_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SoftmaxCrossEntropyAndAttention/README.md",
+      "source_blob_sha": "0be56fc4b0ccd7e5ca5c044bc4edbfd00c4f73da",
+      "source_section": "1.2"
+    },
+    {
+      "id": "SoftmaxCrossEntropyAndAttention-1.3",
+      "title": "The Lipschitz constant 1/2",
+      "topic_tags": [
+        "Transformer",
+        "neural_networks",
+        "attention_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SoftmaxCrossEntropyAndAttention/README.md",
+      "source_blob_sha": "0be56fc4b0ccd7e5ca5c044bc4edbfd00c4f73da",
+      "source_section": "1.3"
+    },
+    {
+      "id": "SoftmaxCrossEntropyAndAttention-1.4",
+      "title": "Cross-entropy: gradient and convexity",
+      "topic_tags": [
+        "Transformer",
+        "neural_networks",
+        "attention_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SoftmaxCrossEntropyAndAttention/README.md",
+      "source_blob_sha": "0be56fc4b0ccd7e5ca5c044bc4edbfd00c4f73da",
+      "source_section": "1.4"
+    },
+    {
+      "id": "SoftmaxCrossEntropyAndAttention-1.5",
+      "title": "Cross-entropy: minimizers",
+      "topic_tags": [
+        "Transformer",
+        "neural_networks",
+        "attention_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SoftmaxCrossEntropyAndAttention/README.md",
+      "source_blob_sha": "0be56fc4b0ccd7e5ca5c044bc4edbfd00c4f73da",
+      "source_section": "1.5"
+    },
+    {
+      "id": "SoftmaxCrossEntropyAndAttention-2.1",
+      "title": "The derivative of attention",
+      "topic_tags": [
+        "Transformer",
+        "neural_networks",
+        "attention_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SoftmaxCrossEntropyAndAttention/README.md",
+      "source_blob_sha": "0be56fc4b0ccd7e5ca5c044bc4edbfd00c4f73da",
+      "source_section": "2.1"
+    },
+    {
+      "id": "SoftmaxCrossEntropyAndAttention-2.2",
+      "title": "Self-attention and the covariance form of its Jacobian",
+      "topic_tags": [
+        "Transformer",
+        "neural_networks",
+        "attention_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SoftmaxCrossEntropyAndAttention/README.md",
+      "source_blob_sha": "0be56fc4b0ccd7e5ca5c044bc4edbfd00c4f73da",
+      "source_section": "2.2"
+    },
+    {
+      "id": "SoftmaxCrossEntropyAndAttention-2.3",
+      "title": "Dot-product self-attention is not Lipschitz",
+      "topic_tags": [
+        "Transformer",
+        "neural_networks",
+        "attention_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SoftmaxCrossEntropyAndAttention/README.md",
+      "source_blob_sha": "0be56fc4b0ccd7e5ca5c044bc4edbfd00c4f73da",
+      "source_section": "2.3"
+    },
+    {
+      "id": "SoftmaxCrossEntropyAndAttention-2.4",
+      "title": "The Gaussian-weight variance bound",
+      "topic_tags": [
+        "Transformer",
+        "neural_networks",
+        "attention_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SoftmaxCrossEntropyAndAttention/README.md",
+      "source_blob_sha": "0be56fc4b0ccd7e5ca5c044bc4edbfd00c4f73da",
+      "source_section": "2.4"
+    },
+    {
+      "id": "SoftmaxCrossEntropyAndAttention-2.5",
+      "title": "L2 self-attention is Lipschitz",
+      "topic_tags": [
+        "Transformer",
+        "neural_networks",
+        "attention_stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SoftmaxCrossEntropyAndAttention/README.md",
+      "source_blob_sha": "0be56fc4b0ccd7e5ca5c044bc4edbfd00c4f73da",
+      "source_section": "2.5"
+    },
+    {
+      "id": "StochasticApproximationAveraging-1.1",
+      "title": "Positive stability and admissible step sizes",
+      "topic_tags": [
+        "large_network_optimization",
+        "stochastic_dynamics"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/StochasticApproximationAveraging/README.md",
+      "source_blob_sha": "e72735c55a0f18397643ea152a10c6877c487103",
+      "source_section": "1.1"
+    },
+    {
+      "id": "StochasticApproximationAveraging-1.2",
+      "title": "The gain lemma",
+      "topic_tags": [
+        "large_network_optimization",
+        "stochastic_dynamics"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/StochasticApproximationAveraging/README.md",
+      "source_blob_sha": "e72735c55a0f18397643ea152a10c6877c487103",
+      "source_section": "1.2"
+    },
+    {
+      "id": "StochasticApproximationAveraging-2.1",
+      "title": "Asymptotic linearity of the averaged iterate",
+      "topic_tags": [
+        "large_network_optimization",
+        "stochastic_dynamics"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/StochasticApproximationAveraging/README.md",
+      "source_blob_sha": "e72735c55a0f18397643ea152a10c6877c487103",
+      "source_section": "2.1"
+    },
+    {
+      "id": "StochasticApproximationAveraging-3.1",
+      "title": "The Polyak–Ruppert central limit theorem",
+      "topic_tags": [
+        "large_network_optimization",
+        "stochastic_dynamics"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/StochasticApproximationAveraging/README.md",
+      "source_blob_sha": "e72735c55a0f18397643ea152a10c6877c487103",
+      "source_section": "3.1"
+    },
+    {
+      "id": "StochasticApproximationAveraging-3.2",
+      "title": "The linear case",
+      "topic_tags": [
+        "large_network_optimization",
+        "stochastic_dynamics"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/StochasticApproximationAveraging/README.md",
+      "source_blob_sha": "e72735c55a0f18397643ea152a10c6877c487103",
+      "source_section": "3.2"
+    },
+    {
+      "id": "StochasticApproximationAveraging-4.1",
+      "title": "The gain comparison",
+      "topic_tags": [
+        "large_network_optimization",
+        "stochastic_dynamics"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/StochasticApproximationAveraging/README.md",
+      "source_blob_sha": "e72735c55a0f18397643ea152a10c6877c487103",
+      "source_section": "4.1"
+    },
+    {
+      "id": "LinearQuadraticControl-1.1",
+      "title": "The system, the cost and the Riccati recursion",
+      "topic_tags": [
+        "feedback_control",
+        "Lyapunov",
+        "neural_control_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearQuadraticControl/README.md",
+      "source_blob_sha": "5e6abb2c3432edd5b0568ec2e17b0b55e6cabc20",
+      "source_section": "1.1"
+    },
+    {
+      "id": "LinearQuadraticControl-1.2",
+      "title": "The optimal cost and the optimal inputs",
+      "topic_tags": [
+        "feedback_control",
+        "Lyapunov",
+        "neural_control_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearQuadraticControl/README.md",
+      "source_blob_sha": "5e6abb2c3432edd5b0568ec2e17b0b55e6cabc20",
+      "source_section": "1.2"
+    },
+    {
+      "id": "LinearQuadraticControl-2.1",
+      "title": "Definitions",
+      "topic_tags": [
+        "feedback_control",
+        "Lyapunov",
+        "neural_control_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearQuadraticControl/README.md",
+      "source_blob_sha": "5e6abb2c3432edd5b0568ec2e17b0b55e6cabc20",
+      "source_section": "2.1"
+    },
+    {
+      "id": "LinearQuadraticControl-2.2",
+      "title": "The Hautus test",
+      "topic_tags": [
+        "feedback_control",
+        "Lyapunov",
+        "neural_control_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearQuadraticControl/README.md",
+      "source_blob_sha": "5e6abb2c3432edd5b0568ec2e17b0b55e6cabc20",
+      "source_section": "2.2"
+    },
+    {
+      "id": "LinearQuadraticControl-2.3",
+      "title": "Asymptotic controllability",
+      "topic_tags": [
+        "feedback_control",
+        "Lyapunov",
+        "neural_control_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearQuadraticControl/README.md",
+      "source_blob_sha": "5e6abb2c3432edd5b0568ec2e17b0b55e6cabc20",
+      "source_section": "2.3"
+    },
+    {
+      "id": "LinearQuadraticControl-2.4",
+      "title": "Detectability through free motions",
+      "topic_tags": [
+        "feedback_control",
+        "Lyapunov",
+        "neural_control_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearQuadraticControl/README.md",
+      "source_blob_sha": "5e6abb2c3432edd5b0568ec2e17b0b55e6cabc20",
+      "source_section": "2.4"
+    },
+    {
+      "id": "LinearQuadraticControl-3.1",
+      "title": "Value iteration from zero",
+      "topic_tags": [
+        "feedback_control",
+        "Lyapunov",
+        "neural_control_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearQuadraticControl/README.md",
+      "source_blob_sha": "5e6abb2c3432edd5b0568ec2e17b0b55e6cabc20",
+      "source_section": "3.1"
+    },
+    {
+      "id": "LinearQuadraticControl-3.2",
+      "title": "The infinite-horizon regulator",
+      "topic_tags": [
+        "feedback_control",
+        "Lyapunov",
+        "neural_control_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearQuadraticControl/README.md",
+      "source_blob_sha": "5e6abb2c3432edd5b0568ec2e17b0b55e6cabc20",
+      "source_section": "3.2"
+    },
+    {
+      "id": "LinearQuadraticControl-4.1",
+      "title": "Positive semidefinite solutions are stabilizing",
+      "topic_tags": [
+        "feedback_control",
+        "Lyapunov",
+        "neural_control_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearQuadraticControl/README.md",
+      "source_blob_sha": "5e6abb2c3432edd5b0568ec2e17b0b55e6cabc20",
+      "source_section": "4.1"
+    },
+    {
+      "id": "LinearQuadraticControl-4.2",
+      "title": "Existence and uniqueness",
+      "topic_tags": [
+        "feedback_control",
+        "Lyapunov",
+        "neural_control_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearQuadraticControl/README.md",
+      "source_blob_sha": "5e6abb2c3432edd5b0568ec2e17b0b55e6cabc20",
+      "source_section": "4.2"
+    },
+    {
+      "id": "LinearQuadraticControl-4.3",
+      "title": "Convergence from every start",
+      "topic_tags": [
+        "feedback_control",
+        "Lyapunov",
+        "neural_control_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearQuadraticControl/README.md",
+      "source_blob_sha": "5e6abb2c3432edd5b0568ec2e17b0b55e6cabc20",
+      "source_section": "4.3"
+    },
+    {
+      "id": "LinearQuadraticControl-5.1",
+      "title": "Convergence and stability of the filter Riccati recursion",
+      "topic_tags": [
+        "feedback_control",
+        "Lyapunov",
+        "neural_control_support"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LinearQuadraticControl/README.md",
+      "source_blob_sha": "5e6abb2c3432edd5b0568ec2e17b0b55e6cabc20",
+      "source_section": "5.1"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-1.1",
+      "title": "Stationary iterates",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "1.1"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-1.2",
+      "title": "Powers and the spectral radius",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "1.2"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-1.3",
+      "title": "Convergence of stationary iterations",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "1.3"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-2.1",
+      "title": "Splittings and iteration matrices",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "2.1"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-2.2",
+      "title": "Strict diagonal dominance",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "2.2"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-2.3",
+      "title": "Kahan's bound",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "2.3"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-2.4",
+      "title": "The theorem of Ostrowski and Reich",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "2.4"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-3.1",
+      "title": "The Chebyshev residual polynomial",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "3.1"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-3.2",
+      "title": "The min–max property",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "3.2"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-3.3",
+      "title": "The closed-form bound",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "3.3"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-3.4",
+      "title": "The energy norm and Chebyshev iteration",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "3.4"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-4.1",
+      "title": "Krylov spaces",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "4.1"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-4.2",
+      "title": "Conjugate gradient iterates",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "4.2"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-4.3",
+      "title": "Orthogonality and conjugacy",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "4.3"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-4.4",
+      "title": "Polynomial optimality and finite termination",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "4.4"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-4.5",
+      "title": "The convergence bound",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "4.5"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-5.1",
+      "title": "Minimal residual iterates",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "5.1"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-5.2",
+      "title": "The bound for normal matrices",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "5.2"
+    },
+    {
+      "id": "IterativeMethodsForLinearSystems-5.3",
+      "title": "Finite termination",
+      "topic_tags": [
+        "distributed_iteration",
+        "convergence",
+        "matrix_spectral_bounds"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IterativeMethodsForLinearSystems/README.md",
+      "source_blob_sha": "d6945f456ebc59180fc855912ddde638ebf5a410",
+      "source_section": "5.3"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-1.1",
+      "title": "Tridiagonal Toeplitz matrices",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "1.1"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-1.2",
+      "title": "The five-point matrix",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "1.2"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-1.3",
+      "title": "M-matrices from irreducible diagonal dominance",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "1.3"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-1.4",
+      "title": "Truncation error and the discrete maximum principle",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "1.4"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-1.5",
+      "title": "The discrete Dirichlet problem and convergence",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "1.5"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-2.1",
+      "title": "Three definitions",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "2.1"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-2.2",
+      "title": "Neighbourhoods of the spectrum",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "2.2"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-2.3",
+      "title": "Shape",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "2.3"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-3.1",
+      "title": "The easy half and power-bounded operators",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "3.1"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-3.2",
+      "title": "Spijker's lemma",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "3.2"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-3.3",
+      "title": "The Kreiss matrix theorem",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "3.3"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-3.4",
+      "title": "Exponentials",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "3.4"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-4.1",
+      "title": "Existence and calculus",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "4.1"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-4.2",
+      "title": "Exponentials and resolvents",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "4.2"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-4.3",
+      "title": "Formulas for the `ℓ^p` norms",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "4.3"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-5.1",
+      "title": "Normal step matrices",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "5.1"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-5.2",
+      "title": "Von Neumann's criterion on `ℓ²(ℤ)`",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "5.2"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-5.3",
+      "title": "The θ-method with Dirichlet boundary conditions",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "5.3"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-6.1",
+      "title": "Local schemes",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "6.1"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-6.2",
+      "title": "The CFL condition is necessary",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "6.2"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-7.1",
+      "title": "Backward Euler",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "7.1"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-7.2",
+      "title": "Shu–Osher forms",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "7.2"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-7.3",
+      "title": "Convex functionals",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "7.3"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-8.1",
+      "title": "Viscosity solutions on a set",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "8.1"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-8.2",
+      "title": "Half-relaxed limits",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "8.2"
+    },
+    {
+      "id": "FiniteDifferenceStabilityAndMethodOfLines-8.3",
+      "title": "Convergence",
+      "topic_tags": [
+        "sampled_dynamics",
+        "discretization",
+        "stability"
+      ],
+      "source_url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines/README.md",
+      "source_blob_sha": "56504c3a825804dbd32663ce1f6cd59a05a8319e",
+      "source_section": "8.3"
+    }
+  ]
+}

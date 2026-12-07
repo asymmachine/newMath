@@ -1,0 +1,26 @@
+{
+  "execution_state": "STOPPED_NO_MODEL_REQUESTS",
+  "targets": [
+    {
+      "id": "Erdos827.erdos_827.variants.n_five_le",
+      "source": "https://lefttosolve.com/p/Erdos827.erdos_827.variants.n_five_le",
+      "requested_goal": "n(5) <= 37",
+      "status": "unproved by this helper; 63-label component is strictly weaker; no solution PR"
+    },
+    {
+      "id": "oeis-a177356",
+      "source": "https://lefttosolve.com/p/oeis-a177356",
+      "requested_goal": "forall b>1,n>0,z0:Nat, existsm, z[m]=0; z[0]=z0,z[k+1]=b*z[k] mod(n+k+1)",
+      "status": "universal theorem not proved; only explicitly scoped components checked"
+    },
+    {
+      "id": "real-parameter-extension",
+      "source_file": "RealParameterCandidate1.lean",
+      "status": "model response only, never Lean-verified; no repair/paid continuation authorized"
+    },
+    {
+      "id": "original-newMath-integration",
+      "status": "this helper validated only the included4.33 compatibility baseline; original4.37 root replay is the parent responsibility, not asserted here"
+    }
+  ]
+}

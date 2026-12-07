@@ -1,0 +1,1470 @@
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:441:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:442:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:443:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:475:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:818:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:24: warning: This simp argument is unused:
+  step1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12, step13,
+    step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:31: warning: This simp argument is unused:
+  step2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12, step13,
+    step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:38: warning: This simp argument is unused:
+  step3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step4, step5, step6, step7, step8, step9, step10, step11, step12, step13,
+    step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:45: warning: This simp argument is unused:
+  step4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step5, step6, step7, step8, step9, step10, step11, step12, step13,
+    step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:52: warning: This simp argument is unused:
+  step5
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step6, step7, step8, step9, step10, step11, step12, step13,
+    step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:59: warning: This simp argument is unused:
+  step6
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step7, step8, step9, step10, step11, step12, step13,
+    step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:66: warning: This simp argument is unused:
+  step7
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step8, step9, step10, step11, step12, step13,
+    step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:73: warning: This simp argument is unused:
+  step8
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step9, step10, step11, step12, step13,
+    step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:80: warning: This simp argument is unused:
+  step9
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step10, step11, step12, step13,
+    step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:87: warning: This simp argument is unused:
+  step10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step11, step12, step13,
+    step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:95: warning: This simp argument is unused:
+  step11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step12, step13,
+    step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:103: warning: This simp argument is unused:
+  step12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step13,
+    step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:111: warning: This simp argument is unused:
+  step13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:119: warning: This simp argument is unused:
+  step14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:127: warning: This simp argument is unused:
+  step15
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:135: warning: This simp argument is unused:
+  step16
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:143: warning: This simp argument is unused:
+  step17
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step18, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:151: warning: This simp argument is unused:
+  step18
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step19, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:159: warning: This simp argument is unused:
+  step19
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step20, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:167: warning: This simp argument is unused:
+  step20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step21, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:175: warning: This simp argument is unused:
+  step21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step22, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:183: warning: This simp argument is unused:
+  step22
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step23, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:191: warning: This simp argument is unused:
+  step23
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step24, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:199: warning: This simp argument is unused:
+  step24
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step25, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:207: warning: This simp argument is unused:
+  step25
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step26, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:215: warning: This simp argument is unused:
+  step26
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step27,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:223: warning: This simp argument is unused:
+  step27
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:231: warning: This simp argument is unused:
+  step28
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:239: warning: This simp argument is unused:
+  step29
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:247: warning: This simp argument is unused:
+  step30
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:255: warning: This simp argument is unused:
+  step31
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step32, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:263: warning: This simp argument is unused:
+  step32
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step33, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:271: warning: This simp argument is unused:
+  step33
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step34, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:279: warning: This simp argument is unused:
+  step34
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step35, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:287: warning: This simp argument is unused:
+  step35
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step36, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:295: warning: This simp argument is unused:
+  step36
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step37, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:303: warning: This simp argument is unused:
+  step37
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step38, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:311: warning: This simp argument is unused:
+  step38
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step39, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:319: warning: This simp argument is unused:
+  step39
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step40, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:327: warning: This simp argument is unused:
+  step40
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step41,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:335: warning: This simp argument is unused:
+  step41
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:343: warning: This simp argument is unused:
+  step42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:351: warning: This simp argument is unused:
+  step43
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:359: warning: This simp argument is unused:
+  step44
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:367: warning: This simp argument is unused:
+  step45
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step46, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:375: warning: This simp argument is unused:
+  step46
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step47, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:383: warning: This simp argument is unused:
+  step47
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step48, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:391: warning: This simp argument is unused:
+  step48
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step49, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:399: warning: This simp argument is unused:
+  step49
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step50, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:407: warning: This simp argument is unused:
+  step50
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step51, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:415: warning: This simp argument is unused:
+  step51
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step52, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:423: warning: This simp argument is unused:
+  step52
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step53, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:431: warning: This simp argument is unused:
+  step53
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step54, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:439: warning: This simp argument is unused:
+  step54
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step55,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:447: warning: This simp argument is unused:
+  step55
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:455: warning: This simp argument is unused:
+  step56
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:463: warning: This simp argument is unused:
+  step57
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:471: warning: This simp argument is unused:
+  step58
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:479: warning: This simp argument is unused:
+  step59
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step60, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:487: warning: This simp argument is unused:
+  step60
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step61, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:495: warning: This simp argument is unused:
+  step61
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step62, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:503: warning: This simp argument is unused:
+  step62
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step63, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:511: warning: This simp argument is unused:
+  step63
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step64, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:519: warning: This simp argument is unused:
+  step64
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step65, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:527: warning: This simp argument is unused:
+  step65
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step66, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:535: warning: This simp argument is unused:
+  step66
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step67, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:543: warning: This simp argument is unused:
+  step67
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step68, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:551: warning: This simp argument is unused:
+  step68
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step69,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:559: warning: This simp argument is unused:
+  step69
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:567: warning: This simp argument is unused:
+  step70
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:575: warning: This simp argument is unused:
+  step71
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:583: warning: This simp argument is unused:
+  step72
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:591: warning: This simp argument is unused:
+  step73
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step74, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:599: warning: This simp argument is unused:
+  step74
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step75, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:607: warning: This simp argument is unused:
+  step75
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step76, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:615: warning: This simp argument is unused:
+  step76
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step77, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:623: warning: This simp argument is unused:
+  step77
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step78, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:631: warning: This simp argument is unused:
+  step78
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step79, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:639: warning: This simp argument is unused:
+  step79
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step80, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:647: warning: This simp argument is unused:
+  step80
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step81, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:655: warning: This simp argument is unused:
+  step81
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step82, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:663: warning: This simp argument is unused:
+  step82
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step83,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:671: warning: This simp argument is unused:
+  step83
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:679: warning: This simp argument is unused:
+  step84
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:687: warning: This simp argument is unused:
+  step85
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:695: warning: This simp argument is unused:
+  step86
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:703: warning: This simp argument is unused:
+  step87
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step88, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:711: warning: This simp argument is unused:
+  step88
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step89, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:719: warning: This simp argument is unused:
+  step89
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step88, step90, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:727: warning: This simp argument is unused:
+  step90
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step88, step89, step91, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:735: warning: This simp argument is unused:
+  step91
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step88, step89, step90, step92, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:743: warning: This simp argument is unused:
+  step92
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step88, step89, step90, step91, step93, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:751: warning: This simp argument is unused:
+  step93
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step88, step89, step90, step91, step92, step94, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:759: warning: This simp argument is unused:
+  step94
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step95, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:767: warning: This simp argument is unused:
+  step95
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step96, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:775: warning: This simp argument is unused:
+  step96
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step97,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:783: warning: This simp argument is unused:
+  step97
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96,
+    step98, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:791: warning: This simp argument is unused:
+  step98
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96,
+    step97, step99, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:799: warning: This simp argument is unused:
+  step99
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96,
+    step97, step98, step100, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:807: warning: This simp argument is unused:
+  step100
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96,
+    step97, step98, step99, decide_true, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:816: warning: This simp argument is unused:
+  decide_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96,
+    step97, step98, step99, step100, Bool.true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<ORIGINAL_ARTIFACT_ROOT>/PrimeCase101.lean:1257:829: warning: This simp argument is unused:
+  Bool.true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [checkRows, step1, step2, step3, step4, step5, step6, step7, step8, step9, step10, step11, step12,
+    step13, step14, step15, step16, step17, step18, step19, step20, step21, step22, step23, step24, step25, step26,
+    step27, step28, step29, step30, step31, step32, step33, step34, step35, step36, step37, step38, step39, step40,
+    step41, step42, step43, step44, step45, step46, step47, step48, step49, step50, step51, step52, step53, step54,
+    step55, step56, step57, step58, step59, step60, step61, step62, step63, step64, step65, step66, step67, step68,
+    step69, step70, step71, step72, step73, step74, step75, step76, step77, step78, step79, step80, step81, step82,
+    step83, step84, step85, step86, step87, step88, step89, step90, step91, step92, step93, step94, step95, step96,
+    step97, step98, step99, step100, decide_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeanMathContribution.EtaTable.Split101.coefficient101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a366417.primecase101' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Mathmatica.RGUniversality.inexact_geometric_resonant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mathmatica.RGUniversality.tendsto_of_geometric_defects' depends on axioms: [propext, Classical.choice, Quot.sound]

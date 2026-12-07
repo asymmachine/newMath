@@ -1,0 +1,26 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/BinaryExactTV.lean:14:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/BinaryExactTV.lean:47:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/BinaryExactTV.lean:53:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'BinaryGibbs.signed_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryGibbs.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryGibbs.visible_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryGibbs.signed_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryGibbs.rate_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryGibbs.rate_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/BinaryExactTV.lean:214:0: warning: automatically included section variable(s) unused in theorem `BinaryGibbs.eventTV_zero_steps`:
+  [IsStrictOrderedRing K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsStrictOrderedRing K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/BinaryExactTV.lean:270:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'BinaryGibbs.eventTV_iterate_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryGibbs.independent_iterate_eq_pi' depends on axioms: [propext, Classical.choice, Quot.sound]

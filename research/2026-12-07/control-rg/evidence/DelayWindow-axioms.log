@@ -1,0 +1,16 @@
+<ORIGINAL_ARTIFACT_ROOT>/AuditDelayWindow.lean:47:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditDelayWindow.lean:55:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditDelayWindow.lean:63:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditDelayWindow.lean:89:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditDelayWindow.lean:93:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'DelayedWindow.delayed_network_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

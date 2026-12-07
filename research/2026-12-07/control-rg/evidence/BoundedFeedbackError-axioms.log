@@ -1,0 +1,10 @@
+<ORIGINAL_ARTIFACT_ROOT>/AuditBoundedFeedbackError.lean:39:26: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditBoundedFeedbackError.lean:39:26: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditBoundedFeedbackError.lean:135:2: warning: Unused tactic linter: `change l1Error (x (k + 1)) (y (k + 1)) ≤ ρ * l1Error (x k) (y k) + ε` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'DiscreteControlCertificate.noisy_network_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

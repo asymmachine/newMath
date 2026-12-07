@@ -1,0 +1,20 @@
+<ORIGINAL_ARTIFACT_ROOT>/AuditResidualNeuralBlock.lean:96:6: warning: Unused tactic linter: `funext i` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditResidualNeuralBlock.lean:97:6: warning: Unused tactic linter: `change (∑ j, (W i j - V i j) * z j) = (∑ j, W i j * z j) - (∑ j, V i j * z j)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditResidualNeuralBlock.lean:99:6: warning: Unused tactic linter: `simp only [sub_mul, Finset.sum_sub_distrib]` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditResidualNeuralBlock.lean:96:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditResidualNeuralBlock.lean:97:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<ORIGINAL_ARTIFACT_ROOT>/AuditResidualNeuralBlock.lean:99:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'DistributedNeuralControl.existsUnique_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistributedNeuralControl.equilibrium_parameter_error' depends on axioms: [propext, Classical.choice, Quot.sound]

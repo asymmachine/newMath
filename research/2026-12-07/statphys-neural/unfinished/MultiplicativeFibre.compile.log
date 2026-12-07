@@ -1,0 +1,43 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/MultiplicativeFibre.lean:28:37: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/MultiplicativeFibre.lean:28:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/MultiplicativeFibre.lean:35:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/MultiplicativeFibre.lean:74:12: warning: This simp argument is unused:
+  coeff_monomial
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/MultiplicativeFibre.lean:77:31: warning: This simp argument is unused:
+  Ne.symm h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coeff_monomial, h, h', Ne.symm h']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/MultiplicativeFibre.lean:77:46: warning: This simp argument is unused:
+  Ne.symm h'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coeff_monomial, h, Ne.symm h, h']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/MultiplicativeFibre.lean:86:29: warning: This simp argument is unused:
+  Ne.symm h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coeff_monomial, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/MultiplicativeFibre.lean:118:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MultiplicativeFibre.coeff_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiplicativeFibre.coeff_off_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiplicativeFibre.reduce_primePow_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]

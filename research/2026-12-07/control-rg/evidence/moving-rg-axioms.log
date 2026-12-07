@@ -1,0 +1,1 @@
+'Mathmatica.RGUniversality.moving_equilibrium_tracking' depends on axioms: [propext, Classical.choice, Quot.sound]

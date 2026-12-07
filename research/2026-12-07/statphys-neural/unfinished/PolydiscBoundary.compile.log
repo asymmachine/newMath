@@ -1,0 +1,25 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/PolydiscBoundary.lean:30:11: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, hu i, Complex.norm_real, Real.norm_eq_abs, abs_of_nonneg (hr i)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/PolydiscBoundary.lean:47:21: warning: This simp argument is unused:
+  norm_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [v, hi, hx i, Complex.norm_real, Real.norm_eq_abs, abs_of_nonneg (hr i)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/PolydiscBoundary.lean:56:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/PolydiscBoundary.lean:164:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/PolydiscBoundary.lean:165:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'PolydiscBoundary.pHull_torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolydiscBoundary.bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'NeuralControlBall.disturbed_closedLoop_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralControlBall.relu_mapsTo_of_bias_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]

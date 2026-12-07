@@ -1,0 +1,2 @@
+'LeanMathContribution.originalA006571_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanMathContribution.etaForm_coeff_eq_original' depends on axioms: [propext, Classical.choice, Quot.sound]

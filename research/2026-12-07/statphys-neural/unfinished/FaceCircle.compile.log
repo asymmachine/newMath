@@ -1,0 +1,8 @@
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/FaceCircle.lean:30:6: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/Users/sijie/.codex/artifacts/tau-ceti-20261207/FaceCircle.lean:32:6: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'FaceCircle.disk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FaceCircle.pi_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
