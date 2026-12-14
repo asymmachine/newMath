@@ -15,8 +15,8 @@ abbrev Mat (m n : ℕ) := Matrix (Fin m) (Fin n) (ZMod 2)
 variable {m n p : ℕ} (A : Mat m n)
 
 theorem image_size : Nat.card A.mulVecLin.range = 2 ^ A.rank := by
-  rw [Module.natCard_eq_pow_finrank (K := ZMod 2), Nat.card_eq_fintype_card, ZMod.card]
-  rfl
+  rw [Module.natCard_eq_pow_finrank (K := ZMod 2), Nat.card_eq_fintype_card, ZMod.card,
+    Matrix.finrank_range_mulVecLin]
 
 /-- Select one input for each attainable output. -/
 def rep (z : A.mulVecLin.range) : V n := z.property.choose
@@ -67,7 +67,8 @@ def loss (B : Mat p m) :=
 theorem balance (B : Mat p m) : (B * A).rank + loss A B = A.rank := by
   have h := (B.mulVecLin.domRestrict A.mulVecLin.range).finrank_range_add_finrank_ker
   rw [LinearMap.range_domRestrict] at h
-  unfold loss Matrix.rank
+  unfold loss
+  simp only [← Matrix.finrank_range_mulVecLin]
   rw [Matrix.mulVecLin_mul, LinearMap.range_comp]
   exact h
 
@@ -78,8 +79,8 @@ theorem invariant (U : Mat m m) (W : Mat n n) (hu : U.det ≠ 0) (hw : W.det ≠
 
 theorem parallel {u v : ℕ} (B : Mat u v) :
     Module.finrank (ZMod 2) (A.mulVecLin.prodMap B.mulVecLin).range = A.rank + B.rank := by
-  rw [LinearMap.range_prodMap, (Submodule.prodEquiv _ _).finrank_eq, Module.finrank_prod]
-  rfl
+  rw [LinearMap.range_prodMap, (Submodule.prodEquiv _ _).finrank_eq, Module.finrank_prod,
+    Matrix.finrank_range_mulVecLin, Matrix.finrank_range_mulVecLin]
 
 /-- The parties may freely recode their own inputs. The protocol itself may
 alternate speakers and use all earlier packets to choose the next speaker. -/
@@ -123,7 +124,7 @@ theorem preserve_iff (B : Mat p m) :
 
 theorem collapse_iff (B : Mat p m) :
     (B * A).rank = 0 ↔ A.mulVecLin.range ≤ B.mulVecLin.ker := by
-  rw [Matrix.rank, Matrix.mulVecLin_mul, LinearMap.range_comp,
+  rw [← Matrix.finrank_range_mulVecLin, Matrix.mulVecLin_mul, LinearMap.range_comp,
     Submodule.finrank_eq_zero, eq_bot_iff, Submodule.map_le_iff_le_comap]
   rfl
 
@@ -202,7 +203,7 @@ theorem bottleneck (B : Mat m p) (C : Mat p n) (h : B * C = A) : A.rank ≤ p :=
 /-- Linear summaries attain the optimum even among nonlinear encoders. -/
 theorem factor : ∃ B : Mat m A.rank, ∃ C : Mat A.rank n, B * C = A := by
   let e := LinearEquiv.ofFinrankEq (R := ZMod 2) A.mulVecLin.range (V A.rank)
-    (by rw [Module.finrank_pi, Fintype.card_fin]; rfl)
+    (by rw [Module.finrank_pi, Fintype.card_fin, Matrix.finrank_range_mulVecLin])
   let down := e.toLinearMap.comp A.mulVecLin.rangeRestrict
   let up := A.mulVecLin.range.subtype.comp e.symm.toLinearMap
   refine ⟨LinearMap.toMatrix' up, LinearMap.toMatrix' down, ?_⟩
@@ -216,10 +217,10 @@ packets to cover every dimension not paid for by that side information. -/
 theorem side_information (E C : Mat m n) (split : A = E + C)
     (b t : ℕ) (ok : Feasible C b t) : A.rank ≤ E.rank + b*t := by
   have h := (communication C b t).mp ok
-  rw [split, Matrix.rank, Matrix.mulVecLin_add]
+  rw [split, ← Matrix.finrank_range_mulVecLin, Matrix.mulVecLin_add]
   apply le_trans (Submodule.finrank_mono (LinearMap.range_add_le _ _))
   have e := Submodule.finrank_sup_add_finrank_inf_eq E.mulVecLin.range C.mulVecLin.range
-  unfold Matrix.rank at *
+  simp only [← Matrix.finrank_range_mulVecLin] at *
   omega
 
 /-- Same single-layer ranks, different two-layer capacities. -/
@@ -306,7 +307,7 @@ theorem joint (E : Mat p n) :
   rw [Submodule.comap_inf, Submodule.comap_subtype_self, top_inf_eq] at iso
   rw [LinearMap.ker_domRestrict, iso] at h
   rw [LinearMap.ker_prod] at k
-  unfold Matrix.rank
+  rw [← Matrix.finrank_range_mulVecLin]
   omega
 
 theorem charged (E : Mat p n) (b t : ℕ) (ok : Assisted A E b t) :
@@ -318,7 +319,7 @@ theorem charged (E : Mat p n) (b t : ℕ) (ok : Assisted A E b t) :
     (show E.mulVecLin.ker ⊓ A.mulVecLin.ker ≤ A.mulVecLin.ker from inf_le_right)
   have a := A.mulVecLin.finrank_range_add_finrank_ker
   have j := joint A E
-  unfold Matrix.rank at *
+  simp only [← Matrix.finrank_range_mulVecLin] at *
   omega
 
 end
