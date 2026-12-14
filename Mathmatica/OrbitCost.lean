@@ -38,7 +38,7 @@ theorem coupling {x y : Input} {s t u b c}
         exact rest
       · exact fun j hj => agree j (by simp [hj])
 
-private theorem count {a b : List Nat} (nd : a.Nodup) (sub : a ⊆ b) :
+theorem nodup_length_le {a b : List Nat} (nd : a.Nodup) (sub : a ⊆ b) :
     a.length ≤ b.length := by
   induction a generalizing b with
   | nil => simp
@@ -68,7 +68,7 @@ theorem block_time {f : Input → Bool} (ok : Computes M f)
     intro miss
     exact diff (coupling M run hy (fun i hi =>
       same i (fun e => miss (List.mem_map.mpr ⟨i,hi,e⟩))))
-  simpa using count List.nodup_range sub
+  simpa using nodup_length_le List.nodup_range sub
 
 def anyBit (n : Nat) (x : Input) := (List.range n).any x
 

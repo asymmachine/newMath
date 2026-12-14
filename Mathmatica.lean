@@ -35,3 +35,4 @@ import Mathmatica.KmmExactPareto
 import Mathmatica.HyperResSimulation
 import Mathmatica.HybridBasisCover
 import Mathmatica.OrbitCost
+import Mathmatica.SpatialRG
