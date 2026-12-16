@@ -39,3 +39,4 @@ import Mathmatica.SpatialRG
 import Mathmatica.LocalCone
 import Mathmatica.BoundaryCapacity
 import Mathmatica.LinearCapacity
+import Mathmatica.PatternControl
