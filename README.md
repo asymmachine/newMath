@@ -63,3 +63,5 @@ lake exe cache get
 # Build the library
 lake build Mathmatica
 ```
+
+[SeedUnion](Mathmatica/SeedUnion.lean) proves that for fixed space-time gates, the occupied set of a directed OR process from any seed schedule is the union of its single-seed descendants.

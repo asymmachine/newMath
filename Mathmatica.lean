@@ -42,3 +42,4 @@ import Mathmatica.LinearCapacity
 import Mathmatica.PatternControl
 import Mathmatica.Rule90Control
 import Mathmatica.TotalisticCascade
+import Mathmatica.SeedUnion

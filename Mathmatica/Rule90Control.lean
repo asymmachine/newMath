@@ -91,8 +91,8 @@ theorem twice (x : Board n) : x+x = 0 := by
 
 theorem edges (a : ZMod n) (k : ℕ) :
     Reach a (a+1) (k+1) (e (a-k)) ∧ Reach a (a+1) (k+1) (e (a+1+k)) := by
-  induction k using Nat.strong_induction_on with
-  | h k ih =>
+  induction k using Nat.strong_induction_on
+  · rename_i k ih
     cases k with
     | zero =>
       have z : step (0 : Board n) = 0 := by funext i; simp [step]
@@ -221,8 +221,8 @@ theorem opposite_obstruction (m : ℕ) (hm : 2 ≤ m) [NeZero (2*m)] (t : ℕ) :
 omit [NeZero n] in
 theorem pair (b : ZMod n) (k : ℕ) :
     Reach 0 b (k+1) (e (k : ZMod n) + e (-(k : ZMod n))) := by
-  induction k using Nat.strong_induction_on with
-  | h k ih =>
+  induction k using Nat.strong_induction_on
+  · rename_i k ih
     match k with
     | 0 => rw [Nat.cast_zero,neg_zero,twice]; exact vacant _ _ _
     | 1 =>
