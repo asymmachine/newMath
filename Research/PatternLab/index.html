@@ -1,0 +1,85 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>一格之差 · Pattern Lab</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f5ee;color:#192f2b;margin:0 auto;max-width:1160px;padding:4vw 3vw;font:15px/1.65 system-ui}header,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;border-top:3px solid;padding-top:14px}small,b,output{font:600 13px ui-monospace,monospace;letter-spacing:.06em}h1{font-size:clamp(26px,4vw,50px);margin:20px 0 0}p{margin:6px 0 18px;color:#49615c}main{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}article{min-width:0}canvas{width:100%;display:block;background:#122e2b;border-radius:8px}h3{margin:8px 0}button,select{border:1px solid #a9bab2;background:transparent;border-radius:7px;padding:8px 14px;color:inherit;font:inherit;cursor:pointer}button:hover,button.primary{background:#145d4e;color:white}nav{margin:20px 0}input{accent-color:#117558;flex:1;min-width:120px}section{border-top:1px solid #b6c6bb;margin-top:28px;padding:22px 0;display:grid;grid-template-columns:1fr 2fr;gap:24px}section canvas{cursor:crosshair}h2{margin:4px 0}#result{font-weight:600;color:#a5411c}footer{font-size:13px;color:#52655e}@media(max-width:780px){main{grid-template-columns:1fr 1fr}section{grid-template-columns:1fr}section canvas{max-width:340px}button{padding:6px 9px}}
+</style>
+<header><small>PATTERN LAB　/　01</small><small>二维无限格　·　B3 / S23</small></header>
+<h1>一格之差，四条轨迹</h1><p>起点相同。橙色表示本代刚补入的细胞，下一代起完全交给规则。虚线框是可干预的 3 × 3 区域。</p>
+<main id="views"></main>
+<nav><button id="go" class="primary">播放</button><button id="prev">上一步</button><button id="next">下一步</button><input aria-label="代数" id="time" type="range" min="0" max="24" value="1"><output id="stamp"></output><button id="reset">回到起点</button></nav>
+<section><canvas id="edit" width="540" height="540" aria-label="可编辑的初态"></canvas>
+<div><small>INVERSE DESIGN　/　逆向搜索</small><h2>从目标反推落子</h2><p>点击左图网格修改初态。选择目标后，程序穷举第 0 至 5 代中心九格中的所有有效补子，按最早可行时间返回解。上方第 4 栏会改为你的实验。前三栏保留原轨迹。</p>
+<nav><select id="goal" aria-label="目标"><option value="g">移动 · 滑翔机</option><option value="b">静止 · 方块</option><option value="o">振荡 · 闪烁器</option></select><button class="primary" id="solve">搜索一步控制</button><button id="restore">恢复原实验</button></nav>
+<div id="result" aria-live="polite"></div><p>原点在中心，向右为 +x，向下为 +y。搜索以第 10 代整个活细胞集合为准，目标允许平移或旋转。屏幕是观察窗，边缘外的元胞继续参与计算。</p></div></section>
+
+<script>
+const $=id=>document.getElementById(id),key=(x,y)=>x+','+y,xy=k=>k.split(',').map(Number);
+const seed=new Set(['-2,1','-1,-2','-1,-1','-1,0','-1,1','-1,2','0,2','1,2','2,-1','2,0','2,2']);
+function step(a){let c=new Map;for(let p of a){let [x,y]=xy(p);for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++)if(i||j){let k=key(x+i,y+j);c.set(k,(c.get(k)||0)+1)}}return new Set([...c].filter(([k,n])=>n===3||n===2&&a.has(k)).map(([k])=>k))}
+function orbit(a,p){let l=[];for(let t=0;t<=24;t++){a=new Set(a);if(p&&t===p[0])a.add(p[1]);l.push(a);a=step(a)}return l}
+function equal(a,b,i=0,j=0){return a.size===b.size&&[...a].every(p=>{let [x,y]=xy(p);return b.has(key(x+i,y+j))})}
+function classify(l){let a=l[10];if(a.size===4&&equal(a,l[11])){let pts=[...a].map(xy);if([0,1].every(i=>new Set(pts.map(p=>p[i])).size===2))return 'b'}
+if(a.size===3&&equal(a,l[12])&&!equal(a,l[11]))return 'o';
+if(a.size===5)for(let i of [-1,1])for(let j of [-1,1])if(equal(a,l[14],i,j))return 'g';return a.size?'?':'e'}
+let plans=[null,[1,'-1,1'],[1,'0,1'],[3,'-1,0']], series=plans.map(p=>orbit(seed,p)),draft=new Set(seed),timer;
+function draw(can,a,n,hit){let g=can.getContext('2d'),u=can.width/n,h=(n-1)/2;g.clearRect(0,0,can.width,can.width);for(let i=-h;i<=h;i++)for(let j=-h;j<=h;j++){let p=key(i,j);g.fillStyle=p===hit?'#ff9155':a.has(p)?'#90eed1':i===0||j===0?'#244944':'#1b3c38';g.fillRect((i+h)*u+1,(j+h)*u+1,u-2,u-2)}g.strokeStyle='#efa16f';g.lineWidth=2;g.setLineDash([6,6]);g.strokeRect((h-1)*u,(h-1)*u,3*u,3*u)}
+$('views').innerHTML=['自然消失','静止方块','周期振荡','向右上移动'].map((s,i)=>'<article><h3 id="title'+i+'">'+s+'</h3><canvas width="540" height="540" id="board'+i+'"></canvas><small id="cap'+i+'"></small></article>').join('');
+function show(t){t=Math.min(24,Math.max(0,t));$('time').value=t;$('stamp').textContent='第 '+t+' 代';series.forEach((l,i)=>{let p=plans[i];draw($('board'+i),l[t],19,p&&t===p[0]?p[1]:null);$('cap'+i).textContent=(p?'t='+p[0]+'　('+p[1]+')':'无干预')+'　· '+l[t].size+' 活'})}
+function stop(){clearInterval(timer);timer=null;$('go').textContent='播放'}
+function play(){if(timer)return stop();if(+$('time').value>=24)show(0);$('go').textContent='暂停';timer=setInterval(()=>{show(+$('time').value+1);if(+$('time').value===24)stop()},440)}
+$('go').onclick=play;$('time').oninput=e=>{stop();show(+e.target.value)};['prev','next','reset'].forEach((k,i)=>$(k).onclick=()=>{stop();show(i===2?0:+$('time').value+2*i-1)});
+$('edit').onclick=e=>{stop();let r=e.target.getBoundingClientRect(),p=key(Math.floor((e.clientX-r.left)*9/r.width)-4,Math.floor((e.clientY-r.top)*9/r.height)-4);if(!draft.delete(p))draft.add(p);draw($('edit'),draft,9);$('result').textContent='初态已改，重新搜索以更新第 4 栏。'};
+function find(a,goal){let base=orbit(a),ans=[],count=0;for(let t=0;t<6;t++)for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++){let p=key(i,j);if(base[t].has(p))continue;count++;if(classify(orbit(a,[t,p]))===goal)ans.push([t,p])}return {ans,count,base}}
+$('solve').onclick=()=>{stop();let {ans,count,base}=find(draft,$('goal').value),p=ans[0];plans[3]=p;series[3]=p?orbit(draft,p):base;$('title3').textContent='自选初态 · '+(p?'已找到':'无干预');$('result').textContent=count+' 个候选中 '+ans.length+' 个命中。'+(p?'第 '+p[0]+' 代补入 ('+p[1]+')。':'此窗口没有单步解。');show(0);play()};
+$('restore').onclick=()=>{stop();draft=new Set(seed);plans[3]=[3,'-1,0'];series[3]=orbit(seed,plans[3]);$('title3').textContent='向右上移动';$('result').textContent='';draw($('edit'),draft,9);show(1)};
+draw($('edit'),draft,9);show(1);
+</script><section><div><small>RULE 90　/　精确控制</small><h2>控制点该放在哪？</h2><p>16 格首尾相连，初态全空。每格取左右邻居的异或值。每次更新后，可独立翻转两个橙色位置。点右侧目标格子改变第 8 代图案。</p><select id="placement"><option value="1">相邻 · 0 和 1</option><option value="8">相对 · 0 和 8</option></select><p id="message"></p></div><div><small>目标图案　/　点击修改</small><div id="target"></div><div id="trajectory"></div></div></section>
+<style>#target,.row{display:grid;grid-template-columns:repeat(16,1fr);gap:3px;margin:5px 0}#target button,.row i{border:0;border-radius:3px;background:#d7dfd9;aspect-ratio:1;padding:0}#target button.on,.row i.on{background:#126954}#target button.pin,.row i.pin{box-shadow:inset 0 0 0 2px #ed864b}.row i.flip{background:#f68a46!important}#target{margin-bottom:16px}</style>
+<script>
+let goal90=0x54ae;
+function advance90(x){return (((x<<1)|(x>>>15))^((x>>>1)|(x<<15)))&65535}
+function solve90(v,j){
+ let basis=[],rank=0;
+ for(let k=0;k<16;k++){
+  let col=1<<(k%2?j:0),word=1<<k;
+  for(let t=k>>1;t<7;t++)col=advance90(col);
+  for(let i=15;i>=0;i--)if(col>>i&1){
+   if(!basis[i]){basis[i]=[col,word];rank++;break}
+   col^=basis[i][0];word^=basis[i][1];
+  }
+ }
+ let u=0;
+ for(let i=15;i>=0;i--)if(v>>i&1){if(!basis[i])return {rank};v^=basis[i][0];u^=basis[i][1]}
+ let x=0,rows=[0],edits=[];
+ for(let t=0;t<8;t++){let p=(u>>(2*t))&3;edits.push(p);x=advance90(x)^(p&1)^((p>>1)<<j);rows.push(x)}
+ return {rank,rows,edits}
+}
+function render90(){
+ let j=+$('placement').value,{rank,rows,edits}=solve90(goal90,j);
+ $('message').textContent='秩 '+rank+'　·　可达 '+(2**rank)+' 种。'+(rows?'下图从第 0 代到第 8 代。橙框为控制位，实橙表示本次翻转。':'这个目标不可达。试试换控制点。');
+ let cells90=(x,p,tag)=>Array.from({length:16},(_,i)=>'<'+tag+' aria-label="位置 '+i+'" class="'+((x>>i&1)?'on ':'')+((i===0||i===j)?'pin ':'')+((i===0&&p&1||i===j&&p&2)?'flip':'')+'"></'+tag+'>').join('');
+ $('target').innerHTML=cells90(goal90,0,'button');[...$('target').children].forEach((b,i)=>b.onclick=()=>{goal90^=1<<i;render90()});
+ $('trajectory').innerHTML=rows?rows.map((x,t)=>'<div class="row">'+cells90(x,edits[t-1]||0,'i')+'</div>').join(''):'';
+}
+$('placement').onchange=render90;render90()
+</script>
+<section><div><small>SYNCHRONIZATION　/　同步</small><h2>何时能跟上参考轨迹？</h2><p>两张不同的随机生命网格同步演化，每轮更新后按概率逐格复制参考值。每个点为 48 对初态中完全相同的比例。使用周期边界，允许写入活、死两种状态。</p>
+<select id="duration" aria-label="观测代数"><option value="256">第 256 代</option><option value="64">第 64 代</option></select>
+<p id="stats"></p></div><div><svg id="plot" viewBox="0 0 640 320" role="img" aria-label="随机校正概率与同步率"></svg><label>查看校正概率　<input id="prob" type="range" min="0" max="80" step="5" value="50"> <output id="pv"></output></label></div></section>
+<script>
+const data=[[32, 0, 64, 0, 48], [32, 0, 256, 0, 48], [32, 5, 64, 0, 48], [32, 5, 256, 0, 48], [32, 10, 64, 0, 48], [32, 10, 256, 0, 48], [32, 15, 64, 0, 48], [32, 15, 256, 0, 48], [32, 20, 64, 0, 48], [32, 20, 256, 0, 48], [32, 25, 64, 0, 48], [32, 25, 256, 3, 48], [32, 30, 64, 0, 48], [32, 30, 256, 7, 48], [32, 35, 64, 0, 48], [32, 35, 256, 12, 48], [32, 40, 64, 0, 48], [32, 40, 256, 17, 48], [32, 45, 64, 0, 48], [32, 45, 256, 20, 48], [32, 50, 64, 2, 48], [32, 50, 256, 39, 48], [32, 55, 64, 16, 48], [32, 55, 256, 48, 48], [32, 60, 64, 41, 48], [32, 60, 256, 48, 48], [32, 65, 64, 47, 48], [32, 65, 256, 48, 48], [32, 70, 64, 48, 48], [32, 70, 256, 48, 48], [32, 75, 64, 48, 48], [32, 75, 256, 48, 48], [32, 80, 64, 48, 48], [32, 80, 256, 48, 48], [64, 0, 64, 0, 48], [64, 0, 256, 0, 48], [64, 5, 64, 0, 48], [64, 5, 256, 0, 48], [64, 10, 64, 0, 48], [64, 10, 256, 0, 48], [64, 15, 64, 0, 48], [64, 15, 256, 0, 48], [64, 20, 64, 0, 48], [64, 20, 256, 0, 48], [64, 25, 64, 0, 48], [64, 25, 256, 0, 48], [64, 30, 64, 0, 48], [64, 30, 256, 0, 48], [64, 35, 64, 0, 48], [64, 35, 256, 1, 48], [64, 40, 64, 0, 48], [64, 40, 256, 1, 48], [64, 45, 64, 0, 48], [64, 45, 256, 3, 48], [64, 50, 64, 0, 48], [64, 50, 256, 27, 48], [64, 55, 64, 0, 48], [64, 55, 256, 46, 48], [64, 60, 64, 17, 48], [64, 60, 256, 48, 48], [64, 65, 64, 46, 48], [64, 65, 256, 48, 48], [64, 70, 64, 48, 48], [64, 70, 256, 48, 48], [64, 75, 64, 48, 48], [64, 75, 256, 48, 48], [64, 80, 64, 48, 48], [64, 80, 256, 48, 48], [128, 0, 64, 0, 48], [128, 0, 256, 0, 48], [128, 5, 64, 0, 48], [128, 5, 256, 0, 48], [128, 10, 64, 0, 48], [128, 10, 256, 0, 48], [128, 15, 64, 0, 48], [128, 15, 256, 0, 48], [128, 20, 64, 0, 48], [128, 20, 256, 0, 48], [128, 25, 64, 0, 48], [128, 25, 256, 0, 48], [128, 30, 64, 0, 48], [128, 30, 256, 0, 48], [128, 35, 64, 0, 48], [128, 35, 256, 0, 48], [128, 40, 64, 0, 48], [128, 40, 256, 0, 48], [128, 45, 64, 0, 48], [128, 45, 256, 0, 48], [128, 50, 64, 0, 48], [128, 50, 256, 6, 48], [128, 55, 64, 0, 48], [128, 55, 256, 41, 48], [128, 60, 64, 0, 48], [128, 60, 256, 48, 48], [128, 65, 64, 45, 48], [128, 65, 256, 48, 48], [128, 70, 64, 48, 48], [128, 70, 256, 48, 48], [128, 75, 64, 48, 48], [128, 75, 256, 48, 48], [128, 80, 64, 48, 48], [128, 80, 256, 48, 48]];
+function graph(){
+ let t=+$('duration').value,p=+$('prob').value,svg='',text=[];
+ for(let y=0;y<=100;y+=25)svg+='<path stroke="#cdd7d2" d="M55 '+(260-2*y)+'h550"/><text x="45" y="'+(265-2*y)+'" text-anchor="end">'+y+'%</text>';
+ for(let x=0;x<=80;x+=10)svg+='<text x="'+(55+x*6.875)+'" y="286" text-anchor="middle">'+x+'%</text>';
+ svg+='<path stroke="#8f948a" stroke-dasharray="4 4" d="M'+(55+p*6.875)+' 60v200"/>';
+ [32,64,128].forEach((n,i)=>{
+ let color=['#b24b19','#05675c','#55529d'][i],d=data.filter(a=>a[0]===n&&a[2]===t),pt=d.map(a=>[55+a[1]*6.875,260-200*a[3]/48]);
+ svg+='<text x="'+(55+170*i)+'" y="30" font-weight="bold" fill="'+color+'">● '+n+' × '+n+'</text><polyline points="'+pt.map(a=>a.join(',')).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="2.5"/>';
+ pt.forEach(([x,y],j)=>svg+='<circle cx="'+x+'" cy="'+y+'" r="'+(p===d[j][1]?5:2.5)+'" fill="'+color+'"/>');
+ let v=d.find(a=>a[1]===p);text.push(n+' × '+n+'　'+v[3]+'/48 组同步')
+ });
+ $('plot').innerHTML=svg;$('stats').innerHTML=text.join('<br>');$('pv').textContent=p+'%';
+}
+$('prob').oninput=graph;$('duration').onchange=graph;graph()
+</script>
+<footer>此例来自筛选。有限初态的不同轨迹仅说明可达性。实验没有测量统计相变。所有计算在本地完成。</footer></html>
