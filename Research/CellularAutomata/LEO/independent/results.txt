@@ -1,0 +1,42 @@
+$ python3 decomp.py
+A (1, 0, 1) bD shift [-1]
+B (1, 0, 1) Db shift [-1]
+C (0, 1, 0) bD shift [-1]
+involution (1, 0, 1) failures 0
+involution (0, 1, 0) failures 0
+
+$ ./game 1 0 1 9 2 28   (columns: end, T, worst total; last two T shown)
+L T=27 worst=10
+L T=28 worst=10
+R T=27 worst=-10
+R T=28 worst=-11
+
+$ ./game 0 1 0 10 3 60
+L T=59 worst=15
+L T=60 worst=15
+R T=59 worst=-15
+R T=60 worst=-16
+
+$ python3 short.py 101 9
+(1, 0, 1) length 1 all words reach shorter/full; max steps 2 exact-union used 2
+(1, 0, 1) length 2 all words reach shorter/full; max steps 4 exact-union used 2
+(1, 0, 1) length 3 all words reach shorter/full; max steps 6 exact-union used 0
+(1, 0, 1) length 4 all words reach shorter/full; max steps 7 exact-union used 0
+(1, 0, 1) length 5 all words reach shorter/full; max steps 8 exact-union used 0
+(1, 0, 1) length 6 all words reach shorter/full; max steps 9 exact-union used 0
+(1, 0, 1) length 7 all words reach shorter/full; max steps 8 exact-union used 0
+(1, 0, 1) length 8 all words reach shorter/full; max steps 10 exact-union used 0
+
+$ python3 short.py 010 10   (length 9 was run in four ranges, set by the WR variable)
+(0, 1, 0) length 1 all words reach shorter/full; max steps 2 exact-union used 2
+(0, 1, 0) length 2 all words reach shorter/full; max steps 4 exact-union used 3
+(0, 1, 0) length 3 all words reach shorter/full; max steps 4 exact-union used 0
+(0, 1, 0) length 4 all words reach shorter/full; max steps 5 exact-union used 10
+(0, 1, 0) length 5 all words reach shorter/full; max steps 11 exact-union used 0
+(0, 1, 0) length 6 all words reach shorter/full; max steps 11 exact-union used 0
+(0, 1, 0) length 7 all words reach shorter/full; max steps 12 exact-union used 0
+(0, 1, 0) length 8 all words reach shorter/full; max steps 12 exact-union used 0
+(0, 1, 0) length 9 all words reach shorter/full; max steps 11 exact-union used 0
+(0, 1, 0) length 9 all words reach shorter/full; max steps 5 exact-union used 0
+(0, 1, 0) length 9 all words reach shorter/full; max steps 11 exact-union used 0
+(0, 1, 0) length 9 all words reach shorter/full; max steps 11 exact-union used 0

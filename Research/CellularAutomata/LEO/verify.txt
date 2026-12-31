@@ -1,0 +1,23 @@
+C = b_010 o D
+A = b_101 o D
+B moves verified against the rule, lengths 1-8
+B length 1 reaches a shorter word, or everything, in <= 2 (exact image used for 2 words)
+B length 2 reaches a shorter word, or everything, in <= 5 (exact image used for 3 words)
+B length 3 reaches a shorter word, or everything, in <= 6 (exact image used for 0 words)
+B length 4 reaches a shorter word, or everything, in <= 7 (exact image used for 0 words)
+B length 5 reaches a shorter word, or everything, in <= 8 (exact image used for 0 words)
+B length 6 reaches a shorter word, or everything, in <= 9 (exact image used for 0 words)
+B length 7 reaches a shorter word, or everything, in <= 8 (exact image used for 0 words)
+B length 8 reaches a shorter word, or everything, in <= 10 (exact image used for 0 words)
+B K 9 first t with L+R<0: 28 16 -17
+C' moves verified against the rule, lengths 1-8
+C' length 1 reaches a shorter word, or everything, in <= 2 (exact image used for 2 words)
+C' length 2 reaches a shorter word, or everything, in <= 5 (exact image used for 3 words)
+C' length 3 reaches a shorter word, or everything, in <= 4 (exact image used for 0 words)
+C' length 4 reaches a shorter word, or everything, in <= 8 (exact image used for 10 words)
+C' length 5 reaches a shorter word, or everything, in <= 11 (exact image used for 0 words)
+C' length 6 reaches a shorter word, or everything, in <= 11 (exact image used for 0 words)
+C' length 7 reaches a shorter word, or everything, in <= 12 (exact image used for 0 words)
+C' length 8 reaches a shorter word, or everything, in <= 12 (exact image used for 0 words)
+C' length 9 reaches a shorter word, or everything, in <= 11 (exact image used for 0 words)
+C' K 10 first t with L+R<0: 76 20 -21
