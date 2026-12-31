@@ -7,6 +7,7 @@
 | [线性耦合](Linear/LinearRank-notes.md) · [残余计数](Linear/report.md) | 在 Linear 运行 python3 check.py、verify.py 和 witness.py | 纸笔推导、有限枚举和 11 个搜索样本。search.py 持续搜索，手动停止 |
 | [元胞控制](PatternLab/README.md) | 下载后打开 PatternLab/index.html | Life 特定轨迹、Rule 90 和同步试验 |
 | [倍周期与干预](PatternLab/Bifurcation/README.md) | 下载后打开 PatternLab/Bifurcation/index.html | 条件期望恒等式已证。极限常数、扩散概率与选相率为数值研究 |
+| [元胞自动机局部最终满射](CellularAutomata/LEO/README.md) | 在 CellularAutomata/LEO 运行 python3 verify.py | 三条 2 对 1 规则的计算机辅助证明，由 Claude 写成并用第二套代码复核，未经人类专家审查，未做 Lean 验证 |
 
 Linear 中每个 witness 文件包含随机种子、二元矩阵的列编码及五项结果，依次为最小峰宽、最小总状态数、限制在最小峰宽时的最小总状态数、两个目标各自的变量顺序。种子 377 的完整枚举给出 3、24、25。静态状态数不能直接当作算法时间。
 
